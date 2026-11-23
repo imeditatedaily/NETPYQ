@@ -43,10 +43,10 @@ Every answer, in Practice or Review, is logged with its question, macro unit, mi
 |---|---|---|
 | UGC NET (CBSE) July 2016, Paper I | 60 | All 60 match the key. |
 | UGC NET (CBSE) January 2017, Paper I | 60 | All 60 match the key. A few typesetting slips in the book (a series term, garbled option or item wording) are corrected and flagged in the explanations. |
-| UGC NET (CBSE) November 2017, Paper I | 49 | Q35 left out: the official key cancelled it (no option was correct). |
+| UGC NET (CBSE) November 2017, Paper I | 50 | Q35 is in and scored as the official key scored it: the key cancelled it (no option was correct), so every answer counts. |
 | UGC NET (CBSE) July 2018, Paper I | 50 | All 50 match the key. |
 | UGC NET (NTA) December 2018, Paper 1, set A | 50 | Q41 (a current-affairs item) is *unverified*. |
-| UGC NET (NTA) December 2018, Paper 1, set B | 49 | A second December 2018 shift. Q45 left out as flawed; in Q29 the book's key accepts an invalid conclusion, so the valid option is used and marked *unverified*. |
+| UGC NET (NTA) December 2018, Paper 1, set B | 50 | A second December 2018 shift. Q45 is flawed (−23 does not fit in five-bit two's complement) and is kept with the book's answer and an explanation; in Q29 the book's key accepts an invalid conclusion, so the valid option is used and marked *unverified*. |
 | UGC NET (NTA) December 2018, Paper 1, 22 Dec first shift | 50 | From **NTA's master question paper** (prepp.in copy), English; every answer from NTA's final key, matched by question ID. Q34 (no correct option; marks to all) and Q43 (two answers accepted) are included and scored as the key scored them. Not from a book, so Paper 1 subscribers see it. |
 | UGC NET (NTA) December 2020 & June 2021 cycle, Paper 1 (22 Nov 2021, first shift) | 50 | From the **official NTA paper** (NDLI copy in the Drive notes folder, the same file as the Yoga paper), English, NTA question IDs kept. Answers worked out and marked *unverified*. All 50 questions are in; where the key accepted more than one option, or the answer rests on judgement, the explanation says so. |
 | UGC NET (NTA) December 2021 & June 2022 cycle, Paper 1 (held 9 July 2022, slot 2) | 50 | From **NTA's question paper** (NDLI copy), English. Answers worked out and marked *unverified*. All 50 questions are in. |

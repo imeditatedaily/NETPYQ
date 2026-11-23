@@ -148,10 +148,10 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
     assert {k: sorted(v) for k, v in by_paper.items()} == {
         ("2016-July", "Paper I"): list(range(1, 61)),
         ("2017-January", "Paper I"): list(range(1, 61)),
-        ("2017-November", "Paper I"): [n for n in range(1, 51) if n != 35],       # cancelled in the official key
+        ("2017-November", "Paper I"): list(range(1, 51)),                         # Q35 cancelled in the official key, kept
         ("2018-July", "Paper I"): list(range(1, 51)),
         ("2018-December", "Paper 1 (set A)"): list(range(1, 51)),
-        ("2018-December", "Paper 1 (set B)"): [n for n in range(1, 51) if n != 45],  # flawed item left out
+        ("2018-December", "Paper 1 (set B)"): list(range(1, 51)),                 # Q45 flawed, kept with the book's answer
         ("2018-December", "Paper 1 (22 Dec, shift 1)"): list(range(1, 51)),    # Q34, Q43 scored as the key scored them
         ("2019-June", "Paper 1"): list(range(1, 51)),
         ("2019-December", "Paper 1"): list(range(1, 51)),
