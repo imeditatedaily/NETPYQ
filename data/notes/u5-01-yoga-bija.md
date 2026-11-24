@@ -14,7 +14,7 @@ The Yoga Bīja ("seed of yoga") is one of the eight haṭha texts the syllabus n
 
 ## 1. The text and its place in the Nāth tradition
 
-- **Author** — attributed to **Gorakṣanātha** (Gorakhnāth), the great teacher of the Nāth *siddha* tradition, disciple of Matsyendranātha. The Nāth path is called the **siddhi-mārga**: the opening verses say the highest state (*kaivalya*, *parama pada*) is reached by this path, not by getting lost in a "net of scriptures" (*śāstra-jāla*).
+- **Author** — attributed to **Gorakṣanātha** (Gorakhnāth), the great teacher of the Nāth *siddha* tradition, disciple of Matsyendranātha. [[PYQ: YOGA-2023JUN-P2-Q35]] The Nāth path is called the **siddhi-mārga**: the opening verses say the highest state (*kaivalya*, *parama pada*) is reached by this path, not by getting lost in a "net of scriptures" (*śāstra-jāla*).
 - **Texts attributed to Gorakṣanātha**: **Siddha Siddhānta Paddhati**, **Yoga Bīja**, Gorakṣa Śataka, Gorakṣa Saṃhitā, Amaraugha Prabodha. The Haṭha Ratnāvalī (Śrīnivāsa), Gheraṇḍa Saṃhitā (sage Gheraṇḍa) and Haṭha Pradīpikā (Svātmārāma) are by others. [[PYQ: YOGA-2021JUN-P2-S41]]
 - **Form** — a dialogue: **Pārvatī** (Mahādevī, Jagadambā, Sureśvarī) asks; **Śiva** (Viśvātīta, Viśvarūpa, Ādinātha) answers. About **190 verses** in the usual edition; your notes count **12 questions** asked by the Devī.
 - **The opening question** — "All living beings are bound by pleasure and pain in the net of māyā; how are they freed?" and "Tell the path that gives every siddhi, cuts the net of māyā, and destroys birth, death, old age and disease." (Yogaśikhā 1.1–1.2.)
