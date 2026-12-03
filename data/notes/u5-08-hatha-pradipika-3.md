@@ -130,6 +130,13 @@ Some teachers drop the throat lock and use the **tongue pressed against the fron
 
 **The three together** (3.74–3.76) — contract the base, do uḍḍīyāna, stop iḍā and piṅgalā and send the breath along the **back path** (suṣumnā). By this the breath is absorbed and there is no death, old age or disease. The three bandhas are the best, served by the great siddhas. (Siṃhāsana and a firm siddhāsana also bring the three about, 1.44 and 1.54.)
 
+**Practical points that are asked**
+- **Where each lock acts** — jālandhara at the **throat**, uḍḍīyāna at the **abdomen**, mūla at the **perineum and anus**, and the jihvā-bandha (3.22) at the **tongue and palate**. [[PYQ: YOGA-2023JUN-P2-Q02, YOGA-2021JUN-P2-S16]]
+- **Order of teaching in practice** — mūla, then uḍḍīyāna, then jālandhara, then mahābandha, which combines them. [[PYQ: YOGA-2020JUN-P2-Q134]]
+- **Uḍḍīyāna works the abdominal muscles**. [[PYQ: YOGA-2019JUN-P2-Q25]]
+- **Uḍḍīyāna and nauli** are both done with the breath held out. Both create **negative pressure in the abdomen**, which is why they are done that way. [[PYQ: YOGA-2019DEC-P2-Q139]]
+- **The bandhas are powerful means of yoga**. Their use with prāṇāyāma for bliss is true too, but it does not explain why they are powerful. [[PYQ: YOGA-2017NOV-P2-Q27]]
+
 ## 6. Viparītakaraṇī
 
 - **Sun and moon** (3.77) — whatever nectar flows from the **moon** (at the palate) is swallowed by the **sun** (at the navel), and so the body ages.
