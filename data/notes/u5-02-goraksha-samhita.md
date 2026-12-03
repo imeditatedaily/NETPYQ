@@ -30,7 +30,7 @@ The Gorakṣa Saṃhitā (also met as the *Gorakṣa Paddhati*; its first hundre
 - **Siddhāsana** (GŚ 11) — one heel pressed at the perineum (*yoni-sthāna*), the other foot above the genitals; body straight, senses restrained, steady gaze between the eyebrows; it **"breaks open the door of liberation"** (*mokṣa-kapāṭa-bhedana*).
 - **Kamalāsana / padmāsana** (GŚ 12) — right foot on the left thigh and left on the right, **hands crossed behind holding the toes** (as in baddha padmāsana), chin on the chest, gaze at the tip of the nose; it removes disease.
 
-Note for āsana questions: **svastikāsana** (both soles between thighs and calves, body straight) is from the Haṭha Pradīpikā (1.19), not one of the Gorakṣa Saṃhitā's two.
+Note for āsana questions: **svastikāsana** (both soles between thighs and calves, body straight) is from the Haṭha Pradīpikā (1.21 on the Sanskrit Texts page; 1.19 in some editions), not one of the Gorakṣa Saṃhitā's two.
 
 ## 3. The body: 29 things to know, cakras, nāḍīs and vāyus
 
