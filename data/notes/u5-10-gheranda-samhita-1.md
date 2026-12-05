@@ -155,6 +155,6 @@ Questions on this table:
 - **Like Kāmadeva** — jala-vasti and śītkrama kapālabhāti both promise a body like Kāmadeva. [[PYQ: YOGA-2022DEC-P2-Q59]]
 - **Part of the ṣaṭkarma here** — vātasāra, danta-mūla and śītkrama are; cakrī and gajakaraṇī are not (gajakaraṇī is the Haṭha Pradīpikā's). [[PYQ: YOGA-2025JUN-P2-Q097]]
 - **Verse order** — vārisāra (1.17) → danta-mūla (1.27) → vamana (1.39) → trāṭaka (1.53) → vātakrama (1.56). [[PYQ: YOGA-2025JUN-P2-Q071]]
-- **Cleansing the whole body** — NTA's key paired **vasti with bhastrā-karma** (the bellows practice). The examiner's exact source is not clear, and dhauti with vasti is the pair most notes give, so remember the key's pair. [[PYQ: YOGA-2019JUN-P2-Q68]]
+- **Cleansing the whole body** — "vasti and bhastrā-karma" is the Haṭha Ratnāvalī's pair (1.64), not the Gheraṇḍa's; see the Haṭha Ratnāvalī chapter.
 
 [[LIKELY]] The four sayings of 1.4; the unbaked pot; the seven gifts in order; the 4 + 5 + 3 + 1 dhautis; agnisāra a hundred times; khadira for the teeth; karṇa-dhauti → nāda, kapāla-randhra → divine sight; neti → khecarī-siddhi; trāṭaka → śāmbhavī; the three kapālabhātis.
