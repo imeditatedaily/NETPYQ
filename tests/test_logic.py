@@ -137,7 +137,8 @@ def test_shipped_papers_load_cleanly_with_answers_notes_and_sources():
     sep24 = [q for q in papers if q.id.startswith("YOGA-2024SEP-P2")]   # its re-exam, same session
     assert {q.session_key for q in sep24} == {"2024-June"}
     assert sorted(q.question_no for q in sep24) == list(range(51, 151))   # every question of the paper, none left out
-    assert {q.answer_source for q in sep24} == {"unverified"}
+    assert {q.answer_source for q in sep24} == {"official_key"}            # NTA's final key, matched by question ID
+    assert sorted(q.question_no for q in sep24 if q.accepted == (1, 2, 3, 4)) == [66, 131]   # dropped by NTA
 
 
 def test_shipped_paper_1_sessions_keep_their_numbering():

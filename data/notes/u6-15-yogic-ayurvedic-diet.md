@@ -43,7 +43,7 @@ The modern nutrition chapters describe *what* is in food; the yoga and Āyurveda
 | **Rājasa** | 17.9 | **pungent (kaṭu), sour (amla), salty (lavaṇa), very hot, sharp (tīkṣṇa), dry (rūkṣa), burning (vidāhin)** | pain, grief and disease |
 | **Tāmasa** | 17.10 | ***yātayāma*** (stale, kept over a *yāma* — or half-cooked), ***gatarasa*** (tasteless), ***pūti*** (putrid), ***paryuṣita*** (left overnight), ***ucchiṣṭa*** (leftovers of others), ***amedhya*** (impure) | dullness, inertia |
 
-- The verses of the Gītā on diet among the options were **6.17** and chapter **17** (keyed 17/4; strictly the food verses are 17.7–10). [[PYQ: YOGA-2024SEP-P2-Q066]]
+- The verses of the Gītā on diet among the options were **6.17** and chapter **17** (printed as 17/4; strictly the food verses are 17.7–10). NTA dropped the question because of that slip. [[PYQ: YOGA-2024SEP-P2-Q066]]
 - Food dear to the **tāmasa** person: **half-cooked (stale), tasteless, left over** (17.10). [[PYQ: YOGA-2024SEP-P2-Q117]]
 - **Rājasa food is not beneficial for a yoga practitioner**, because **pungent, salty and sharp food increases rajas**, which obstructs practice. [[PYQ: YOGA-2018JUL-P2-Q66]]
 
