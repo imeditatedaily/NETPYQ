@@ -1,0 +1,1738 @@
+[
+ {
+  "id": "P1-2024SEP-Q01",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "What is the difference between the sales of Amul and Warna in 2020? (in ₹ crore)",
+  "passage": "The following Table-I shows the sales (in ₹ crore) of ice-cream in India during the six years from 2018 to 2023, and Table-II shows the percentage market share of various companies in the sale of ice-cream in the year 2020. Based on the data in the tables, answer the questions that follow.",
+  "table": {
+   "title": "Table-I: Year-wise sale of ice-cream (₹ crore) and Table-II: Company-wise market share in 2020",
+   "columns": [
+    "Year (Table-I)",
+    "Sale (₹ crore)",
+    "Company (Table-II)",
+    "Share in 2020"
+   ],
+   "rows": [
+    [
+     "2018",
+     "7500",
+     "Amul",
+     "28%"
+    ],
+    [
+     "2019",
+     "8200",
+     "Wadilal",
+     "13%"
+    ],
+    [
+     "2020",
+     "8500",
+     "Baskin Robbins",
+     "10%"
+    ],
+    [
+     "2021",
+     "8000",
+     "Warna",
+     "6%"
+    ],
+    [
+     "2022",
+     "8500",
+     "Kwality",
+     "35%"
+    ],
+    [
+     "2023",
+     "9500",
+     "Others",
+     "8%"
+    ]
+   ]
+  },
+  "options": [
+   "1804",
+   "2380",
+   "1870",
+   "1760"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 1870**\n\nIn 2020 sales were ₹8500 crore. Amul had 28% and Warna 6%, a gap of 22 percentage points: 22% of 8500 = **1870**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "53307218817"
+ },
+ {
+  "id": "P1-2024SEP-Q02",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "What is the average annual rate of increase in the ice-cream sale in 2023 in comparison to the year 2018?",
+  "passage": "The following Table-I shows the sales (in ₹ crore) of ice-cream in India during the six years from 2018 to 2023, and Table-II shows the percentage market share of various companies in the sale of ice-cream in the year 2020. Based on the data in the tables, answer the questions that follow.",
+  "table": {
+   "title": "Table-I: Year-wise sale of ice-cream (₹ crore) and Table-II: Company-wise market share in 2020",
+   "columns": [
+    "Year (Table-I)",
+    "Sale (₹ crore)",
+    "Company (Table-II)",
+    "Share in 2020"
+   ],
+   "rows": [
+    [
+     "2018",
+     "7500",
+     "Amul",
+     "28%"
+    ],
+    [
+     "2019",
+     "8200",
+     "Wadilal",
+     "13%"
+    ],
+    [
+     "2020",
+     "8500",
+     "Baskin Robbins",
+     "10%"
+    ],
+    [
+     "2021",
+     "8000",
+     "Warna",
+     "6%"
+    ],
+    [
+     "2022",
+     "8500",
+     "Kwality",
+     "35%"
+    ],
+    [
+     "2023",
+     "9500",
+     "Others",
+     "8%"
+    ]
+   ]
+  },
+  "options": [
+   "5.33%",
+   "26.67%",
+   "6.67%",
+   "10%"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 5.33%**\n\nSales rose from 7500 to 9500, an increase of 2000, which is 2000 ÷ 7500 = 26.67% over the five years from 2018 to 2023. Averaged per year (simple average): 26.67 ÷ 5 = **5.33%**.\n\nOption (2) is the total rise, not the yearly average.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "53307218818"
+ },
+ {
+  "id": "P1-2024SEP-Q03",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "If the percentage market share of companies remains the same in 2021 as that in 2020, then what is the increase/decrease in the turnover of Amul from 2020 to 2021?",
+  "passage": "The following Table-I shows the sales (in ₹ crore) of ice-cream in India during the six years from 2018 to 2023, and Table-II shows the percentage market share of various companies in the sale of ice-cream in the year 2020. Based on the data in the tables, answer the questions that follow.",
+  "table": {
+   "title": "Table-I: Year-wise sale of ice-cream (₹ crore) and Table-II: Company-wise market share in 2020",
+   "columns": [
+    "Year (Table-I)",
+    "Sale (₹ crore)",
+    "Company (Table-II)",
+    "Share in 2020"
+   ],
+   "rows": [
+    [
+     "2018",
+     "7500",
+     "Amul",
+     "28%"
+    ],
+    [
+     "2019",
+     "8200",
+     "Wadilal",
+     "13%"
+    ],
+    [
+     "2020",
+     "8500",
+     "Baskin Robbins",
+     "10%"
+    ],
+    [
+     "2021",
+     "8000",
+     "Warna",
+     "6%"
+    ],
+    [
+     "2022",
+     "8500",
+     "Kwality",
+     "35%"
+    ],
+    [
+     "2023",
+     "9500",
+     "Others",
+     "8%"
+    ]
+   ]
+  },
+  "options": [
+   "175 crore increase",
+   "140 crore decrease",
+   "175 crore decrease",
+   "140 crore increase"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 140 crore decrease**\n\nAmul's 28% was 0.28 × 8500 = 2380 in 2020 and 0.28 × 8000 = 2240 in 2021: a **decrease of 140 crore**. (Equivalently, 28% of the 500-crore fall in total sales.)",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "53307218819"
+ },
+ {
+  "id": "P1-2024SEP-Q04",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "If the sale of Wadilal increases by 38% from 2020 to 2023, and the percent sale of other companies accordingly stands reduced, then what would be the market share of Wadilal in 2023?",
+  "passage": "The following Table-I shows the sales (in ₹ crore) of ice-cream in India during the six years from 2018 to 2023, and Table-II shows the percentage market share of various companies in the sale of ice-cream in the year 2020. Based on the data in the tables, answer the questions that follow.",
+  "table": {
+   "title": "Table-I: Year-wise sale of ice-cream (₹ crore) and Table-II: Company-wise market share in 2020",
+   "columns": [
+    "Year (Table-I)",
+    "Sale (₹ crore)",
+    "Company (Table-II)",
+    "Share in 2020"
+   ],
+   "rows": [
+    [
+     "2018",
+     "7500",
+     "Amul",
+     "28%"
+    ],
+    [
+     "2019",
+     "8200",
+     "Wadilal",
+     "13%"
+    ],
+    [
+     "2020",
+     "8500",
+     "Baskin Robbins",
+     "10%"
+    ],
+    [
+     "2021",
+     "8000",
+     "Warna",
+     "6%"
+    ],
+    [
+     "2022",
+     "8500",
+     "Kwality",
+     "35%"
+    ],
+    [
+     "2023",
+     "9500",
+     "Others",
+     "8%"
+    ]
+   ]
+  },
+  "options": [
+   "17.5%",
+   "18%",
+   "16.94%",
+   "16.05%"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 16.05%**\n\nWadilal sold 13% of 8500 = 1105 in 2020. A 38% rise gives 1105 × 1.38 = 1524.9. Out of the 2023 total of 9500, that is 1524.9 ÷ 9500 ≈ **16.05%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "53307218820"
+ },
+ {
+  "id": "P1-2024SEP-Q05",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The market share of companies in 2023 is same as in 2020. In 2024, the ice-cream sale increases by 10% but the market share of Amul falls to 23%. What is the percentage change in the turnover of Amul from 2023 to 2024?",
+  "passage": "The following Table-I shows the sales (in ₹ crore) of ice-cream in India during the six years from 2018 to 2023, and Table-II shows the percentage market share of various companies in the sale of ice-cream in the year 2020. Based on the data in the tables, answer the questions that follow.",
+  "table": {
+   "title": "Table-I: Year-wise sale of ice-cream (₹ crore) and Table-II: Company-wise market share in 2020",
+   "columns": [
+    "Year (Table-I)",
+    "Sale (₹ crore)",
+    "Company (Table-II)",
+    "Share in 2020"
+   ],
+   "rows": [
+    [
+     "2018",
+     "7500",
+     "Amul",
+     "28%"
+    ],
+    [
+     "2019",
+     "8200",
+     "Wadilal",
+     "13%"
+    ],
+    [
+     "2020",
+     "8500",
+     "Baskin Robbins",
+     "10%"
+    ],
+    [
+     "2021",
+     "8000",
+     "Warna",
+     "6%"
+    ],
+    [
+     "2022",
+     "8500",
+     "Kwality",
+     "35%"
+    ],
+    [
+     "2023",
+     "9500",
+     "Others",
+     "8%"
+    ]
+   ]
+  },
+  "options": [
+   "9.64% increase",
+   "9.64% decrease",
+   "17.86% increase",
+   "17.86% decrease"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 9.64% decrease**\n\n2023: Amul has 28% of 9500 = 2660. 2024: total sales are 9500 × 1.1 = 10450 and Amul has 23% of it, 2403.5. Change = (2403.5 − 2660) ÷ 2660 ≈ −9.64%: a **9.64% decrease**.\n\nShortcut: (1.1 × 23) ÷ 28 = 0.9036, a fall of 9.64%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "53307218821"
+ },
+ {
+  "id": "P1-2024SEP-Q06",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Arrange the steps of the cycle of self regulated learning in logical order?",
+  "items": [
+   "Setting goals",
+   "Regulating learning",
+   "Enacting tactics and strategies",
+   "Analysing the task",
+   "Devising plans"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(E), (D), (B), (A), (C)",
+   "(B), (C), (E), (D), (A)",
+   "(D), (A), (E), (C), (B)",
+   "(A), (E), (C), (B), (D)"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (D), (A), (E), (C), (B)**\n\nA self-regulated learner first **analyses the task** (D), then **sets goals** (A) and **devises plans** (E), **carries out tactics and strategies** (C), and finally **monitors and regulates the learning** (B), adjusting before the next round. This is the plan–act–reflect loop of models such as Zimmerman's.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Educational thinkers and learning theories",
+  "nta_question_id": "53307218822"
+ },
+ {
+  "id": "P1-2024SEP-Q07",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "When the content that we have previously learned interferes with the recall of something newly learned then the interference is:",
+  "options": [
+   "Retroactive Inhibition",
+   "Proactive Inhibition",
+   "Attention Inhibition",
+   "Response Inhibition"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Proactive Inhibition**\n\nInterference that works **forward**, old learning disturbing the recall of new learning, is **proactive inhibition**. Retroactive inhibition is the reverse: new learning disturbs the recall of what was learned earlier.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "53307218823"
+ },
+ {
+  "id": "P1-2024SEP-Q08",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Anna sits at her kitchen table and is able to think about what she needs to buy from the grocery stores. She is using her ability to:",
+  "options": [
+   "Recognise",
+   "Recite",
+   "Recall",
+   "Memorize"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Recall**\n\nShe brings the list to mind with no cue in front of her, which is **recall** (retrieval without prompts). Recognition needs the item to be present: she would recognise the goods on the shelf.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "53307218824"
+ },
+ {
+  "id": "P1-2024SEP-Q09",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The contents of Swayamprabha Channel-11 with the theme of 'Social Sciences and Humanities' are provided by:",
+  "options": [
+   "CEC, New Delhi",
+   "IGNOU, New Delhi",
+   "IIT, Delhi",
+   "IIT, Madras"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) IGNOU, New Delhi**\n\nEach SWAYAM Prabha DTH channel has a content partner. NTA's final key gives **IGNOU** for channel 11 (social sciences and humanities). CEC and the IITs run other channels of the network.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Online, distance and ICT-based education",
+  "nta_question_id": "53307218825"
+ },
+ {
+  "id": "P1-2024SEP-Q10",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "In a biology class, a teacher wants to conduct a formative assessment to gauge students understanding of cell structure and function. Which of the following tools would be most effective for creating interactive quizzes with immediate feedback?",
+  "items": [
+   "Google forms",
+   "Adobe Illustrator",
+   "Kahoot",
+   "Audacity",
+   "Camtasia"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(B), (C) and (E) Only",
+   "(A), (C), (D) and (E) Only",
+   "(A) and (C) Only",
+   "(B), (D) and (E) Only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (A) and (C) Only**\n\n**Google Forms** (quiz mode with auto-grading) and **Kahoot** (game-style live quizzes) both give instant feedback. Adobe Illustrator is for graphic design, Audacity for audio editing and Camtasia for screen recording and video editing.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Online, distance and ICT-based education",
+  "nta_question_id": "53307218826"
+ },
+ {
+  "id": "P1-2024SEP-Q11",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which of the following represents the epistemological orientation of qualitative research?",
+  "options": [
+   "Deductivism",
+   "Positivism",
+   "Objectivism",
+   "Interpretivism"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Interpretivism**\n\nQualitative research holds that social reality is known through the meanings people give it, so its theory of knowledge is **interpretivism**. Positivism and deductivism belong to the quantitative tradition, and objectivism is an ontological position (reality exists apart from actors), not an epistemology of qualitative work.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types",
+  "nta_question_id": "53307218827"
+ },
+ {
+  "id": "P1-2024SEP-Q12",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In many studies that span a long period of time, participants in the study may leave. This constitutes which of the following threats to internal validity?",
+  "options": [
+   "Testing",
+   "Instrumentation",
+   "Mortality",
+   "Maturation"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Mortality**\n\nLoss of participants during a study is **(experimental) mortality**, also called attrition. It threatens internal validity because those who drop out may differ from those who stay. Maturation is change within the participants over time; testing and instrumentation concern the measures.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "53307218828"
+ },
+ {
+  "id": "P1-2024SEP-Q13",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Identify the correct order of the following information about a research article, according to the APA style of writing journal article references.",
+  "items": [
+   "Volume number",
+   "Year of publication",
+   "DOI",
+   "Title of article",
+   "Name of journal"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(C), (D), (B), (A), (E)",
+   "(B), (D), (E), (A), (C)",
+   "(D), (E), (A), (B), (C)",
+   "(D), (E), (C), (A), (B)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (B), (D), (E), (A), (C)**\n\nAn APA journal reference runs: Author, A. A. (**Year**). **Title of article**. ***Journal Name***, ***volume***(issue), pages. **https://doi.org/…** After the author, then, the order is year, title, journal, volume, DOI.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences",
+  "nta_question_id": "53307218829"
+ },
+ {
+  "id": "P1-2024SEP-Q14",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Identify the continuous variables.",
+  "items": [
+   "Number of tails obtained in hundred tosses of a coin",
+   "Weight of students in a school",
+   "Marks scored by students in an objective type examination",
+   "Height of plants in an agricultural field"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A) and (B) Only",
+   "(C) and (D) Only",
+   "(A) and (C) Only",
+   "(B) and (D) Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (B) and (D) Only**\n\nA continuous variable can take any value in a range: **weight** and **height** are measured, not counted. The number of tails and marks in an objective test are counts in whole steps, so they are discrete.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "53307218830"
+ },
+ {
+  "id": "P1-2024SEP-Q15",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Identify the non-parametric tests used in statistical analysis.",
+  "items": [
+   "Chi-square test",
+   "U-test",
+   "H-test",
+   "t-test"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A) and (B) Only",
+   "(B) and (C) Only",
+   "(C) and (D) Only",
+   "(A) and (D) Only"
+  ],
+  "correct_answer": 2,
+  "accepted_answers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "detailed_explanation": "**Answer: (2) (B) and (C) Only**\n\n**NTA dropped this question**, so every option scores, as it did in the exam.\n\nThree of the four are non-parametric: the **chi-square test**, the **Mann–Whitney U-test** and the **Kruskal–Wallis H-test**. Only the t-test is parametric. No option names all three (A, B and C), which is why the question was dropped. Option (2) is shown as the answer because it names two of them and no parametric test.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing",
+  "nta_question_id": "53307218831"
+ },
+ {
+  "id": "P1-2024SEP-Q16",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "A cartoon is of:",
+  "options": [
+   "High definition.",
+   "Low definition",
+   "Neutral definition",
+   "Negative definition"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Low definition**\n\nIn Marshall McLuhan's terms a cartoon gives very little visual data, so the viewer has to fill in the rest: it is a **low-definition** (\"cool\") form. A photograph, rich in detail, is high definition.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "53307218832"
+ },
+ {
+  "id": "P1-2024SEP-Q17",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The period of time when a communication network becomes inoperative, is referred to as:",
+  "options": [
+   "Time fit",
+   "Uptime",
+   "Downtime",
+   "Loadtime"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Downtime**\n\n**Downtime** is the time a network or system is unavailable. Uptime is the opposite: the time it is working.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "53307218833"
+ },
+ {
+  "id": "P1-2024SEP-Q18",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following concepts are related to mass communication?",
+  "items": [
+   "Global village",
+   "Medium is the message",
+   "The extension of man",
+   "Pop culture prophet"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (D) Only",
+   "(A), (B) and (C) Only",
+   "(B), (C) and (D) Only",
+   "(A) and (B) Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (A), (B) and (C) Only**\n\n**Global village**, **the medium is the message** and **the extensions of man** (from *Understanding Media: The Extensions of Man*, 1964) are Marshall McLuhan's core ideas about mass media. NTA's key leaves out 'pop culture prophet', a label the press gave McLuhan himself rather than a concept of mass communication.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "53307218834"
+ },
+ {
+  "id": "P1-2024SEP-Q19",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "As a mode of communication, drama has four forms from the western perspective. They are:",
+  "items": [
+   "Tragedy",
+   "Comedy",
+   "Serious drama",
+   "Melodrama",
+   "Character drama"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (B), (C), (D) Only",
+   "(B), (C), (E) Only",
+   "(A), (C), (D), (E) Only",
+   "(A), (B), (D), (E) Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (A), (B), (C), (D) Only**\n\nThe usual western classification has four dramatic forms: **tragedy, comedy, serious drama and melodrama**. 'Character drama' is not one of the four.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication",
+  "nta_question_id": "53307218835"
+ },
+ {
+  "id": "P1-2024SEP-Q20",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Identify the correct chronological sequence of the following:",
+  "items": [
+   "Launch of Twitter",
+   "Launch of Facebook",
+   "Appearance of social network sites",
+   "Launch of Sputnik",
+   "'War of the worlds' broadcast"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (C), (B), (E), (D)",
+   "(E), (D), (C), (B), (A)",
+   "(B), (E), (D), (A), (C)",
+   "(C), (B), (A), (D), (E)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (E), (D), (C), (B), (A)**\n\nOrson Welles's radio play ***The War of the Worlds*** went out in 1938 (E); **Sputnik** was launched in 1957 (D); the first social network sites, such as SixDegrees, appeared in 1997 (C); **Facebook** launched in 2004 (B) and **Twitter** in 2006 (A).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "53307218836"
+ },
+ {
+  "id": "P1-2024SEP-Q21",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Three successive discounts of 15%, 20% and 40% on the marked price of an item are equivalent to a single discount of:",
+  "options": [
+   "75%",
+   "40.8%",
+   "59.2%",
+   "67.5%"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 59.2%**\n\nThe buyer pays 0.85 × 0.80 × 0.60 = 0.408 of the marked price, i.e. 40.8%. The single equivalent discount is 100 − 40.8 = **59.2%**.\n\nOption (2) is the price paid, not the discount.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "53307218837"
+ },
+ {
+  "id": "P1-2024SEP-Q22",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "15 men working 8 hours per day complete a piece of work in 18 days. To complete the same work in 6 days, working 12 hours a day, the number of men required will be:",
+  "options": [
+   "24 men",
+   "26 men",
+   "28 men",
+   "30 men"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 30 men**\n\nThe work needs 15 × 8 × 18 = 2160 man-hours. In 6 days of 12 hours (72 hours), 2160 ÷ 72 = **30 men** are needed.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "53307218838"
+ },
+ {
+  "id": "P1-2024SEP-Q23",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Find the next term in the series:\n\n2Z5, 7Y7, 14X9, 23W11, 34V13, (?)",
+  "options": [
+   "27U24",
+   "45U15",
+   "47U15",
+   "47U14"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 47U15**\n\nThree parts move separately. The first numbers 2, 7, 14, 23, 34 grow by 5, 7, 9, 11, so the next is 34 + 13 = **47**. The letters run backwards Z, Y, X, W, V, so next is **U**. The last numbers 5, 7, 9, 11, 13 grow by 2, so next is **15**. The term is **47U15**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series",
+  "nta_question_id": "53307218839"
+ },
+ {
+  "id": "P1-2024SEP-Q24",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In a certain coding language, if the word 'TREND' is coded as 'QUBQA', then the word 'STRAY' will be coded as:",
+  "options": [
+   "PVPDV",
+   "PWPDW",
+   "PWODV",
+   "QWPEW"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) PWODV**\n\nThe letters shift −3, +3, −3, +3, −3 in turn: T→Q, R→U, E→B, N→Q, D→A. For STRAY: S−3 = P, T+3 = W, R−3 = O, A+3 = D, Y−3 = V, giving **PWODV**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding",
+  "nta_question_id": "53307218840"
+ },
+ {
+  "id": "P1-2024SEP-Q25",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "A person travels from X to Y at a speed of 30 km/hr and returns from Y to X by increasing his speed by 50%. His average speed during the journey is:",
+  "options": [
+   "37.5 km/hr",
+   "37 km/hr",
+   "36 km/hr",
+   "38 km/hr"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 36 km/hr**\n\nThe return speed is 30 × 1.5 = 45 km/h. Over equal distances the average speed is the harmonic mean: 2 × 30 × 45 ÷ (30 + 45) = 2700 ÷ 75 = **36 km/h**.\n\nOption (1) is the simple average of the two speeds, which is wrong here because the slower leg takes more time.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "53307218841"
+ },
+ {
+  "id": "P1-2024SEP-Q26",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Identify the fallacy committed in the statement given below:\n\n\"People who lack arrogance are intelligent because intelligent people do not have arrogance\"",
+  "options": [
+   "Equivocation",
+   "Fallacy of division",
+   "Begging the question",
+   "Fallacy of composition"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Begging the question**\n\nThe reason only restates the conclusion in other words. Something like it is assumed rather than shown, so the argument is circular: **begging the question** (*petitio principii*). (Strictly, the premise is the converse of the conclusion, but no new support is offered.)",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument",
+  "nta_question_id": "53307218842"
+ },
+ {
+  "id": "P1-2024SEP-Q27",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which of the following propositions is contrary to the proposition \"All cows are herbivores\"?",
+  "options": [
+   "All herbivores are cows.",
+   "Some cows are herbivores.",
+   "Some cows are not herbivores.",
+   "No cows are herbivores."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) No cows are herbivores.**\n\nOn the square of opposition the contrary of an A proposition (All S are P) is the E proposition with the same terms: **No cows are herbivores**. Contraries cannot both be true but can both be false. 'Some cows are not herbivores' (O) is the contradictory; 'Some cows are herbivores' (I) is the subaltern.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "53307218843"
+ },
+ {
+  "id": "P1-2024SEP-Q28",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are logically equivalent?",
+  "items": [
+   "All cows are herbivores.",
+   "All herbivores are cows.",
+   "Some herbivores are cows.",
+   "No cows are non-herbivores."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A) and (B) Only",
+   "(B) and (D) Only",
+   "(B) and (C) Only",
+   "(A) and (D) Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (A) and (D) Only**\n\n'No cows are non-herbivores' is the **obverse** of 'All cows are herbivores', and obversion always gives an equivalent statement. 'All herbivores are cows' is the converse of an A proposition, which is not valid, and 'Some herbivores are cows' follows from A only by limitation, so it is not equivalent.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "53307218844"
+ },
+ {
+  "id": "P1-2024SEP-Q29",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following propositions cannot both be false, though they can both be true?",
+  "items": [
+   "All cows are herbivores.",
+   "No cows are herbivores.",
+   "Some cows are herbivores.",
+   "Some cows are not herbivores."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A) and (D) Only",
+   "(C) and (D) Only",
+   "(B) and (C) Only",
+   "(A) and (C) Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (C) and (D) Only**\n\nThat is the relation of **subcontraries**, the I and O propositions: 'Some cows are herbivores' and 'Some cows are not herbivores'. A and E (contraries) can both be false but not both true; A and O, or E and I, are contradictories.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "53307218845"
+ },
+ {
+  "id": "P1-2024SEP-Q30",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "According to classical Indian Philosophy the source of knowledge based on cognition of an object, similar to another one which is already known to the cognizer is known as:",
+  "options": [
+   "Sabda",
+   "Pratyaksa",
+   "Anumana",
+   "Upamāna"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Upamāna**\n\n**Upamāna** (comparison) is knowledge from similarity: told that a gavaya looks like a cow, one recognises the gavaya on seeing it. Pratyakṣa is perception, anumāna inference and śabda verbal testimony.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "53307218846"
+ },
+ {
+  "id": "P1-2024SEP-Q31",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which of the following electronic technologies is the key technology for making the fourth generation electronic computer?",
+  "options": [
+   "Transistor based",
+   "Integrated Circuit (IC) based",
+   "Vacuum Tube based",
+   "Microprocessor based"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Microprocessor based**\n\nThe generations: vacuum tubes (first), transistors (second), integrated circuits (third) and **microprocessors**, i.e. VLSI chips, (fourth, from the 1970s).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "53307218847"
+ },
+ {
+  "id": "P1-2024SEP-Q32",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Many websites require the following to be completed:\n\nI'm not a robot.\n\nThis is an example of which data issue?",
+  "options": [
+   "Accuracy",
+   "Matching",
+   "Quality",
+   "Security"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Security**\n\nThe 'I'm not a robot' box is a **CAPTCHA**, a test that separates people from bots to keep automated attacks, spam and fake sign-ups out. It is a **security** measure.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security",
+  "nta_question_id": "53307218848"
+ },
+ {
+  "id": "P1-2024SEP-Q33",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Identify the sequence of words A–E that correctly fills the blanks in the following paragraph:\n\n______ is small amount of memory located on the CPU itself. ______ is a form of ROM that is commonly used in embedded devices such as washing machines, smart phones, etc. ______ is mainly used in a PC to store the tiny OS called the BIOS. ______ is a storage allocation scheme in which secondary memory can be addressed as though it were part of the main memory. ______ is a type of very fast memory that is used to temporarily hold data about currently running programs.",
+  "items": [
+   "ROM",
+   "RAM",
+   "Cache memory",
+   "Flash memory",
+   "Virtual memory"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(D), (C), (A), (E), (B)",
+   "(C), (D), (A), (E), (B)",
+   "(C), (D), (B), (E), (A)",
+   "(B), (D), (A), (C), (E)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (C), (D), (A), (E), (B)**\n\nMemory on the CPU itself is **cache** (C); the ROM-type memory in embedded devices is **flash** (D); the chip holding the BIOS is **ROM** (A); addressing disk space as if it were main memory is **virtual memory** (E); and the fast working store for running programs is **RAM** (B).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "53307218849"
+ },
+ {
+  "id": "P1-2024SEP-Q34",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "If (L)M represents a number L in base-M number system, then which of the following numbers are equivalent to (19)16?",
+  "items": [
+   "(11001)2",
+   "(201)3",
+   "(121)4",
+   "(101)5",
+   "(25)10"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (C) and (E) Only",
+   "(B) and (D) Only",
+   "(A), (B) and (D) Only",
+   "(A), (B), (C), (D) and (E)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (A), (C) and (E) Only**\n\n(19)₁₆ = 1 × 16 + 9 = **25**. Checking each: (11001)₂ = 16 + 8 + 1 = **25** ✓; (201)₃ = 18 + 0 + 1 = 19 ✗; (121)₄ = 16 + 8 + 1 = **25** ✓; (101)₅ = 25 + 0 + 1 = 26 ✗; (25)₁₀ = **25** ✓. So A, C and E.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Number systems and data representation",
+  "nta_question_id": "53307218850"
+ },
+ {
+  "id": "P1-2024SEP-Q35",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List-I with List-II.",
+  "lists": {
+   "list_i": {
+    "title": "List-I (Computer Terms)",
+    "items": [
+     "Motherboard",
+     "BIOS",
+     "CMOS",
+     "HTTP"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List-II (Purpose)",
+    "items": [
+     "Stores the date, time and system configuration for BIOS",
+     "Allows processor and other hardware to function and communicate with each other",
+     "Transfer the contents of web pages into a web browser for viewing",
+     "Initializes and tests the system hardware components and loads an OS when a computer is turned on"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-II, B-IV, C-I, D-III**\n\nThe **motherboard** connects the processor and other hardware so they can work together (II); the **BIOS** tests the hardware at start-up and loads the operating system (IV); the **CMOS** chip keeps the date, time and settings the BIOS uses (I); **HTTP** carries web pages to the browser (III).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "53307218851"
+ },
+ {
+  "id": "P1-2024SEP-Q36",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In Kyoto protocol, how much target was fixed for the reduction of concentration of Green House Gases (GHGs) below 1990 level, during first commitment period 2008-12 by state parties?",
+  "options": [
+   "1.0%",
+   "5.2%",
+   "10.4%",
+   "20.0%"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 5.2%**\n\nIn the Kyoto Protocol's first commitment period (2008–2012), the industrialised (Annex I) countries undertook to cut their greenhouse-gas emissions by an average of **5.2%** below 1990 levels. (The Doha Amendment later set at least 18% for 2013–2020.)",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements",
+  "nta_question_id": "53307218852"
+ },
+ {
+  "id": "P1-2024SEP-Q37",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following are biogas?",
+  "items": [
+   "Marsh Gas",
+   "Swamp Gas",
+   "Producer Gas",
+   "Compost Gas",
+   "Flue Gas"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (B) and (D) Only",
+   "(B), (C) and (E) Only",
+   "(A), (C) and (E) Only",
+   "(C), (D) and (E) Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (A), (B) and (D) Only**\n\nBiogas, mostly methane, comes from the anaerobic decay of organic matter: **marsh gas**, **swamp gas** and **compost (digester) gas** are all names for it. Producer gas is made by partly burning coal or biomass in air (mainly CO and N₂), and flue gas is exhaust from combustion.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets",
+  "nta_question_id": "53307218853"
+ },
+ {
+  "id": "P1-2024SEP-Q38",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is considered to be the finest particulate matter?",
+  "options": [
+   "Fine mode particles",
+   "Nucleation mode particles",
+   "Aitken mode particles",
+   "Accumulation mode particles"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Nucleation mode particles**\n\nAerosol size modes run from smallest to largest: **nucleation mode** (below about 0.01 µm, newly formed from gases), Aitken mode (about 0.01–0.1 µm), accumulation mode (about 0.1–1 µm) and coarse mode. 'Fine mode' is the umbrella term for everything below about 2.5 µm.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "53307218854"
+ },
+ {
+  "id": "P1-2024SEP-Q39",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is an example of natural climate forcing?",
+  "options": [
+   "Green House Gases",
+   "Volcanic eruptions",
+   "Land use changes",
+   "Tropospheric aerosols"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Volcanic eruptions**\n\n**Volcanic eruptions** push sulphate aerosols into the stratosphere and cool the climate. They are a natural forcing, like changes in solar output. The rise in greenhouse gases, land-use change and most tropospheric aerosols are human-made (anthropogenic) forcings.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements",
+  "nta_question_id": "53307218855"
+ },
+ {
+  "id": "P1-2024SEP-Q40",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following are true about Pyrolysis?",
+  "items": [
+   "It produces less air pollution than complete incineration.",
+   "It is done in the presence of oxygen.",
+   "Instead of oxidation a complex series of decomposition and other chemical reactions take place.",
+   "Pyrolysis many times generates useful materials.",
+   "Pyrolysis is a high temperature thermal process, an alternative to incineration."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (B), (C) and (D) Only",
+   "(A), (C), (D) and (E) Only",
+   "(B), (C), (D) and (E) Only",
+   "(A), (B) and (E) Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (A), (C), (D) and (E) Only**\n\nPyrolysis is the thermal breakdown of waste at high temperature **without oxygen**, so statement B is false. Instead of burning, the material decomposes through a series of reactions (C), into useful products such as oil, gas and char (D). It is an alternative to incineration (E) and pollutes the air less than full combustion (A).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "53307218856"
+ },
+ {
+  "id": "P1-2024SEP-Q41",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The first foreign university to set up its campus at GIFT City, Gujarat, is:",
+  "options": [
+   "London University, Britain",
+   "Queen's University, Ireland",
+   "Deakin University, Australia",
+   "Moscow University, Russia"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Deakin University, Australia**\n\n**Deakin University** of Australia was the first foreign university to open a campus in GIFT City (Gandhinagar), under the IFSCA rules for international branch campuses, in 2023–24. The University of Wollongong followed soon after.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "53307218857"
+ },
+ {
+  "id": "P1-2024SEP-Q42",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The National Education Policy 2020 recommended moving towards:",
+  "options": [
+   "Suburban Universities",
+   "Single discipline Universities",
+   "Multi-disciplinary Universities",
+   "Specialised Universities"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Multi-disciplinary Universities**\n\nNEP 2020 asks for higher education to move into large **multidisciplinary universities** and colleges, phasing out single-stream institutions.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "53307218858"
+ },
+ {
+  "id": "P1-2024SEP-Q43",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Identify the public sector universities from the following that have the highest number of collaboration with foreign universities.",
+  "items": [
+   "Indian Institute of Technology, Kanpur",
+   "Indian Institute of Science, Bengaluru",
+   "Pondicherry University, Pondicherry",
+   "North-Eastern Hill University, Shillong",
+   "Gujarat Vidyapeeth, Gujarat"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (B), (C) Only",
+   "(B), (C), (D) Only",
+   "(C), (D), (E) Only",
+   "(A), (D), (E) Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (A), (B), (C) Only**\n\nNTA's final key gives **IIT Kanpur, IISc Bengaluru and Pondicherry University**. The IITs and IISc have the widest networks of foreign partners, and Pondicherry University, a central university, has an unusually large number of international MoUs.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "53307218859"
+ },
+ {
+  "id": "P1-2024SEP-Q44",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following come under the category of stand-alone professional universities?",
+  "items": [
+   "Universities of Journalism",
+   "Law Universities",
+   "Health Science Universities",
+   "Technical Universities",
+   "Homeopathy Universities"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "(A), (B), (C) Only",
+   "(A), (B), (D) Only",
+   "(C), (D), (E) Only",
+   "(B), (C), (D) Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (B), (C), (D) Only**\n\nNEP 2020 (para 20.5) names the stand-alone professional universities as **technical, health science, legal and agricultural** universities, and says they too should aim to become multidisciplinary. So **law, health science and technical** universities, B, C and D.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "53307218860"
+ },
+ {
+  "id": "P1-2024SEP-Q45",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List-I with List-II.",
+  "lists": {
+   "list_i": {
+    "title": "List-I (Commission/Committee)",
+    "items": [
+     "University Education Commission (1948-49)",
+     "Sanskrit Commission",
+     "Education Commission (1964-66)",
+     "Committee on Higher Education for Rural Areas (1954)"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List-II (Chairperson)",
+    "items": [
+     "D. S. Kothari",
+     "K. L. Shrimali",
+     "S. Radhakrishnan",
+     "Suniti Kumar Chatterji"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-III, B-IV, C-I, D-II**\n\nThe **University Education Commission** (1948–49) was chaired by **S. Radhakrishnan** (III); the **Sanskrit Commission** (1956–57) by **Suniti Kumar Chatterji** (IV); the **Education Commission** (1964–66) by **D. S. Kothari** (I); and the **Committee on Higher Education for Rural Areas** (1954) by **K. L. Shrimali** (II).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "53307218861"
+ },
+ {
+  "id": "P1-2024SEP-Q46",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Main aim of Santiniketan can be stated as:",
+  "passage": "Read the following passage and answer the questions given below:\n\nSantiniketan attempted to produce a culture, which was Bengali/Indian in its construction and approach yet significant to the modern world. In 1912, Rabindranath established an institution called Ashram-Sammilani. It was a body of elected students with teachers in-charge to look after the functioning of the school. Students' Unions are primarily concerned with student interest; they—or any other union, for that matter—are formed to protect their rights against the authority's misuse of power. There was a court run by the elected student body. Whenever there was a complaint of any serious offence, the court had its session with the accused in some quiet place after dinner. The Sammilani met twice a month—once on new-moon nights, the other on full-moon nights. During Rabindranath's long stay at Silaidaha among the villagers he realised that only self-sufficiency, self-rule and self-respect could free our rural population from their weakness, poverty and sense of inferiority; that it was society that should rule, not the state imported from Europe. Sriniketan—Visva-Bharati's rural development/reconstruction programme started in 1922. Rabindranath applied the principles of the co-operative movement to Sriniketan; and as we know he applied it everywhere—equal respect for everybody, equal participation, equal distribution of material and spiritual wealth.",
+  "options": [
+   "To spread the culture of Kolkata.",
+   "To completely ignore the western influences",
+   "To emphasize on a culture that was Bengali/Indian yet significant to the modern world",
+   "To focus only on the traditional folk culture"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) To emphasize on a culture that was Bengali/Indian yet significant to the modern world**\n\nThe opening sentence says Santiniketan tried to build a culture that was **Bengali/Indian in construction yet significant to the modern world**. It neither rejected the West nor confined itself to folk culture.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "53307218863"
+ },
+ {
+  "id": "P1-2024SEP-Q47",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Aim of Ashram-Sammilani was:",
+  "passage": "Read the following passage and answer the questions given below:\n\nSantiniketan attempted to produce a culture, which was Bengali/Indian in its construction and approach yet significant to the modern world. In 1912, Rabindranath established an institution called Ashram-Sammilani. It was a body of elected students with teachers in-charge to look after the functioning of the school. Students' Unions are primarily concerned with student interest; they—or any other union, for that matter—are formed to protect their rights against the authority's misuse of power. There was a court run by the elected student body. Whenever there was a complaint of any serious offence, the court had its session with the accused in some quiet place after dinner. The Sammilani met twice a month—once on new-moon nights, the other on full-moon nights. During Rabindranath's long stay at Silaidaha among the villagers he realised that only self-sufficiency, self-rule and self-respect could free our rural population from their weakness, poverty and sense of inferiority; that it was society that should rule, not the state imported from Europe. Sriniketan—Visva-Bharati's rural development/reconstruction programme started in 1922. Rabindranath applied the principles of the co-operative movement to Sriniketan; and as we know he applied it everywhere—equal respect for everybody, equal participation, equal distribution of material and spiritual wealth.",
+  "options": [
+   "To function as a typical student union",
+   "To talk about the student's rights",
+   "To look after the functioning of the school with a body of elected students and teachers in-charge",
+   "To manage the financial situation of the institution"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) To look after the functioning of the school with a body of elected students and teachers in-charge**\n\nThe passage defines Ashram-Sammilani as a body of elected students, with teachers in charge, **to look after the functioning of the school**. It contrasts this with ordinary students' unions, which exist to protect rights.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "53307218864"
+ },
+ {
+  "id": "P1-2024SEP-Q48",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "How often did the Ashram-Sammilani meet?",
+  "passage": "Read the following passage and answer the questions given below:\n\nSantiniketan attempted to produce a culture, which was Bengali/Indian in its construction and approach yet significant to the modern world. In 1912, Rabindranath established an institution called Ashram-Sammilani. It was a body of elected students with teachers in-charge to look after the functioning of the school. Students' Unions are primarily concerned with student interest; they—or any other union, for that matter—are formed to protect their rights against the authority's misuse of power. There was a court run by the elected student body. Whenever there was a complaint of any serious offence, the court had its session with the accused in some quiet place after dinner. The Sammilani met twice a month—once on new-moon nights, the other on full-moon nights. During Rabindranath's long stay at Silaidaha among the villagers he realised that only self-sufficiency, self-rule and self-respect could free our rural population from their weakness, poverty and sense of inferiority; that it was society that should rule, not the state imported from Europe. Sriniketan—Visva-Bharati's rural development/reconstruction programme started in 1922. Rabindranath applied the principles of the co-operative movement to Sriniketan; and as we know he applied it everywhere—equal respect for everybody, equal participation, equal distribution of material and spiritual wealth.",
+  "options": [
+   "Once a year",
+   "Twice a month",
+   "Weekly",
+   "Monthly"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Twice a month**\n\nIt met **twice a month**: once on the new-moon night and once on the full-moon night.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "53307218865"
+ },
+ {
+  "id": "P1-2024SEP-Q49",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "What did Rabindranath Tagore realize while he stayed in Silaidaha?",
+  "passage": "Read the following passage and answer the questions given below:\n\nSantiniketan attempted to produce a culture, which was Bengali/Indian in its construction and approach yet significant to the modern world. In 1912, Rabindranath established an institution called Ashram-Sammilani. It was a body of elected students with teachers in-charge to look after the functioning of the school. Students' Unions are primarily concerned with student interest; they—or any other union, for that matter—are formed to protect their rights against the authority's misuse of power. There was a court run by the elected student body. Whenever there was a complaint of any serious offence, the court had its session with the accused in some quiet place after dinner. The Sammilani met twice a month—once on new-moon nights, the other on full-moon nights. During Rabindranath's long stay at Silaidaha among the villagers he realised that only self-sufficiency, self-rule and self-respect could free our rural population from their weakness, poverty and sense of inferiority; that it was society that should rule, not the state imported from Europe. Sriniketan—Visva-Bharati's rural development/reconstruction programme started in 1922. Rabindranath applied the principles of the co-operative movement to Sriniketan; and as we know he applied it everywhere—equal respect for everybody, equal participation, equal distribution of material and spiritual wealth.",
+  "options": [
+   "Only education can uplift the society.",
+   "Society should rule, not the state imported from Europe.",
+   "Industrialization is the major key to prosperity.",
+   "Traditional model of governance is the best approach."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Society should rule, not the state imported from Europe.**\n\nAt Silaidaha he concluded that only self-sufficiency, self-rule and self-respect could free the villagers, and that **society should rule, not a state imported from Europe**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "53307218866"
+ },
+ {
+  "id": "P1-2024SEP-Q50",
+  "subject": "paper1",
+  "exam_year": 2024,
+  "exam_cycle": "June",
+  "paper": "Paper 1 (re-exam, 4 Sep 2024)",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2024 cycle, re-exam held 21 August – 4 September 2024 after the 18 June pen-and-paper exam was cancelled. This is Paper 1 (General Paper on Teaching and Research Aptitude) of 4 September 2024, second shift (the Yoga (100) session): 50 questions, English version of NTA's master question paper (NDLI copy in the notes folder, \"june 2024.pdf\"), question numbers as printed. Answers follow NTA's final answer key for this shift (Yoga (100), shift 2, exam date 04.09.2024, the key on which the result was compiled; question IDs matched). NTA dropped Q15, so every option scores on it."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "What principles did Rabindranath Tagore apply to Sriniketan's rural development program?",
+  "passage": "Read the following passage and answer the questions given below:\n\nSantiniketan attempted to produce a culture, which was Bengali/Indian in its construction and approach yet significant to the modern world. In 1912, Rabindranath established an institution called Ashram-Sammilani. It was a body of elected students with teachers in-charge to look after the functioning of the school. Students' Unions are primarily concerned with student interest; they—or any other union, for that matter—are formed to protect their rights against the authority's misuse of power. There was a court run by the elected student body. Whenever there was a complaint of any serious offence, the court had its session with the accused in some quiet place after dinner. The Sammilani met twice a month—once on new-moon nights, the other on full-moon nights. During Rabindranath's long stay at Silaidaha among the villagers he realised that only self-sufficiency, self-rule and self-respect could free our rural population from their weakness, poverty and sense of inferiority; that it was society that should rule, not the state imported from Europe. Sriniketan—Visva-Bharati's rural development/reconstruction programme started in 1922. Rabindranath applied the principles of the co-operative movement to Sriniketan; and as we know he applied it everywhere—equal respect for everybody, equal participation, equal distribution of material and spiritual wealth.",
+  "options": [
+   "Centralized governance",
+   "Industrial growth",
+   "Equal respect, participation and distribution of wealth",
+   "Personal growth over community welfare"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Equal respect, participation and distribution of wealth**\n\nHe applied co-operative principles: **equal respect for everybody, equal participation and equal distribution** of material and spiritual wealth.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "53307218867"
+ }
+]
