@@ -1,0 +1,1888 @@
+[
+ {
+  "id": "P1-2015DEC-Q01",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Greater the handicap of the students coming to the educational institutions, greater the demand on the:",
+  "options": [
+   "Family",
+   "Society",
+   "Teacher",
+   "State"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Teacher**\n\nThe more disadvantaged the learners who arrive, the more the **teacher** has to do: diagnose gaps, adapt methods and give extra support. It is the teacher who meets the students daily inside the institution.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2015DEC-Q02",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "What are the characteristics of Continuous and Comprehensive Evaluation?",
+  "items": [
+   "It increases the workload on students by taking multiple tests.",
+   "It replaces marks with grades.",
+   "It evaluates every aspect of the student.",
+   "It helps in reducing examination phobia."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(b) and (d)",
+   "(a), (b) and (c)",
+   "(b), (c) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (b), (c) and (d)**\n\nCCE **replaces marks with grades** (b), **assesses every aspect of the learner**, scholastic and co-scholastic (c), and, by spreading assessment over the year, **reduces examination fear** (d). Increasing the load through many tests (a) is a criticism of badly run CCE, not one of its aims.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2015DEC-Q03",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following attributes denote great strengths of a teacher?",
+  "items": [
+   "Full-time active involvement in the institutional management",
+   "Setting examples",
+   "Willingness to put assumptions to the test",
+   "Acknowledging mistakes"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (d)",
+   "(b), (c) and (d)",
+   "(a), (c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (b), (c) and (d)**\n\n**Setting an example**, being **willing to test one's own assumptions** and **admitting mistakes** are marks of a strong teacher. Full-time involvement in institutional management takes a teacher away from teaching and is not a teaching strength.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2015DEC-Q04",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following statements is correct in the context of multiple-choice type questions?",
+  "options": [
+   "They are more objective than true-false type questions.",
+   "They are less objective than essay type questions.",
+   "They are more subjective than short-answer type questions.",
+   "They are more subjective than true-false type questions."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) They are more subjective than true-false type questions.**\n\nObjectivity falls as the examiner's and the item-writer's judgement grows. A true–false item is the most rigid. A multiple-choice item depends a little more on judgement in choosing and wording the distractors, so it is **slightly more subjective than true–false**, while still far more objective than short-answer or essay questions. Options (2) and (3) reverse the order, and (1) overstates it.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2015DEC-Q05",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "As Chairman of an independent commission on education, Jacques Delors' report to UNESCO was titled:",
+  "options": [
+   "International Commission on Education Report",
+   "Millennium Development Report",
+   "Learning: The Treasure Within",
+   "World Declaration on Education for All"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Learning: The Treasure Within**\n\nThe 1996 report of UNESCO's International Commission on Education for the Twenty-first Century, chaired by Jacques Delors, is ***Learning: The Treasure Within***. It set out the four pillars of learning: to know, to do, to live together and to be.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Objectives of teaching and higher education"
+ },
+ {
+  "id": "P1-2015DEC-Q06",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "What are required for good teaching?",
+  "items": [
+   "Diagnosis",
+   "Remedy",
+   "Direction",
+   "Feedback"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a) and (b)",
+   "(b), (c) and (d)",
+   "(c) and (d)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (a), (b), (c) and (d)**\n\nGood teaching **diagnoses** where learners stand, offers **remedies** for their difficulties, gives **direction** to their learning and supplies **feedback** on progress. All four are needed.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2015DEC-Q07",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following statements is not true in the context of participatory research?",
+  "options": [
+   "It recognizes knowledge as power.",
+   "It emphasises on people as experts.",
+   "It is a collective process of enquiry.",
+   "Its sole purpose is production of knowledge."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Its sole purpose is production of knowledge.**\n\nParticipatory research treats the community as co-researchers and experts, works collectively and sees knowledge as power. Its aim is **action and change** for the people involved, not knowledge for its own sake, so (4) is the false statement.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2015DEC-Q08",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following statements is true in the context of the testing of a hypothesis?",
+  "options": [
+   "It is only the alternative hypothesis, that can be tested.",
+   "It is only the null hypothesis, that can be tested.",
+   "Both, the alternative and the null hypotheses can be tested.",
+   "Both, the alternative and the null hypotheses cannot be tested."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) It is only the null hypothesis, that can be tested.**\n\nStatistical tests are built on the **null hypothesis**: we compute how likely the data are if it is true and then reject it or fail to reject it. The alternative is accepted only indirectly, when the null is rejected.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2015DEC-Q09",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are the basic rules of APA style of referencing format?",
+  "items": [
+   "Italicize titles of shorter works such as journal articles or essays",
+   "Invert authors' names (last name first)",
+   "Italicize titles of longer works such as books and journals",
+   "Alphabetically index reference list"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a) and (b)",
+   "(b), (c) and (d)",
+   "(c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (b), (c) and (d)**\n\nAPA lists authors **surname first** (b), **italicises the titles of longer works** such as books and journals (c) and **arranges the reference list alphabetically** (d). Titles of shorter works such as articles are *not* italicised, so (a) is wrong.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences"
+ },
+ {
+  "id": "P1-2015DEC-Q10",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are the characteristics of a seminar?",
+  "items": [
+   "It is a form of academic instruction.",
+   "It involves questioning, discussion and debates.",
+   "It involves large groups of individuals.",
+   "It needs involvement of skilled persons."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(b) and (c)",
+   "(b) and (d)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b) and (d)**\n\nA seminar is a form of **academic instruction** (a) built on **questioning, discussion and debate** (b), led by **skilled persons** (d). It works with **small** groups; large audiences suit a conference or lecture, so (c) is out.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences"
+ },
+ {
+  "id": "P1-2015DEC-Q11",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A researcher is interested in studying the prospects of a particular political party in an urban area. What tool should he prefer for the study?",
+  "options": [
+   "Rating scale",
+   "Interview",
+   "Questionnaire",
+   "Schedule"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Questionnaire**\n\nFor a large, literate urban population a **questionnaire** reaches many respondents cheaply and lets them answer privately on a sensitive matter like political preference. A schedule (filled in by an enumerator) suits illiterate respondents, and interviews are too slow for wide coverage.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2015DEC-Q12",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Ethical norms in research do not involve guidelines for:",
+  "options": [
+   "Thesis format",
+   "Copyright",
+   "Patenting policy",
+   "Data sharing policies"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Thesis format**\n\nCopyright, patents and data sharing are questions of honesty and intellectual property, so research ethics covers them. **Thesis format** is a matter of presentation, set by each university.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research ethics"
+ },
+ {
+  "id": "P1-2015DEC-Q13",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "When confronted with signing a big card, the author felt like \"a rabbit in the headlights\". What does this phrase mean?",
+  "passage": "Read the following passage carefully and answer question numbers 13 to 17.\n\nI did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write: \"Good luck, best, Joel.\"\n\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is tap letters into computer. My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\n\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years-old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\n\nBic, have you heard of mobile phones? Have you heard of e-mail, facebook and snap chatting? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\nHandwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.",
+  "options": [
+   "A state of confusion",
+   "A state of pleasure",
+   "A state of anxiety",
+   "A state of pain"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A state of confusion**\n\nA rabbit caught in headlights freezes, unable to decide which way to move. The author is 'torn between' a joke, an in-joke and a drawing, 'overwhelmed by the myriad options': a **state of confusion**. (There is anxiety in it too, but the passage stresses being unable to choose.)",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015DEC-Q14",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "According to the author, which one is not the most creative outlet of pursuit?",
+  "passage": "Read the following passage carefully and answer question numbers 13 to 17.\n\nI did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write: \"Good luck, best, Joel.\"\n\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is tap letters into computer. My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\n\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years-old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\n\nBic, have you heard of mobile phones? Have you heard of e-mail, facebook and snap chatting? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\nHandwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.",
+  "options": [
+   "Handwriting",
+   "Photography",
+   "Sketching",
+   "Reading"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Reading**\n\nThe last paragraph names handwriting alongside sketching, painting and photography as creative outlets. **Reading** is not mentioned.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015DEC-Q15",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "The entire existence of the author revolves round:",
+  "passage": "Read the following passage carefully and answer question numbers 13 to 17.\n\nI did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write: \"Good luck, best, Joel.\"\n\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is tap letters into computer. My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\n\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years-old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\n\nBic, have you heard of mobile phones? Have you heard of e-mail, facebook and snap chatting? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\nHandwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.",
+  "items": [
+   "Computer",
+   "Mobile phone",
+   "Typewriter"
+  ],
+  "item_style": "letters",
+  "prompt": "Identify the correct answer from the codes given below:",
+  "options": [
+   "(b) only",
+   "(a) and (b) only",
+   "(a), (b) and (c)",
+   "(b) and (c) only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a) and (b) only**\n\nHe taps letters into a **computer** and keeps his lists in his **phone**. A typewriter is never mentioned.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015DEC-Q16",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "How many teens, as per the Bic survey, do not own a pen?",
+  "passage": "Read the following passage carefully and answer question numbers 13 to 17.\n\nI did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write: \"Good luck, best, Joel.\"\n\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is tap letters into computer. My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\n\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years-old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\n\nBic, have you heard of mobile phones? Have you heard of e-mail, facebook and snap chatting? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\nHandwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.",
+  "options": [
+   "800",
+   "560",
+   "500",
+   "100"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 100**\n\nOne in ten of the 1,000 teens polled: **100**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015DEC-Q17",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the main concern of the author?",
+  "passage": "Read the following passage carefully and answer question numbers 13 to 17.\n\nI did that thing recently where you have to sign a big card - which is a horror unto itself, especially as the keeper of the Big Card was leaning over me at the time. Suddenly I was on the spot, a rabbit in the headlights, torn between doing a fun message or some sort of in-joke or a drawing. Instead overwhelmed by the myriad options available to me, I decided to just write: \"Good luck, best, Joel.\"\n\nIt was then that I realised, to my horror, that I had forgotten how to write. My entire existence is tap letters into computer. My shopping lists are hidden in the notes function of my phone. If I need to remember something I send an e-mail to myself. A pen is something I chew when I'm struggling to think. Paper is something I pile beneath my laptop to make it a more comfortable height for me to type on.\n\nA poll of 1,000 teens by the stationers, Bic found that one in 10 don't own a pen, a third have never written a letter, and half of 13 to 19 years-old have never been forced to sit down and write a thank you letter. More than 80% have never written a love letter, 56% don't have letter paper at home. And a quarter have never known the unique torture of writing a birthday card. The most a teen ever has to use a pen is on an exam paper.\n\nBic, have you heard of mobile phones? Have you heard of e-mail, facebook and snap chatting? This is the future. Pens are dead. Paper is dead. Handwriting is a relic.\n\nHandwriting is one of the most creative outlets we have and should be given the same importance as other art forms such as sketching, painting or photography.",
+  "options": [
+   "That the teens use social networks for communication.",
+   "That the teens use mobile phones.",
+   "That the teens use computer.",
+   "That the teens have forgotten the art of handwriting."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) That the teens have forgotten the art of handwriting.**\n\nDespite the ironic 'pens are dead', the passage ends by saying handwriting deserves the status of an art form. The worry is that it is being **forgotten**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015DEC-Q18",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "The main objectives of student evaluation of teachers are:",
+  "items": [
+   "To gather information about student weaknesses.",
+   "To make teachers take teaching seriously.",
+   "To help teachers adopt innovative methods of teaching.",
+   "To identify the areas of further improvement in teacher traits."
+  ],
+  "item_style": "letters",
+  "prompt": "Identify the correct answer from the codes given below:",
+  "options": [
+   "(a) and (b) only",
+   "(b), (c) and (d) only",
+   "(a), (b) and (c) only",
+   "(a) only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (b), (c) and (d) only**\n\nStudents' feedback on teachers is meant to make teaching taken seriously (b), encourage new methods (c) and show where the teacher can improve (d). Finding **students'** weaknesses (a) is the purpose of evaluating students, not teachers.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2015DEC-Q19",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Using the central point of the classroom communication as the beginning of a dynamic pattern of ideas is referred to as:",
+  "options": [
+   "Systemisation",
+   "Problem-orientation",
+   "Idea protocol",
+   "Mind mapping"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Mind mapping**\n\nA **mind map** starts from one central idea and branches outwards into related ideas.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2015DEC-Q20",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Aspects of the voice, other than the speech are known as:",
+  "options": [
+   "Physical language",
+   "Personal language",
+   "Para language",
+   "Delivery language"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Para language**\n\nTone, pitch, pace, volume and pauses, the voice apart from the words, make up **paralanguage**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2015DEC-Q21",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Every type of communication is affected by its:",
+  "options": [
+   "Reception",
+   "Transmission",
+   "Non-regulation",
+   "Context"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Context**\n\nThe same message means different things in different settings, physical, social, cultural and psychological. Every communication is shaped by its **context**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2015DEC-Q22",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Attitudes, actions and appearances in the context of classroom communication are considered as:",
+  "options": [
+   "Verbal",
+   "Non-verbal",
+   "Impersonal",
+   "Irrational"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Non-verbal**\n\nThey carry meaning without words: **non-verbal** communication.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2015DEC-Q23",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Most often, the teacher-student communication is:",
+  "options": [
+   "Spurious",
+   "Critical",
+   "Utilitarian",
+   "Confrontational"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Utilitarian**\n\nClassroom talk between teacher and student is mostly purposeful: explaining, instructing, checking understanding. It is **utilitarian**, a means to learning.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2015DEC-Q24",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In a classroom, a communicator's trust level is determined by:",
+  "options": [
+   "the use of hyperbole",
+   "the change of voice level",
+   "the use of abstract concepts",
+   "eye contact"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) eye contact**\n\nSteady **eye contact** signals honesty and confidence and builds the listeners' trust. Hyperbole and abstraction tend to reduce it.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2015DEC-Q25",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The next term in the series\n\n2, 5, 10, 17, 26, 37, ?\n\nis:",
+  "options": [
+   "50",
+   "57",
+   "62",
+   "72"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 50**\n\nThe differences are 3, 5, 7, 9, 11, so the next is 37 + 13 = **50**. (Each term is n² + 1.)",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2015DEC-Q26",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A group of 210 students appeared in some test. The mean of 1/3rd of students is found to be 60. The mean of the remaining students is found to be 78. The mean of the whole group will be:",
+  "options": [
+   "80",
+   "76",
+   "74",
+   "72"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 72**\n\n70 students average 60 (total 4200) and 140 average 78 (total 10,920). (4200 + 10,920) ÷ 210 = 15,120 ÷ 210 = **72**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2015DEC-Q27",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Anil after travelling 6 km towards East from his house realized that he has travelled in a wrong direction. He turned and travelled 12 km towards West, turned right and travelled 8 km to reach his office. The straight distance of the office from his house is:",
+  "options": [
+   "20 km",
+   "14 km",
+   "12 km",
+   "10 km"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 10 km**\n\n6 km east then 12 km west leaves him 6 km west of home. Facing west, a right turn points north: 8 km. The straight distance is √(6² + 8²) = √100 = **10 km**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Directions and distances"
+ },
+ {
+  "id": "P1-2015DEC-Q28",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The next term in the series:\n\nB2E, D5H, F12K, H27N, ?\n\nis:",
+  "options": [
+   "J56I",
+   "I62Q",
+   "Q62J",
+   "J58Q"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) J58Q**\n\nFirst letters B, D, F, H → **J**. Numbers 2, 5, 12, 27 rise by 3, 7, 15 (each difference doubled plus one), so next is 27 + 31 = **58**. Last letters E, H, K, N → **Q**. The term is **J58Q**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2015DEC-Q29",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A party was held in which a grandmother, father, mother, four sons, their wives and one son and two daughters to each of the sons were present. The number of females present in the party is:",
+  "options": [
+   "12",
+   "14",
+   "18",
+   "24"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 14**\n\nFemales: grandmother (1), mother (1), the four sons' wives (4) and two daughters for each of the four sons (8). 1 + 1 + 4 + 8 = **14**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Blood relations"
+ },
+ {
+  "id": "P1-2015DEC-Q30",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "P and Q are brothers. R and S are sisters. The son of P is brother of S. Q is related to R as:",
+  "options": [
+   "Son",
+   "Brother",
+   "Uncle",
+   "Father"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Uncle**\n\nP's son is S's brother, so S, and her sister R, are P's children. Q is P's brother, so Q is R's **uncle**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Blood relations"
+ },
+ {
+  "id": "P1-2015DEC-Q31",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Consider the argument given below:\n\n\"Pre-employment testing of teachers is quite fair because doctors, architects and engineers who are now employed had to face such a testing.\"\n\nWhat type of argument it is?",
+  "options": [
+   "Deductive",
+   "Analogical",
+   "Psychological",
+   "Biological"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Analogical**\n\nIt argues from the likeness between teachers and other professionals: what is fair for them is fair for teachers. That is an **argument from analogy**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2015DEC-Q32",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Among the following propositions two are related in such a way that they can both be true although they cannot both be false. Which are those propositions? Select the correct code.",
+  "items": [
+   "Some priests are cunning.",
+   "No priest is cunning.",
+   "All priests are cunning.",
+   "Some priests are not cunning."
+  ],
+  "item_style": "letters",
+  "prompt": "Codes:",
+  "options": [
+   "(a) and (b)",
+   "(c) and (d)",
+   "(a) and (c)",
+   "(a) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a) and (d)**\n\nThat is the **subcontrary** relation, between I and O: 'Some priests are cunning' (a) and 'Some priests are not cunning' (d).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2015DEC-Q33",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A cluster of propositions with a structure that exhibits some inference is called:",
+  "options": [
+   "An inference",
+   "An argument",
+   "An explanation",
+   "A valid argument"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) An argument**\n\nA group of propositions in which some (premises) are offered as support for another (the conclusion) is an **argument**. Whether it is valid is a further question.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015DEC-Q34",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "assertion_reason",
+  "question_text": "Consider the following assertion (A) and reason (R) and select the correct code given below:",
+  "assertion": "No man is perfect.",
+  "reason": "Some men are not perfect.",
+  "options": [
+   "Both (A) and (R) are true but (R) does not provide sufficient reason for (A).",
+   "Both (A) and (R) are true and (R) provides sufficient reason for (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Both (A) and (R) are true but (R) does not provide sufficient reason for (A).**\n\nTaken as true, 'No man is perfect' (E) implies its subaltern 'Some men are not perfect' (O), so both hold. But inference does not run upwards: from 'some are not' one cannot conclude 'none are'. **R does not provide sufficient reason for A.**",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2015DEC-Q35",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A definition that has a meaning that is deliberately assigned to some symbol is called:",
+  "options": [
+   "Lexical",
+   "Precising",
+   "Stipulative",
+   "Persuasive"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Stipulative**\n\nA **stipulative** definition gives a term, often a new one, a meaning by choice. A lexical definition reports existing usage, a précising one narrows a vague term, and a persuasive one tries to sway attitudes.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015DEC-Q36",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If the proposition \"No men are honest\" is taken to be false which of the following proposition/propositions can be claimed certainly to be true?",
+  "options": [
+   "All men are honest",
+   "Some men are honest",
+   "Some men are not honest",
+   "No honest person is man"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Some men are honest**\n\nThe contradictory of an E proposition is the I proposition. If 'No men are honest' is false, **'Some men are honest'** must be true. The A and O propositions stay undetermined, and (4), the converse of E, is false along with it.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2015DEC-Q37",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which decade registered the maximum growth rate (%) of population?",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "1961-71",
+   "1971-81",
+   "1991-2001",
+   "2001-2011"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 1961-71**\n\nDecadal growth: 1951–61 5%; **1961–71 3/21 = 14.3%**; 1971–81 12.5%; 1981–91 11.1%; 1991–2001 6.7%; 2001–11 9.4%. The highest is 1961–71.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q38",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Average decadal growth rate (%) of population is:",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "~12.21%",
+   "~9.82%",
+   "~6.73%",
+   "~5%"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) ~9.82%**\n\nThe six decadal rates are 5, 14.29, 12.5, 11.11, 6.67 and 9.38%. Their sum is about 58.9, and 58.9 ÷ 6 ≈ **9.82%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q39",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Based on the average decadal growth rate, what will be the population in the year 2021?",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "40.34 million",
+   "38.49 million",
+   "37.28 million",
+   "36.62 million"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 38.49 million**\n\n35 × 1.0982 ≈ 38.4 million. The nearest option is **38.49 million**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q40",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In the year 1951, what was the power availability per person?",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "100 W",
+   "200 W",
+   "400 W",
+   "500 W"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 500 W**\n\n10 GW = 10,000 million watts, shared among 20 million people: **500 W** per person.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q41",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which decade, the average power availability per person was maximum?",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "1981-1991",
+   "1991-2001",
+   "2001-2011",
+   "1971-1981"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 2001-2011**\n\nWatts per person rise steadily: about 1481 (1981), 1667 (1991), 2500 (2001) and 2857 (2011). The decade with the highest level is **2001–2011**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q42",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "By what percentage (%) the power production increased from 1951 to 2011?",
+  "passage": "Given below in the table is the decadal data of Population and Electrical Power Production of a country. Based on the table, answer the questions from Sl. No. 37 to 42.",
+  "table": {
+   "title": "Population and electrical power production by decade (1 GW = 1000 million watt)",
+   "columns": [
+    "Year",
+    "Population (million)",
+    "Electrical power production (GW)"
+   ],
+   "rows": [
+    [
+     "1951",
+     "20",
+     "10"
+    ],
+    [
+     "1961",
+     "21",
+     "20"
+    ],
+    [
+     "1971",
+     "24",
+     "25"
+    ],
+    [
+     "1981",
+     "27",
+     "40"
+    ],
+    [
+     "1991",
+     "30",
+     "50"
+    ],
+    [
+     "2001",
+     "32",
+     "80"
+    ],
+    [
+     "2011",
+     "35",
+     "100"
+    ]
+   ]
+  },
+  "options": [
+   "100%",
+   "300%",
+   "600%",
+   "900%"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 900%**\n\nFrom 10 GW to 100 GW is a rise of 90 GW on a base of 10: **900%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015DEC-Q43",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "NMEICT stands for:",
+  "options": [
+   "National Mission on Education through ICT",
+   "National Mission on E-governance through ICT",
+   "National Mission on E-commerce through ICT",
+   "National Mission on E-learning through ICT"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) National Mission on Education through ICT**\n\nThe **National Mission on Education through ICT** (2009) funds e-content and connectivity for higher education; NPTEL, e-PG Pathshala and Spoken Tutorial grew out of it.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2015DEC-Q44",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following is an instant messaging application?",
+  "items": [
+   "WhatsApp",
+   "Google Talk",
+   "Viber"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a) and (b) only",
+   "(b) and (c) only",
+   "(a) only",
+   "(a), (b) and (c)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b) and (c)**\n\n**WhatsApp, Google Talk and Viber** were all instant-messaging applications.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2015DEC-Q45",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In a Computer a byte generally consists of:",
+  "options": [
+   "4 bits",
+   "8 bits",
+   "16 bits",
+   "10 bits"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 8 bits**\n\nA byte is **8 bits**; 4 bits make a nibble.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Number systems and data representation"
+ },
+ {
+  "id": "P1-2015DEC-Q46",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not an input device?",
+  "options": [
+   "Microphone",
+   "Keyboard",
+   "Joystick",
+   "Monitor"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Monitor**\n\nThe **monitor** displays output; the others feed data in.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2015DEC-Q47",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is an open source software?",
+  "options": [
+   "MS Word",
+   "Windows",
+   "Mozilla Firefox",
+   "Acrobat Reader"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Mozilla Firefox**\n\n**Mozilla Firefox** is open source. MS Word and Windows are proprietary, and Acrobat Reader is free to use but closed source.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2015DEC-Q48",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following enables us to send the same letter to different persons in MS Word?",
+  "options": [
+   "Mail join",
+   "Mail copy",
+   "Mail insert",
+   "Mail merge"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Mail merge**\n\n**Mail merge** combines one letter with a list of names and addresses to produce personalised copies.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2015DEC-Q49",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Inside rural homes, the source/sources of Nitrogen Oxide Pollution may be:",
+  "items": [
+   "Unvented gas stoves",
+   "Wood stoves",
+   "Kerosene heaters"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct code:",
+  "options": [
+   "(a) and (b) only",
+   "(b) and (c) only",
+   "(b) only",
+   "(a), (b) and (c)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b) and (c)**\n\nAny high-temperature combustion forms nitrogen oxides. **Unvented gas stoves, wood stoves and kerosene heaters** all add NOx to indoor air.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects"
+ },
+ {
+  "id": "P1-2015DEC-Q50",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following pollutants can cause cancer in humans?",
+  "options": [
+   "Pesticides",
+   "Mercury",
+   "Lead",
+   "Ozone"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Pesticides**\n\nSeveral **pesticides** (organochlorines and some herbicides) are classed as probable or known human carcinogens. Mercury and lead are mainly neurotoxic, and ozone irritates the lungs.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Environment and human health"
+ },
+ {
+  "id": "P1-2015DEC-Q51",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "assertion_reason",
+  "question_text": "Choose the correct answer from the following:",
+  "assertion": "People population control measures do not necessarily help in checking environmental degradation.",
+  "reason": "The relationship between population growth and environmental degradation is rather complex.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true but (R) is not the correct explanation of (A).",
+   "(A) is true but (R) is false.",
+   "(A) is false but (R) is true."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Both (A) and (R) are true and (R) is the correct explanation of (A).**\n\nBoth are true, and R explains A. Environmental damage depends not only on numbers but on consumption per person and the technology used. So controlling population alone does not guarantee less degradation: the link is **complex**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2015DEC-Q52",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following phenomena is not a natural hazard?",
+  "options": [
+   "Wildfire",
+   "Lightning",
+   "Landslide",
+   "Chemical contamination"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Chemical contamination**\n\n**Chemical contamination** is a human-made (technological) hazard; wildfires, lightning and landslides occur naturally.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management"
+ },
+ {
+  "id": "P1-2015DEC-Q53",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "As part of National Climate Change Policy, Indian government is planning to raise the installed capacity of renewable energy by the year 2030 to:",
+  "options": [
+   "175 GW",
+   "200 GW",
+   "250 GW",
+   "350 GW"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 175 GW**\n\nWhen this paper was set (December 2015), India's announced renewable-energy goal was **175 GW**: 100 GW solar, 60 GW wind, 10 GW biomass and 5 GW small hydro. It was presented with the country's climate pledge for Paris, although its own deadline was 2022. The targets for 2030 were raised later (to 450–500 GW of non-fossil capacity).\n\nNo CBSE key was available. 175 GW is the figure the question most plausibly intends; treat it with caution.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets"
+ },
+ {
+  "id": "P1-2015DEC-Q54",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "At present, in terms of per capita energy consumption (kWh/year), identify the correct sequence.",
+  "options": [
+   "Brazil > Russia > China > India",
+   "Russia > China > India > Brazil",
+   "Russia > China > Brazil > India",
+   "China > Russia > Brazil > India"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Russia > China > Brazil > India**\n\nPer person, **Russia** (around 6,500 kWh of electricity a year) is far ahead of **China** (about 4,000) and **Brazil** (about 2,500), and **India** (under 1,000) comes last.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets"
+ },
+ {
+  "id": "P1-2015DEC-Q55",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are the objectives of Rashtriya Uchchatar Shiksha Abhiyan (RUSA)?",
+  "items": [
+   "To improve the overall quality of state institutions.",
+   "To ensure adequate availability of quality faculty.",
+   "To create new institutions through upgradation of existing autonomous colleges.",
+   "To downgrade universities with poor infrastructure into autonomous colleges."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(a), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (c)**\n\nRUSA (2013) funds state higher education to **raise the quality of state institutions** (a), **ensure enough quality faculty** (b) and **create new universities by upgrading autonomous colleges** (c). It upgrades; it does not downgrade universities into colleges, so (d) is false.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2015DEC-Q56",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "The grounds on which discrimination in admission to educational institutions is constitutionally prohibited are:",
+  "items": [
+   "Religion",
+   "Sex",
+   "Place of birth",
+   "Nationality"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(a), (b) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (c)**\n\nArticle 15 bars discrimination on grounds of **religion**, race, caste, **sex** or **place of birth**, and Article 29(2) bars denial of admission to state-aided institutions on religion, race, caste or language. **Nationality** is not a protected ground: many rights, and admissions, can be limited to citizens.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015DEC-Q57",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct about Lok Sabha?",
+  "items": [
+   "The Constitution puts a limit on the size of the Lok Sabha.",
+   "The size and shape of the Parliamentary Constituencies is determined by the Election Commission.",
+   "First-past-the-Post electoral system is followed.",
+   "The Speaker of Lok Sabha does not have a casting vote in case of an equality of votes."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a) and (c)",
+   "(a), (b) and (c)",
+   "(a), (c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (a) and (c)**\n\nArticle 81 caps the size of the Lok Sabha (a), and members are elected by **first-past-the-post** (c). Constituency boundaries are drawn by the **Delimitation Commission**, not the Election Commission (b is false). The Speaker **does** have a casting vote in a tie (Article 100), so (d) is false.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015DEC-Q58",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Public Order\" as an item in the Constitution figures in:",
+  "options": [
+   "the Union List",
+   "the State List",
+   "the Concurrent List",
+   "the Residuary Powers"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) the State List**\n\nPublic order is entry 1 of the **State List**, along with police (entry 2).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015DEC-Q59",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The term of office of the Advocate General of a State is:",
+  "options": [
+   "4 years",
+   "5 years",
+   "6 years or 65 years of age whichever is earlier",
+   "not fixed"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) not fixed**\n\nUnder Article 165 the Advocate General holds office **during the pleasure of the Governor**; the Constitution fixes no term.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015DEC-Q60",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2015 (held 27 December 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-15, series P) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which among the following States has the highest number of seats in the Lok Sabha?",
+  "options": [
+   "Maharashtra",
+   "Rajasthan",
+   "Tamil Nadu",
+   "West Bengal"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Maharashtra**\n\nLok Sabha seats: **Maharashtra 48**, West Bengal 42, Tamil Nadu 39, Rajasthan 25.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ }
+]

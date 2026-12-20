@@ -147,6 +147,8 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
         if q.subject == "paper1" and q.is_dated:
             by_paper.setdefault((q.session_key, q.paper), []).append(q.question_no)
     assert {k: sorted(v) for k, v in by_paper.items()} == {
+        ("2015-June", "Paper I"): list(range(1, 61)),
+        ("2015-December", "Paper I"): list(range(1, 61)),
         ("2016-July", "Paper I"): list(range(1, 61)),
         ("2017-January", "Paper I"): list(range(1, 61)),
         ("2017-November", "Paper I"): list(range(1, 51)),                         # Q35 cancelled in the official key, kept

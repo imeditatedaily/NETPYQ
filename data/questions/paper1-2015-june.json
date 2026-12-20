@@ -1,0 +1,2263 @@
+[
+ {
+  "id": "P1-2015JUN-Q01",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is the highest level of cognitive ability?",
+  "options": [
+   "Knowing",
+   "Understanding",
+   "Analysing",
+   "Evaluating"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Evaluating**\n\nIn Bloom's original taxonomy the cognitive levels rise from knowledge, comprehension and application to analysis, synthesis and **evaluation**, the highest. (The 2001 revision puts 'creating' at the top, but it is not among the options.)",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Levels of teaching and learning"
+ },
+ {
+  "id": "P1-2015JUN-Q02",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following factors does not impact teaching?",
+  "options": [
+   "Teacher's knowledge",
+   "Class room activities that encourage learning",
+   "Socio-economic background of teachers and students",
+   "Learning through experience"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Learning through experience**\n\nThe teacher's knowledge, the classroom activities and the social background of teacher and learners all shape teaching. **Learning through experience** describes how a learner learns; it is not a factor acting on teaching.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2015JUN-Q03",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements about teaching aids are correct?",
+  "items": [
+   "They help in retaining concepts for longer duration.",
+   "They help students learn better.",
+   "They make teaching learning process interesting.",
+   "They enhance rote learning."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (c)**\n\nTeaching aids help concepts **stay longer** (a), help students **learn better** (b) and make lessons **interesting** (c). Their aim is understanding, not **rote learning**, so (d) is wrong.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2015JUN-Q04",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Techniques used by a teacher to teach include:",
+  "items": [
+   "Lecture",
+   "Interactive lecture",
+   "Group work",
+   "Self study"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (c)",
+   "(a), (b), (c) and (d)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (a), (b) and (c)**\n\n**Lecture, interactive lecture and group work** are techniques the teacher uses in class. **Self-study** is something the learner does alone, not a technique of teaching.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2015JUN-Q05",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Achievement tests are commonly used for the purpose of:",
+  "options": [
+   "Making selections for a specific job",
+   "Selecting candidates for a course",
+   "Identifying strengths and weaknesses of learners",
+   "Assessing the amount of learning after teaching"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Assessing the amount of learning after teaching**\n\nAn achievement test measures **how much has been learned** after a course of instruction. Selection for jobs or courses uses aptitude tests, and diagnosing strengths and weaknesses is the job of diagnostic tests.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2015JUN-Q06",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A good teacher is one who:",
+  "options": [
+   "gives useful information",
+   "explains concepts and principles",
+   "gives printed notes to students",
+   "inspires students to learn"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) inspires students to learn**\n\nGiving information or notes and explaining concepts are part of the job. The mark of a good teacher is to **inspire students to learn** on their own.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2015JUN-Q07",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements regarding the meaning of research are correct?",
+  "items": [
+   "Research refers to a series of systematic activity or activities undertaken to find out the solution of a problem.",
+   "It is a systematic, logical and an unbiased process wherein verification of hypothesis, data analysis, interpretation and formation of principles can be done.",
+   "It is an intellectual enquiry or quest towards truth.",
+   "It leads to enhancement of knowledge."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b), (c) and (d)**\n\nAll four describe research: a **systematic** effort to solve a problem (a), a **logical, unbiased process** of testing hypotheses and building principles (b), an **intellectual quest for truth** (c) and a way of **adding to knowledge** (d).",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2015JUN-Q08",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "A good thesis writing should involve:",
+  "items": [
+   "reduction of punctuation and grammatical errors to a minimum.",
+   "careful checking of references.",
+   "consistency in the way the thesis is written.",
+   "a clear and well written abstract."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(a), (b) and (d)",
+   "(b), (c) and (d)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (a), (b), (c) and (d)**\n\nA good thesis keeps **language errors** to a minimum, **checks references** carefully, is **consistent** in style and has a **clear abstract**. All four are needed.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences"
+ },
+ {
+  "id": "P1-2015JUN-Q09",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Jean Piaget gave a theory of cognitive development of humans on the basis of his:",
+  "options": [
+   "Fundamental Research",
+   "Applied Research",
+   "Action Research",
+   "Evaluation Research"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Fundamental Research**\n\nPiaget's stage theory came from research aimed at understanding how thinking develops, not at solving a practical problem: **fundamental (basic) research**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2015JUN-Q10",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Male and female students perform equally well in a numerical aptitude test.\" This statement indicates a:",
+  "options": [
+   "research hypothesis",
+   "null hypothesis",
+   "directional hypothesis",
+   "statistical hypothesis"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) null hypothesis**\n\nA statement of **no difference** between groups is the **null hypothesis**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2015JUN-Q11",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The conclusions/findings of which type of research cannot be generalized to other situations?",
+  "options": [
+   "Historical Research",
+   "Descriptive Research",
+   "Experimental Research",
+   "Causal Comparative Research"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Historical Research**\n\n**Historical research** studies particular past events in their own setting, so its findings are tied to that time and place and cannot be generalised the way sample-based findings can.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2015JUN-Q12",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following steps are required to design a questionnaire?",
+  "items": [
+   "Writing primary and secondary aims of the study.",
+   "Review of the current literature.",
+   "Prepare a draft of questionnaire.",
+   "Revision of the draft."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (c)",
+   "(a), (c) and (d)",
+   "(b), (c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b), (c) and (d)**\n\nQuestionnaire design runs from **setting the aims** (a) and **reviewing the literature** (b) to **drafting** (c) and **revising** (d) the questions. All four are needed.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Steps of research"
+ },
+ {
+  "id": "P1-2015JUN-Q13",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Our knowledge is a collection of:",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "options": [
+   "all stories that we have heard during our life-time",
+   "some stories that we remember",
+   "a few stories that survive",
+   "some important stories"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) a few stories that survive**\n\n\"Our history, knowledge and understanding are all the collections of the **few stories that survive**.\"",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q14",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Story telling is:",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "options": [
+   "an art",
+   "a science",
+   "in our genes",
+   "the essence of what makes us human"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) the essence of what makes us human**\n\nThe opening lines: not in our genes, but **the essence of what makes us human**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q15",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "How the future will turn out to be, depends upon the stories?",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "options": [
+   "We collectively choose to believe in",
+   "Which are repeatedly narrated",
+   "Designed to spread fear and tension",
+   "Designed to make prophecy"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) We collectively choose to believe in**\n\nThe future depends \"partly, possibly largely, on which stories **we collectively choose to believe**\".",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q16",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Rational optimists:",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "items": [
+   "Look for opportunities.",
+   "Are sensible and cheerful.",
+   "Are selfishly driven."
+  ],
+  "item_style": "letters",
+  "prompt": "Identify the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (c)",
+   "(a) only",
+   "(a) and (b) only",
+   "(b) and (c) only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (a), (b) and (c)**\n\nThe passage pictures them as saying all is **fine and cheerful** (b), urging people to **compete and succeed**, i.e. to seize opportunities (a), and to **profit at the expense of others** in an individualistic way (c). All three fit.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q17",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Humans become less selfish when:",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "options": [
+   "they work in large groups",
+   "they listen to frightening stories",
+   "they listen to cheerful stories",
+   "they work in solitude"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) they work in large groups**\n\nThe passage speaks of \"how **large groups** work in less selfishness\".",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q18",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Practical Possibles\" are the ones who:",
+  "passage": "Read the following passage carefully and answer questions 13 to 18.\n\nStory telling is not in our genes. Neither it is an evolutionary history. It is the essence of what makes us Human.\n\nHuman beings progress by telling stories. One event can result in a great variety of stories being told about it. Sometimes those stories differ greatly. Which stories are picked up and repeated and which ones are dropped and forgotten often determines how we progress. Our history, knowledge and understanding are all the collections of the few stories that survive. This includes the stories that we tell each other about the future. And how the future will turn out depends partly, possibly largely, on which stories we collectively choose to believe.\n\nSome stories are designed to spread fear and concern. This is because some story-tellers feel that there is a need to raise some tensions. Some stories are frightening, they are like totemic warnings: \"Fail to act now and we are all doomed.\" Then there are stories that indicate that all will be fine so long as we leave everything upto a few especially able adults. Currently, this trend is being led by those who call themselves \"rational optimists\". They tend to claim that it is human nature to compete and to succeed and also to profit at the expense of others. The rational optimists however, do not realize how humanity has progressed overtime through amiable social networks and how large groups work in less selfishness and in the process accommodate rich and poor, high and low alike. This aspect in story-telling is considered by the \"Practical Possibles\", who sit between those who say all is fine and cheerful and be individualistic in your approach to a successful future, and those who ordain pessimism and fear that we are doomed.\n\nWhat the future holds for us is which stories we hold on to and how we act on them.",
+  "options": [
+   "follow Midway Path",
+   "are doom-mongers",
+   "are self-centred",
+   "are cheerful and carefree"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) follow Midway Path**\n\nThey \"sit between\" the cheerful individualists and the prophets of doom: a **middle path**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2015JUN-Q19",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Effectiveness of communication can be traced from which of the following?",
+  "items": [
+   "Attitude surveys",
+   "Performance records",
+   "Students' attendance",
+   "Selection of communication channel"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (c)**\n\nWhether communication worked shows in its results: **attitude surveys** (a), **performance records** (b) and **students' attendance** (c). The choice of channel (d) is an input to communication, not evidence of its effect.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2015JUN-Q20",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "assertion_reason",
+  "question_text": "Choose the correct answer:",
+  "assertion": "Formal communication tends to be fast and flexible.",
+  "reason": "Formal communication is a systematic and orderly flow of information.",
+  "options": [
+   "Both (A) and (R) are correct and (R) is correct explanation of (A)",
+   "Both (A) and (R) are correct, but (R) is not correct explanation of (A)",
+   "(A) is correct but, (R) is false",
+   "(A) is false but, (R) is correct"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (A) is false but, (R) is correct**\n\nFormal communication follows set channels and procedures, a **systematic and orderly flow** (R is true). For the same reason it is **slow and rigid**, not fast and flexible (A is false). Speed and flexibility belong to the informal grapevine.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2015JUN-Q21",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are the characteristic features of communication?",
+  "items": [
+   "Communication involves exchange of ideas, facts and opinions.",
+   "Communication involves both information and understanding.",
+   "Communication is a continuous process.",
+   "Communication is a circular process."
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b) and (c)",
+   "(a), (b) and (d)",
+   "(b), (c) and (d)",
+   "(a), (b), (c) and (d)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (a), (b), (c) and (d)**\n\nCommunication exchanges ideas, facts and opinions (a), needs both information and understanding (b), never stops (c) and is circular, with feedback returning to the sender (d). All four are true.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2015JUN-Q22",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The term \"grapevine\" is also known as:",
+  "options": [
+   "Downward communication",
+   "Informal communication",
+   "Upward communication",
+   "Horizontal communication"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Informal communication**\n\nThe **grapevine** is the unofficial, **informal** network of communication in an organisation.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2015JUN-Q23",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not a principle of effective communication?",
+  "options": [
+   "Persuasive and convincing dialogue",
+   "Participation of the audience",
+   "One-way transfer of information",
+   "Strategic use of grapevine"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) One-way transfer of information**\n\nEffective communication is two-way, with feedback and participation. **One-way transfer of information** goes against that.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2015JUN-Q24",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In communication, the language is:",
+  "options": [
+   "The verbal code",
+   "Intrapersonal",
+   "The symbolic code",
+   "The non-verbal code"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) The verbal code**\n\nLanguage is the **verbal code**: words, spoken or written. Gestures, expressions and tone form the non-verbal code.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2015JUN-Q25",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The next term in the series is:\n\n2, 5, 9, 19, 37, ?",
+  "options": [
+   "73",
+   "75",
+   "78",
+   "80"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 75**\n\nDoubling and alternately adding and subtracting 1: 2×2+1 = 5, 5×2−1 = 9, 9×2+1 = 19, 19×2−1 = 37, so next is 37×2+1 = **75**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2015JUN-Q26",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In certain code MATHURA is coded as JXQEROX. The code of HOTELS will be:",
+  "options": [
+   "LEQIBP",
+   "ELQBIP",
+   "LEBIQP",
+   "ELIPQB"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) ELQBIP**\n\nEvery letter moves three places back: M→J, A→X, T→Q and so on. HOTELS: H→E, O→L, T→Q, E→B, L→I, S→P = **ELQBIP**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding"
+ },
+ {
+  "id": "P1-2015JUN-Q27",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "One day Prakash left home and walked 10 km towards south, turned right and walked 5 km, turned right and walked 10 km and turned left and walked 10 km. How many km will he have to walk to reach his home straight?",
+  "options": [
+   "10",
+   "20",
+   "15",
+   "30"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 15**\n\nSouth 10, then right (west) 5, right again (north) 10, which brings him back level with home, then left (west) 10. He is 5 + 10 = **15 km** due west of home.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Directions and distances"
+ },
+ {
+  "id": "P1-2015JUN-Q28",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A girl introduced a boy as the son of the daughter of the father of her uncle. The boy is related to the girl as:",
+  "options": [
+   "Brother",
+   "Uncle",
+   "Nephew",
+   "Son"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Brother**\n\nHer uncle's father is her grandfather; his daughter is her mother (or aunt); that woman's son is her **brother** (or cousin). Of the options, brother.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Blood relations"
+ },
+ {
+  "id": "P1-2015JUN-Q29",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In an examination 10,000 students appeared. The result revealed the number of students who have: passed in all five subjects = 5583; passed in three subjects only = 1400; passed in two subjects only = 1200; passed in one subject only = 735; failed in English only = 75; failed in Physics only = 145; failed in Chemistry only = 140; failed in Mathematics only = 200; failed in Bio-science only = 157.\n\nThe number of students passed in at least four subjects is:",
+  "options": [
+   "6300",
+   "6900",
+   "7300",
+   "7900"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 6300**\n\n'At least four' means all five or exactly four. Exactly four passes = failed in one subject only = 75 + 145 + 140 + 200 + 157 = 717. 5583 + 717 = **6300**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2015JUN-Q30",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "At present a person is 4 times older than his son and is 3 years older than his wife. After 3 years the age of the son will be 15 years. The age of the person's wife after 5 years will be:",
+  "options": [
+   "42",
+   "48",
+   "45",
+   "50"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 50**\n\nThe son is 15 − 3 = 12 now, so the man is 48 and his wife 45. In 5 years she will be **50**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2015JUN-Q31",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If we want to seek new knowledge of facts about the world, we must rely on reason of the type:",
+  "options": [
+   "Inductive",
+   "Deductive",
+   "Demonstrative",
+   "Physiological"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Inductive**\n\nDeduction only makes explicit what is already in the premises. New factual knowledge comes from generalising from observations: **induction**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015JUN-Q32",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A deductive argument is invalid if:",
+  "options": [
+   "Its premises and conclusions are all false",
+   "Its premises are true but its conclusion is false",
+   "Its premises are false but its conclusion is true",
+   "Its premises and conclusions are all true"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Its premises are true but its conclusion is false**\n\nValidity means the conclusion cannot be false if the premises are true. An argument with **true premises and a false conclusion** is therefore certainly invalid. The other combinations can occur in valid or invalid arguments alike.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015JUN-Q33",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Inductive reasoning is grounded on:",
+  "options": [
+   "Integrity of nature",
+   "Unity of nature",
+   "Uniformity of nature",
+   "Harmony of nature"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Uniformity of nature**\n\nInduction assumes that the future will resemble the past, that nature behaves alike in like conditions: the **uniformity of nature** (with the law of causation).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015JUN-Q34",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Among the following statements two are contradictory to each other. Select the correct code that represents them:",
+  "items": [
+   "All poets are philosophers.",
+   "Some poets are philosophers.",
+   "Some poets are not philosophers.",
+   "No philosopher is a poet."
+  ],
+  "item_style": "letters",
+  "prompt": "Codes:",
+  "options": [
+   "(a) and (b)",
+   "(a) and (d)",
+   "(a) and (c)",
+   "(b) and (c)"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (a) and (c)**\n\nContradictories differ in both quantity and quality: A 'All poets are philosophers' (a) and O 'Some poets are not philosophers' (c).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2015JUN-Q35",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the codes given below contains only the correct statements? Select the code:",
+  "items": [
+   "Venn diagram represents the arguments graphically.",
+   "Venn diagram can enhance our understanding.",
+   "Venn diagram may be called valid or invalid.",
+   "Venn diagram is clear method of notation."
+  ],
+  "item_style": "letters",
+  "prompt": "Codes:",
+  "options": [
+   "(a), (b) and (c)",
+   "(a), (b) and (d)",
+   "(b), (c) and (d)",
+   "(a), (c) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (d)**\n\nVenn diagrams **show arguments graphically** (a), **aid understanding** (b) and are a **clear notation** (d). Validity belongs to arguments, not to diagrams, so (c) is wrong.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Venn diagrams"
+ },
+ {
+  "id": "P1-2015JUN-Q36",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "When the purpose of a definition is to explain the use or to eliminate ambiguity the definition is called:",
+  "options": [
+   "Stipulative",
+   "Theoretical",
+   "Lexical",
+   "Persuasive"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Lexical**\n\nA **lexical** definition reports how a word is actually used and so removes ambiguity. A stipulative one assigns a new meaning, a theoretical one gives a term a meaning within a theory, and a persuasive one tries to sway feelings.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2015JUN-Q37",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Classify the data of age of each employee in class interval of 5 years. Which class interval of 5 years has the maximum average salary?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "35 - 40 years",
+   "40 - 45 years",
+   "45 - 50 years",
+   "50 - 55 years"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 50 - 55 years**\n\nAverage salary by age class: 30–35 (7 people) ≈ 28.6; 35–40 (2) 37.5; 40–45 (6) 40; 45–50 (2) 50; **50–55** (3: 45, 60, 55) ≈ **53.3**, the highest.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q38",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the frequency (%) in the class interval of 30 - 35 years?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "20%",
+   "25%",
+   "30%",
+   "35%"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 35%**\n\nAges 30–34: employees 2, 5, 9, 11, 12, 13 and 17, which makes 7 of 20 = **35%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q39",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the average age of the employees?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "40.3 years",
+   "38.6 years",
+   "47.2 years",
+   "45.3 years"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 40.3 years**\n\nThe 20 ages add up to 806, and 806 ÷ 20 = **40.3 years**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q40",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the fraction (%) of employees getting salary ≥ 40,000 per month?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "45%",
+   "50%",
+   "35%",
+   "32%"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 45%**\n\nSalaries of 40 thousand or more: employees 3, 6, 7, 8, 14, 15, 18, 19 and 20. That is 9 of 20 = **45%**. (The symbol in the booklet is garbled; reading it as 'strictly more than' would give 40%, which is not an option.)",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q41",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the average salary (in thousand per month) in the age group 40 - 50 years?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "35",
+   "42.5",
+   "40.5",
+   "36.5"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 42.5**\n\nAges 40–49: employees 1, 4, 7, 10, 15, 18, 19 and 20, with salaries 35, 35, 50, 30, 45, 50, 45 and 50, totalling 340. 340 ÷ 8 = **42.5**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q42",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the fraction of employees getting salary less than the average salary of all the employees?",
+  "passage": "Question numbers 37 to 42 are based on the tabulated data given below. A company has 20 employees with their age (in years) and salary (in thousand rupees per month) mentioned against each of them.",
+  "table": {
+   "title": "Age and salary of 20 employees",
+   "columns": [
+    "S.No.",
+    "Age (years)",
+    "Salary (₹ thousand per month)"
+   ],
+   "rows": [
+    [
+     "1",
+     "44",
+     "35"
+    ],
+    [
+     "2",
+     "32",
+     "20"
+    ],
+    [
+     "3",
+     "54",
+     "45"
+    ],
+    [
+     "4",
+     "42",
+     "35"
+    ],
+    [
+     "5",
+     "31",
+     "20"
+    ],
+    [
+     "6",
+     "53",
+     "60"
+    ],
+    [
+     "7",
+     "42",
+     "50"
+    ],
+    [
+     "8",
+     "51",
+     "55"
+    ],
+    [
+     "9",
+     "34",
+     "25"
+    ],
+    [
+     "10",
+     "41",
+     "30"
+    ],
+    [
+     "11",
+     "33",
+     "30"
+    ],
+    [
+     "12",
+     "31",
+     "35"
+    ],
+    [
+     "13",
+     "30",
+     "35"
+    ],
+    [
+     "14",
+     "37",
+     "40"
+    ],
+    [
+     "15",
+     "44",
+     "45"
+    ],
+    [
+     "16",
+     "36",
+     "35"
+    ],
+    [
+     "17",
+     "34",
+     "35"
+    ],
+    [
+     "18",
+     "49",
+     "50"
+    ],
+    [
+     "19",
+     "43",
+     "45"
+    ],
+    [
+     "20",
+     "45",
+     "50"
+    ]
+   ]
+  },
+  "options": [
+   "45%",
+   "50%",
+   "55%",
+   "47%"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 55%**\n\nSalaries total 775, so the average is 38.75 thousand. Those below it (20, 25, 30 or 35 thousand) are employees 1, 2, 4, 5, 9, 10, 11, 12, 13, 16 and 17. That is 11 of 20 = **55%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2015JUN-Q43",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Encoding or scrambling data for transmission across a network is known as:",
+  "options": [
+   "Protection",
+   "Detection",
+   "Encryption",
+   "Decryption"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Encryption**\n\nScrambling data so that only the intended receiver can read it is **encryption**; decryption reverses it.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2015JUN-Q44",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not an output device?",
+  "options": [
+   "Printer",
+   "Speaker",
+   "Monitor",
+   "Keyboard"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Keyboard**\n\nThe **keyboard** is an input device.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2015JUN-Q45",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following represents one billion characters?",
+  "options": [
+   "Kilobyte",
+   "Megabyte",
+   "Gigabyte",
+   "Terabyte"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Gigabyte**\n\nOne character is about one byte, so a billion characters are about one **gigabyte** (10⁹ bytes).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Number systems and data representation"
+ },
+ {
+  "id": "P1-2015JUN-Q46",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not open source software?",
+  "options": [
+   "Internet explorer",
+   "Fedora Linux",
+   "Open office",
+   "Apache HTTP server"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Internet explorer**\n\n**Internet Explorer** was Microsoft's proprietary browser. Fedora, OpenOffice and the Apache server are open source.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2015JUN-Q47",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following represents the binary equivalent of the decimal number 25?",
+  "options": [
+   "10101",
+   "01101",
+   "11001",
+   "11011"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 11001**\n\n25 = 16 + 8 + 1 = **11001** in binary.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Number systems and data representation"
+ },
+ {
+  "id": "P1-2015JUN-Q48",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which is an instant messenger that is used for chatting?",
+  "options": [
+   "Altavista",
+   "MAC",
+   "Microsoft Office",
+   "Google Talk"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Google Talk**\n\n**Google Talk** was Google's instant messenger. AltaVista was a search engine.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2015JUN-Q49",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which of the countries per capita use of water is maximum?",
+  "options": [
+   "USA",
+   "European Union",
+   "China",
+   "India"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) USA**\n\nThe **USA** has by far the highest water use per person of the four, driven by irrigation, power-plant cooling and household use.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2015JUN-Q50",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "India's contribution to total global carbon dioxide emissions is about:",
+  "options": [
+   "~3%",
+   "~6%",
+   "~10%",
+   "~15%"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) ~6%**\n\nAround 2015 India emitted roughly **6%** of the world's CO₂, third after China and the USA, though very little per person.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements"
+ },
+ {
+  "id": "P1-2015JUN-Q51",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Two earthquakes A and B happen to be of magnitude 5 and 6 respectively on Richter Scale. The ratio of the energies released E(B)/E(A) will be approximately:",
+  "options": [
+   "~8",
+   "~16",
+   "~32",
+   "~64"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) ~32**\n\nEach whole step on the Richter scale is 10 times the ground motion but about 10^1.5 ≈ **32 times the energy**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management"
+ },
+ {
+  "id": "P1-2015JUN-Q52",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following combinations represent renewable natural resources?",
+  "options": [
+   "Fertile soil, fresh water and natural gas",
+   "Clean air, phosphates and biological diversity",
+   "Fishes, fertile soil and fresh water",
+   "Oil, forests and tides"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Fishes, fertile soil and fresh water**\n\n**Fish, fertile soil and fresh water** renew themselves if used with care. Natural gas, phosphates and oil are non-renewable, so every other option has one.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2015JUN-Q53",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In the recently launched Air Quality Index in India, which of the following pollutants is not included?",
+  "options": [
+   "Carbon monoxide",
+   "Fine particulate matter",
+   "Ozone",
+   "Chlorofluorocarbons"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Chlorofluorocarbons**\n\nIndia's National AQI (2014) uses eight pollutants: PM10, PM2.5, NO₂, SO₂, CO, O₃, NH₃ and lead. **CFCs** are not among them; they matter for the ozone layer, not for local air quality.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects"
+ },
+ {
+  "id": "P1-2015JUN-Q54",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The factors which are most important in determining the impact of anthropogenic activities on environment are:",
+  "options": [
+   "Population, affluence per person, land available per person",
+   "Population, affluence per person and the technology used for exploiting resources",
+   "Atmospheric conditions, population and forest cover",
+   "Population, forest cover and land available per person"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Population, affluence per person and the technology used for exploiting resources**\n\nThe IPAT identity: **I**mpact = **P**opulation × **A**ffluence (consumption per person) × **T**echnology.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2015JUN-Q55",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The session of the parliament is summoned by:",
+  "options": [
+   "The President",
+   "The Prime Minister",
+   "The Speaker of the Lok Sabha",
+   "The Speaker of the Lok Sabha and the Chairman of the Rajya Sabha"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) The President**\n\nUnder Article 85 the **President** summons and prorogues the Houses (on the advice of the Council of Ministers).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015JUN-Q56",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Civil Service Day is celebrated in India on:",
+  "options": [
+   "21st April",
+   "24th April",
+   "21st June",
+   "7th July"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 21st April**\n\n**21 April** marks Sardar Patel's address to the first batch of administrative officers in 1947.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2015JUN-Q57",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The South Asia University is situated in the city of:",
+  "options": [
+   "Colombo",
+   "Dhaka",
+   "New Delhi",
+   "Kathmandu"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) New Delhi**\n\nSouth Asian University, set up by the eight SAARC countries, is in **New Delhi**.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2015JUN-Q58",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "The University Grants Commission was established with which of the following aims?",
+  "items": [
+   "Promotion of research and development in higher education",
+   "Identifying and sustaining institutions of potential learning",
+   "Capacity building of teachers",
+   "Providing autonomy to each and every higher educational institution in India"
+  ],
+  "item_style": "letters",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "(a), (b), (c) and (d)",
+   "(a), (b) and (c)",
+   "(b), (c) and (d)",
+   "(a), (b) and (d)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (a), (b) and (c)**\n\nThe UGC promotes **research and development** in higher education (a), identifies and supports **institutions of potential** (b) and builds **teachers' capacity** (c). It does not grant autonomy to every institution; autonomy is given selectively (d is wrong).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Regulators, accreditation and quality assurance"
+ },
+ {
+  "id": "P1-2015JUN-Q59",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The Gross Enrolment Ratio (GER) in institutions of higher education in India at present (2015) is about:",
+  "options": [
+   "8 percent",
+   "12 percent",
+   "19 percent",
+   "23 percent"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 23 percent**\n\nAISHE put India's higher-education GER at about **23%** in 2014–15 (for the 18–23 age group).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2015JUN-Q60",
+  "subject": "paper1",
+  "exam_year": 2015,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2015 (held 28 June 2015), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code J-00-15, series A) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The total number of central universities in India in April 2015 was:",
+  "options": [
+   "08",
+   "14",
+   "27",
+   "43"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 43**\n\nIn 2015 India had about **43** central universities (the number has grown since).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ }
+]
