@@ -60,7 +60,7 @@ Proteins are chains of **amino acids** (C, H, O, **N**, sometimes S). **4 kcal/g
 
 **How many amino acids?** — **20 standard** amino acids; with **selenocysteine** (21st) and **pyrrolysine** (22nd) there are **22 proteinogenic** amino acids. [[PYQ: YOGA-2021JUN-P2-S28]]
 
-**Essential amino acids** (the body cannot make them) — **9** for adults: **histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine**. **Arginine** is *conditionally* (semi-) essential — needed in the diet in infancy and illness — so it is **not** an essential amino acid for adults. [[PYQ: YOGA-2023DEC-P2-Q070]] (Mnemonic for the 10 including arginine: **PVT TIM HALL**.)
+**Essential amino acids** (the body cannot make them) — **9** for adults: **histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine**. **Arginine** is *conditionally* (semi-) essential — needed in the diet in infancy and illness — so it is **not** an essential amino acid for adults. (In that paper the misprinted option "xylene" was also accepted, since it is not an amino acid at all.) [[PYQ: YOGA-2023DEC-P2-Q070]] (Mnemonic for the 10 including arginine: **PVT TIM HALL**.)
 
 **Glucogenic vs ketogenic**: purely **ketogenic** (broken down to acetyl-CoA / acetoacetate) — **leucine and lysine**; both ketogenic and glucogenic — **isoleucine, phenylalanine, tyrosine**, tryptophan, threonine; the rest glucogenic. So the ketogenic pairs among the options were **leucine–isoleucine** and **tyrosine–phenylalanine** (ovovitellin and excelsin are whole proteins; chymotrypsin is an enzyme). [[PYQ: YOGA-2022DEC-P2-Q53]]
 

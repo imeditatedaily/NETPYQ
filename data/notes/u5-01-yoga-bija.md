@@ -60,7 +60,7 @@ The Yoga Bīja defines yoga as the **joining of pairs**: "The union of **apāna 
 | **Śītalī** | **take air in through the mouth (the tongue), exhale through the nostrils** | removes pitta, hunger and thirst (1.95–1.96) |
 | **Bhastrikā** | fill and empty the chest forcefully **like a blacksmith's bellows** until tired; inhale through the right, contract the throat, exhale through the left | removes vāta, pitta and kapha, kindles fire, wakes kuṇḍalinī, pierces the three granthis (1.96–1.100) |
 
-- **Śītalī in the Yoga Bīja**: inhale through the rounded tongue, exhale through the nostrils. [[PYQ: YOGA-2023DEC-P2-Q087]]
+- **Śītalī in the Yoga Bīja**: draw the air in through the **mouth**, exhale through the nostrils. NTA's final key chose this wording over the Haṭha Pradīpikā's "through the rounded tongue". [[PYQ: YOGA-2023DEC-P2-Q087]]
 - **Count of kumbhakas across the texts** — Yoga Bīja **4**; Haṭha Pradīpikā **8** (sūryabhedana, ujjāyī, sītkārī, śītalī, bhastrikā, bhrāmarī, mūrchā, plāvinī, HP 2.44); Gheraṇḍa Saṃhitā **8** (sahita, sūryabheda, ujjāyī, śītalī, bhastrikā, bhrāmarī, mūrchā, kevalī); **Haṭha Ratnāvalī 9** (adds bhujaṅgīkaraṇa). [[PYQ: YOGA-2024DEC-P2-Q070]]
 - **Kumbhaka** is the chief part of prāṇāyāma; it is of two kinds, **sahita** (with inhalation and exhalation) and **kevala** (pure retention, the goal). Once kevala is gained, sahita is no longer needed.
 

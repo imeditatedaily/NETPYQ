@@ -55,7 +55,7 @@ Syllabus: "Endocrinology" and "Nervous system and glands: endocrine and exocrine
 - **T3** is secreted by the **thyroid**. [[PYQ: YOGA-2018JUL-P2-Q25]]
 - **Thymus** hormones help the multiplication and maturation of **T cells**. [[PYQ: YOGA-2018DEC-P2-Q25]]
 - **Acromegaly** is caused by excess **growth hormone** in adults (enlarged hands, feet, jaw). [[PYQ: YOGA-2021JUN-P2-S19]]
-- High levels of **thyroid hormones** damage the heart (tachycardia, atrial fibrillation, heart failure: "thyrotoxic heart disease"). [[PYQ: YOGA-2023DEC-P2-Q080]]
+- High levels of **androgens** (for example from anabolic-steroid misuse) damage the heart: left-ventricular hypertrophy, cardiomyopathy, atherogenic lipids. NTA's final key chose androgenic hormones for "cardiac damage". Excess **thyroid hormone** also strains the heart (tachycardia, atrial fibrillation, "thyrotoxic heart disease"). [[PYQ: YOGA-2023DEC-P2-Q080]]
 - The **hypothalamus** (limbic system) is the centre of emotional and instinctive sexual behaviour, acting through its **releasing hormones** (GnRH → LH and FSH → sex hormones). [[PYQ: YOGA-2023DEC-P2-Q079]]
 
 **Diabetes mellitus** — type 1 (autoimmune loss of β-cells; insulin needed), type 2 (insulin **resistance**; lifestyle, obesity; ~90%), gestational. Classic triad: **polyuria** (frequent urination), **polydipsia** (increased thirst), **polyphagia** (increased hunger). Diagnosis: fasting glucose ≥ 126 mg/dL, HbA1c ≥ 6.5%. Matching asked: **polydipsia → increased thirst; polyuria → frequent urination; polyphagia → increased hunger; haemorrhoids → swollen veins** (piles). [[PYQ: YOGA-2022JUN-P2-Q124]]
