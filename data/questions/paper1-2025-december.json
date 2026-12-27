@@ -1,0 +1,1879 @@
+[
+ {
+  "id": "P1-2025DEC-Q01",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In terms of the cumulative marks from 2021 to 2025, which of the following students has scored maximum marks?",
+  "passage": "Study carefully the table given below and answer the question asked here under. The following table gives the marks (out of 100) of five students (i.e. A, B, C, D and E) over the years 2021 to 2025.",
+  "table": {
+   "title": "Marks (out of 100) of five students",
+   "columns": [
+    "Year",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    [
+     "2021",
+     "75",
+     "82",
+     "75",
+     "84",
+     "74"
+    ],
+    [
+     "2022",
+     "90",
+     "93",
+     "85",
+     "86",
+     "79"
+    ],
+    [
+     "2023",
+     "96",
+     "76",
+     "65",
+     "85",
+     "85"
+    ],
+    [
+     "2024",
+     "92",
+     "85",
+     "66",
+     "81",
+     "82"
+    ],
+    [
+     "2025",
+     "86",
+     "82",
+     "73",
+     "80",
+     "83"
+    ]
+   ]
+  },
+  "options": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A**\n\nFive-year totals: A = 75 + 90 + 96 + 92 + 86 = **439**; B = 418; C = 364; D = 416 (E, not among the options, has 403). A is the highest.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "4324492928"
+ },
+ {
+  "id": "P1-2025DEC-Q02",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which year witnessed the lowest average marks attained by the students?",
+  "passage": "Study carefully the table given below and answer the question asked here under. The following table gives the marks (out of 100) of five students (i.e. A, B, C, D and E) over the years 2021 to 2025.",
+  "table": {
+   "title": "Marks (out of 100) of five students",
+   "columns": [
+    "Year",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    [
+     "2021",
+     "75",
+     "82",
+     "75",
+     "84",
+     "74"
+    ],
+    [
+     "2022",
+     "90",
+     "93",
+     "85",
+     "86",
+     "79"
+    ],
+    [
+     "2023",
+     "96",
+     "76",
+     "65",
+     "85",
+     "85"
+    ],
+    [
+     "2024",
+     "92",
+     "85",
+     "66",
+     "81",
+     "82"
+    ],
+    [
+     "2025",
+     "86",
+     "82",
+     "73",
+     "80",
+     "83"
+    ]
+   ]
+  },
+  "options": [
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 2021**\n\nEvery year has the same five students, so the lowest total gives the lowest average. Totals: 2021 = **390**, 2022 = 433, 2023 = 407, 2024 = 406. The 2021 average is 390 ÷ 5 = 78.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "4324492929"
+ },
+ {
+  "id": "P1-2025DEC-Q03",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "How many students experienced continuous decrease in marks obtained from 2023 to 2025?",
+  "passage": "Study carefully the table given below and answer the question asked here under. The following table gives the marks (out of 100) of five students (i.e. A, B, C, D and E) over the years 2021 to 2025.",
+  "table": {
+   "title": "Marks (out of 100) of five students",
+   "columns": [
+    "Year",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    [
+     "2021",
+     "75",
+     "82",
+     "75",
+     "84",
+     "74"
+    ],
+    [
+     "2022",
+     "90",
+     "93",
+     "85",
+     "86",
+     "79"
+    ],
+    [
+     "2023",
+     "96",
+     "76",
+     "65",
+     "85",
+     "85"
+    ],
+    [
+     "2024",
+     "92",
+     "85",
+     "66",
+     "81",
+     "82"
+    ],
+    [
+     "2025",
+     "86",
+     "82",
+     "73",
+     "80",
+     "83"
+    ]
+   ]
+  },
+  "options": [
+   "one",
+   "two",
+   "three",
+   "four"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) two**\n\nMarks in 2023 → 2024 → 2025:\n\n- **A**: 96 → 92 → 86, falls each year ✓\n- B: 76 → 85 → 82, rises first\n- C: 65 → 66 → 73, rises\n- **D**: 85 → 81 → 80, falls each year ✓\n- E: 85 → 82 → 83, rises at the end\n\nOnly A and D fall continuously.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "4324492930"
+ },
+ {
+  "id": "P1-2025DEC-Q04",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "What was the approximate percentage increase of marks for student C from 2023 to 2025?",
+  "passage": "Study carefully the table given below and answer the question asked here under. The following table gives the marks (out of 100) of five students (i.e. A, B, C, D and E) over the years 2021 to 2025.",
+  "table": {
+   "title": "Marks (out of 100) of five students",
+   "columns": [
+    "Year",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    [
+     "2021",
+     "75",
+     "82",
+     "75",
+     "84",
+     "74"
+    ],
+    [
+     "2022",
+     "90",
+     "93",
+     "85",
+     "86",
+     "79"
+    ],
+    [
+     "2023",
+     "96",
+     "76",
+     "65",
+     "85",
+     "85"
+    ],
+    [
+     "2024",
+     "92",
+     "85",
+     "66",
+     "81",
+     "82"
+    ],
+    [
+     "2025",
+     "86",
+     "82",
+     "73",
+     "80",
+     "83"
+    ]
+   ]
+  },
+  "options": [
+   "7",
+   "8",
+   "12",
+   "18"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 12**\n\nC went from 65 to 73, a rise of 8 marks. 8 ÷ 65 × 100 = 12.3%, about **12%**. Option (2) is the trap: 8 is the rise in marks, not in per cent.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "4324492931"
+ },
+ {
+  "id": "P1-2025DEC-Q05",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "If we compare the cumulative combined marks of students A and B over the years with those of students C and D, then the marks scored by A and B together are more than those scored by C and D, by approximately what percent?",
+  "passage": "Study carefully the table given below and answer the question asked here under. The following table gives the marks (out of 100) of five students (i.e. A, B, C, D and E) over the years 2021 to 2025.",
+  "table": {
+   "title": "Marks (out of 100) of five students",
+   "columns": [
+    "Year",
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "rows": [
+    [
+     "2021",
+     "75",
+     "82",
+     "75",
+     "84",
+     "74"
+    ],
+    [
+     "2022",
+     "90",
+     "93",
+     "85",
+     "86",
+     "79"
+    ],
+    [
+     "2023",
+     "96",
+     "76",
+     "65",
+     "85",
+     "85"
+    ],
+    [
+     "2024",
+     "92",
+     "85",
+     "66",
+     "81",
+     "82"
+    ],
+    [
+     "2025",
+     "86",
+     "82",
+     "73",
+     "80",
+     "83"
+    ]
+   ]
+  },
+  "options": [
+   "77",
+   "91",
+   "15",
+   "10"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 10**\n\nA + B = 439 + 418 = 857. C + D = 364 + 416 = 780. The difference is 77, and 77 ÷ 780 × 100 = 9.9%, about **10%**. Option (1), 77, is the difference in marks.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "4324492932"
+ },
+ {
+  "id": "P1-2025DEC-Q06",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "assertion_reason",
+  "question_text": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
+  "assertion": "Certain degree of intelligence is required for creative thinking.",
+  "reason": "Students with high intelligence are not necessarily creative.",
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct",
+   "(A) is not correct but (R) is correct"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)**\n\nBoth statements are accepted findings. The **threshold** view of Guilford and Torrance holds that creative work needs a certain minimum of intelligence; above that level, higher intelligence does not guarantee more creativity.\n\nThe Reason says high intelligence is not *sufficient*. The Assertion says some intelligence is *necessary*. The first does not explain the second.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "4324492933"
+ },
+ {
+  "id": "P1-2025DEC-Q07",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I",
+    "items": [
+     "Writing Disability",
+     "Socio-Economically Disadvantaged Group",
+     "National Mission for Mentoring",
+     "National Assessment Centre"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II",
+    "items": [
+     "Gender Identities",
+     "Dysgraphia",
+     "PARAKH",
+     "NCTE"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-III, C-IV, D-I"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-II, B-I, C-IV, D-III**\n\n- **Dysgraphia** is a learning disability in writing.\n- NEP 2020 groups **gender identities** (female and transgender persons) among the Socio-Economically Disadvantaged Groups (SEDGs), with socio-cultural, geographical and other categories.\n- The National Mission for Mentoring was drafted by the **NCTE**.\n- **PARAKH** is the National Assessment Centre proposed by NEP 2020 and set up under NCERT.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "4324492934"
+ },
+ {
+  "id": "P1-2025DEC-Q08",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "As per the information processing approach of learning, which of the following statements is NOT correct?",
+  "options": [
+   "Learning is the construction of knowledge.",
+   "Memory is the storage of knowledge.",
+   "Thinking is the logical manipulation of knowledge.",
+   "This approach doesn't categorize the types of knowledge."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) This approach doesn't categorize the types of knowledge**\n\nThe information processing approach compares the mind to a computer: it takes in, stores and works on knowledge. It **does** sort knowledge into types, most often **declarative** (knowing that), **procedural** (knowing how) and **conditional** (knowing when and why). So the last statement is the wrong one.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Educational thinkers and learning theories",
+  "nta_question_id": "4324492935"
+ },
+ {
+  "id": "P1-2025DEC-Q09",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Arrange the following sheaths of personality from lower order to higher order:",
+  "items": [
+   "Anandmaya Kosh (Blissful Sheath)",
+   "Pranmaya Kosh (Vital Sheath)",
+   "Annamay Kosh (Physical Sheath)",
+   "Vijnanmaya Kosh (Intellect Sheath)",
+   "Manomaya Kosh (Mental Sheath)"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, D, C, B, A",
+   "C, B, E, D, A",
+   "B, E, D, C, A",
+   "E, D, A, C, B"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) C, B, E, D, A**\n\nThe five kośas of the Taittirīya Upaniṣad (Brahmānanda Vallī) run from the outermost to the innermost: **Annamaya** (physical) → **Prāṇamaya** (vital) → **Manomaya** (mental) → **Vijñānamaya** (intellect) → **Ānandamaya** (bliss).",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Educational thinkers and learning theories",
+  "nta_question_id": "4324492936"
+ },
+ {
+  "id": "P1-2025DEC-Q10",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Being a constructivist teacher, you will NOT do what?",
+  "options": [
+   "Making your learner more active.",
+   "Giving opportunity to learners to integrate what is presented and what they already know.",
+   "Considering learners as sense makers who construct knowledge.",
+   "Giving study materials to learners to recall the contents proficiently."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Giving study materials to learners to recall the contents proficiently**\n\nConstructivism (Piaget, Vygotsky, Bruner) sees learners as active builders of knowledge who connect new ideas with what they already know. Handing out material for proficient **recall** treats learning as memorising, which is the approach constructivism argues against.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems",
+  "nta_question_id": "4324492937"
+ },
+ {
+  "id": "P1-2025DEC-Q11",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "A box plot is useful for displaying information on:",
+  "items": [
+   "outliers",
+   "correlation",
+   "median",
+   "autocovariance"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and B Only",
+   "B and C Only",
+   "A and C Only",
+   "A, C and D Only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A and C Only**\n\nA box plot shows one variable through its minimum, first quartile, **median**, third quartile and maximum, with **outliers** marked as separate points. Correlation needs two variables (a scatter plot). Autocovariance belongs to time series (a correlogram).",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "4324492938"
+ },
+ {
+  "id": "P1-2025DEC-Q12",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Identify the correct sequence of steps in the process of deduction from the following:",
+  "items": [
+   "Data Collection",
+   "Hypothesis Testing",
+   "Theory",
+   "Findings",
+   "Hypothesis Formulation"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, A, D, B, C",
+   "C, E, A, D, B",
+   "E, A, B, D, C",
+   "C, A, D, E, B"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) C, E, A, D, B**\n\nDeduction goes from the general to the particular: **theory → hypothesis → data collection → findings → hypothesis confirmed or rejected**. This is the order in Bryman's *Social Research Methods*, which adds revision of the theory as a last step. Induction runs the other way, from observations to theory.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Steps of research",
+  "nta_question_id": "4324492939"
+ },
+ {
+  "id": "P1-2025DEC-Q13",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Mixed Method Design)",
+    "items": [
+     "QUAN → qual",
+     "QUAL with quan nested inside it (a “quan” box inside a “QUAL” box)",
+     "QUAL → quan",
+     "QUAN + QUAL"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Nature)",
+    "items": [
+     "Exploratory sequential design",
+     "Explanatory sequential design",
+     "Embedded design",
+     "Convergent parallel design"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-II, C-I, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-II, B-III, C-I, D-IV**\n\nIn mixed-methods notation capitals mark the main strand, an arrow means one strand follows the other, and + means both run together.\n\n- **QUAN → qual**: qualitative data explain the numbers, *explanatory* sequential.\n- **quan inside QUAL**: *embedded* design.\n- **QUAL → quan**: explore first, then measure, *exploratory* sequential.\n- **QUAN + QUAL**: *convergent parallel*.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "4324492940"
+ },
+ {
+  "id": "P1-2025DEC-Q14",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Qualitative content analysis of documents relating to different time periods, pertains to which of the following research designs?",
+  "options": [
+   "cross-sectional",
+   "longitudinal",
+   "comparative",
+   "experimental"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) longitudinal**\n\nDocuments from **different time periods** let the researcher follow change over time, which is what a longitudinal design does. Bryman's table of research designs gives this as the qualitative form of the longitudinal design. A cross-sectional design would take documents from one period.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "4324492941"
+ },
+ {
+  "id": "P1-2025DEC-Q15",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "If we suggest that x causes y, can we be sure that it is x that is responsible for the variation in y? This relates to:",
+  "options": [
+   "external validity",
+   "reliability",
+   "internal validity",
+   "ecological validity"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) internal validity**\n\n**Internal validity** asks whether a causal claim holds: is it really the independent variable that produces the change, and not something else? External validity is about generalising to other people and settings, ecological validity about fit with everyday life, and reliability about consistent results.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "4324492942"
+ },
+ {
+  "id": "P1-2025DEC-Q16",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "assertion_reason",
+  "question_text": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
+  "assertion": "People who are shown Television news edited to draw attention to a particular problem, assign greater importance to that problem.",
+  "reason": "People learn how much importance to attach to an issue or topic from the emphasis the mass media places upon it.",
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct",
+   "(A) is not correct but (R) is correct"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)**\n\nBoth describe **agenda-setting** (McCombs and Shaw, 1972). The Assertion is the result of Iyengar and Kinder's experiments, in which viewers of edited newscasts rated the stressed problem as more important. The Reason states the theory behind it, so it explains the Assertion.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "4324492943"
+ },
+ {
+  "id": "P1-2025DEC-Q17",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Arrange the following in sequence according to Nowak and Warneryd's model of a communication campaign.",
+  "items": [
+   "Manipulative Factors",
+   "Receiving Group",
+   "Obtained Effect",
+   "Intended Effect",
+   "Points of Departure"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, D, B, E, C",
+   "D, E, B, A, C",
+   "E, D, B, A, C",
+   "A, C, D, B, E"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) D, E, B, A, C**\n\nThe planner starts from the goal, the **intended effect**. Then come the **points of departure** (competing communication, the object of communication), the **receiving group** (target population), the **manipulative factors** the planner can control (channel, message, sender) and last the **obtained effect**, which is compared with the intended one.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "4324492944"
+ },
+ {
+  "id": "P1-2025DEC-Q18",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Term)",
+    "items": [
+     "Affirmation",
+     "Reaffirmation",
+     "Purification",
+     "Subversion"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Meaning/Related with)",
+    "items": [
+     "Attempt to undermine an image",
+     "Creation of a particular mental image for the audience",
+     "Refining a previously established image for the audience",
+     "Revitalizing an image for the audience"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-II, B-IV, C-III, D-I**\n\nThese are Walter Fisher's motives of communication:\n\n- **Affirmation** gives birth to an image.\n- **Reaffirmation** revitalises it.\n- **Purification** corrects or refines an existing image.\n- **Subversion** undermines it.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "4324492945"
+ },
+ {
+  "id": "P1-2025DEC-Q19",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "View of mass communication as the representation of shared belief where reality is produced, maintained, repaired, and transformed, is known as the:",
+  "options": [
+   "Transmissional Perspective",
+   "Publicity Perspective",
+   "Ritual Perspective",
+   "Critical Perspective"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Ritual Perspective**\n\nThe wording is James Carey's: communication is “a symbolic process whereby reality is produced, maintained, repaired and transformed”. His **ritual** view stresses sharing and community. The transmission view, by contrast, is about sending messages across distance.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "4324492946"
+ },
+ {
+  "id": "P1-2025DEC-Q20",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The study of the communicative effect of time is known as:",
+  "options": [
+   "Chronemics",
+   "Polychronic",
+   "Monochronic",
+   "Haptics"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Chronemics**\n\n**Chronemics** studies how time is used and read in communication, for example punctuality and waiting. Monochronic (one thing at a time) and polychronic (many at once) are two cultural attitudes to time *within* chronemics. Haptics is communication by touch.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication",
+  "nta_question_id": "4324492947"
+ },
+ {
+  "id": "P1-2025DEC-Q21",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Three years ago, the average age of a family of 5 members was 17 years. A baby was born, but the average age of the family is still the same today. The present age of the baby is:",
+  "options": [
+   "3 years",
+   "4 years",
+   "2 years",
+   "5 years"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 2 years**\n\nThree years ago the total was 5 × 17 = 85. Today those five total 85 + 15 = 100. With the baby there are six members averaging 17, a total of 102. The baby is 102 − 100 = **2 years** old.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "4324492948"
+ },
+ {
+  "id": "P1-2025DEC-Q22",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The next term in the following series is: CMO, FPR, ISU, ?",
+  "options": [
+   "JLO",
+   "PSU",
+   "LVX",
+   "LOQ"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) LVX**\n\nEvery letter moves forward by 3: C, F, I, **L**; M, P, S, **V**; O, R, U, **X**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series",
+  "nta_question_id": "4324492949"
+ },
+ {
+  "id": "P1-2025DEC-Q23",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Arrange the following fractions in ascending order:",
+  "items": [
+   "5/8",
+   "7/12",
+   "13/16",
+   "16/29",
+   "3/4"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B < D < A < C < E",
+   "B < C < D < E < A",
+   "D < B < A < E < C",
+   "D < E < B < A < C"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) D < B < A < E < C**\n\nAs decimals: A = 0.625, B ≈ 0.583, C = 0.8125, D ≈ 0.552, E = 0.75. So 16/29 < 7/12 < 5/8 < 3/4 < 13/16, that is **D < B < A < E < C**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "4324492950"
+ },
+ {
+  "id": "P1-2025DEC-Q24",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Identify the correct mathematical statement(s):",
+  "items": [
+   "If the cost price of 10 articles is equal to selling price of 9 articles, then profit is 10%.",
+   "4⅔ + 3½ − 1⅔ = 13/2",
+   "If x/y = 2/75, then (y − x)/(y + x) = 77/73",
+   "1/0.04 is equal to 25"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B and D Only",
+   "A and B Only",
+   "B, C and D Only",
+   "D Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) B and D Only**\n\n- **A** ✗ The profit is 1 article on 9: 1/9 = 11.1%.\n- **B** ✓ 4⅔ − 1⅔ = 3, and 3 + 3½ = 6½ = 13/2.\n- **C** ✗ (75 − 2)/(75 + 2) = 73/77; the statement turns it upside down.\n- **D** ✓ 1 ÷ 0.04 = 100 ÷ 4 = 25.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "4324492951"
+ },
+ {
+  "id": "P1-2025DEC-Q25",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Word)",
+    "items": [
+     "BROWN",
+     "TRING",
+     "APPLE",
+     "WATER"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Code)",
+    "items": [
+     "50",
+     "72",
+     "67",
+     "68"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-IV, C-I, D-III**\n\nAdd the alphabet positions (A = 1 … Z = 26):\n\n- BROWN = 2 + 18 + 15 + 23 + 14 = **72**\n- TRING = 20 + 18 + 9 + 14 + 7 = **68**\n- APPLE = 1 + 16 + 16 + 12 + 5 = **50**\n- WATER = 23 + 1 + 20 + 5 + 18 = **67**",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding",
+  "nta_question_id": "4324492952"
+ },
+ {
+  "id": "P1-2025DEC-Q26",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "“All bipeds are rational. Swans are bipeds. ∴ Swans are rational.” commits the fallacy (hetvābhāsa) of:",
+  "options": [
+   "Asiddha",
+   "Satpratipakṣa",
+   "Savyabhicāra",
+   "Viruddha"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Savyabhicāra**\n\nThe reason (hetu) is being two-footed and the thing to be proved (sādhya) is rationality. Two-footedness is found with rationality (humans) and also without it (birds), so the hetu strays beyond the sādhya. An irregular hetu of this kind is **savyabhicāra** (anaikāntika).\n\nAsiddha is an unproved reason, viruddha one that proves the opposite, and satpratipakṣa one matched by an equally strong counter-reason.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "4324492953"
+ },
+ {
+  "id": "P1-2025DEC-Q27",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Standard Form Categorical Propositions)",
+    "items": [
+     "All S is P.",
+     "No S is P.",
+     "Some S is P.",
+     "Some S is not P."
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Symbolic Representation)",
+    "items": [
+     "SP ≠ 0",
+     "SP̄ ≠ 0",
+     "SP = 0",
+     "SP̄ = 0"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-I, C-II, D-IV",
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-IV, B-III, C-I, D-II**\n\nThese are Boole's class equations; P̄ means “not P”, and = 0 means the class is empty.\n\n- **A** All S is P: nothing is S and not-P, SP̄ = 0.\n- **E** No S is P: SP = 0.\n- **I** Some S is P: SP ≠ 0.\n- **O** Some S is not P: SP̄ ≠ 0.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "4324492954"
+ },
+ {
+  "id": "P1-2025DEC-Q28",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "assertion_reason",
+  "question_text": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
+  "assertion": "An argument can never be valid, if all the premises are false and conclusion is false as well.",
+  "reason": "If an argument is valid and its premises are true, we may be certain that its conclusion is true also.",
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct",
+   "(A) is not correct but (R) is correct"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (A) is not correct but (R) is correct**\n\nValidity is about form, not truth. “All cats are birds; all birds are plants; so all cats are plants” is **valid**, though every line is false. So the Assertion is wrong.\n\nThe Reason is correct: a valid argument cannot lead from true premises to a false conclusion.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "4324492955"
+ },
+ {
+  "id": "P1-2025DEC-Q29",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following are true?",
+  "items": [
+   "Some valid arguments contain false premises and a false conclusion.",
+   "An argument can be invalid even if all the premises are true and the conclusion is true as well.",
+   "When an argument is valid and all of its premises are true, it is called sound argument.",
+   "The truth or falsity of the premises in an argument does not determine the soundness of the argument."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B and C Only",
+   "A and B Only",
+   "A, C and D Only",
+   "B, C and D Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A, B and C Only**\n\n- **A** ✓ Validity depends on form only.\n- **B** ✓ True statements can be put together without the conclusion following from the premises.\n- **C** ✓ Sound = valid + all premises true.\n- **D** ✗ By that definition, one false premise makes an argument unsound.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "4324492956"
+ },
+ {
+  "id": "P1-2025DEC-Q30",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following are true?",
+  "items": [
+   "In Equivocation fallacy, two or more meanings of the same word create confusion.",
+   "Amphiboly is not a fallacy of Ambiguity.",
+   "Accent is a fallacy that moves in a circle.",
+   "Composition and division are fallacies of ambiguity."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and D Only",
+   "B and C Only",
+   "A and B Only",
+   "A, B, C and D"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A and D Only**\n\nCopi lists five fallacies of ambiguity: **equivocation, amphiboly, accent, composition and division**. So A and D are true and B is false. C is false because moving in a circle is *petitio principii* (begging the question); accent is a change of meaning through stress.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument",
+  "nta_question_id": "4324492957"
+ },
+ {
+  "id": "P1-2025DEC-Q31",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Identify the correct logical sequence for programming:",
+  "items": [
+   "Compilation",
+   "Editing",
+   "Linking",
+   "Execution"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, B, A, C",
+   "A, B, D, C",
+   "A, B, C, D",
+   "B, A, C, D"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) B, A, C, D**\n\nThe source code is written (**editing**), translated into object code (**compilation**), joined with library code into an executable (**linking**), and then run (**execution**).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "4324492958"
+ },
+ {
+  "id": "P1-2025DEC-Q32",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "statements",
+  "question_text": "Which of the following fall in the category of primary memory?",
+  "items": [
+   "ROM",
+   "RAM",
+   "Cache",
+   "HDD",
+   "SSD"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, C and D Only",
+   "A, C and E Only",
+   "A, B and D Only",
+   "A, B and C Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B and C Only**\n\nPrimary memory is what the CPU reaches directly: **RAM, ROM and cache**. Hard disks (HDD) and solid-state drives (SSD) are secondary storage. An SSD uses chips instead of a spinning disk, but that does not make it primary.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "4324492959"
+ },
+ {
+  "id": "P1-2025DEC-Q33",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I",
+    "items": [
+     "Phishing",
+     "Pharming",
+     "Spyware",
+     "Virus"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II",
+    "items": [
+     "Malicious code installed on a user's computer or a web server",
+     "Creator sends out legitimate-looking emails to target users",
+     "Code that can replicate itself with the intention of deleting or corrupting files on the computer",
+     "Software that gathers data by monitoring key presses on a user's computer keyboard"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-III, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-II, B-I, C-IV, D-III**\n\n- **Phishing**: genuine-looking e-mails that trick users into giving details.\n- **Pharming**: malicious code on a computer or server that redirects users to a fake site.\n- **Spyware**: gathers data secretly, for example by logging key presses.\n- **Virus**: copies itself and damages files.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security",
+  "nta_question_id": "4324492960"
+ },
+ {
+  "id": "P1-2025DEC-Q34",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which term is not related to computer hardware?",
+  "options": [
+   "Mother board",
+   "Registers",
+   "Algorithm",
+   "Flip-flop"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Algorithm**\n\nAn **algorithm** is a step-by-step method for solving a problem, so it belongs to the logic of software. The motherboard, CPU registers and flip-flops (one-bit storage circuits) are physical parts.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "4324492961"
+ },
+ {
+  "id": "P1-2025DEC-Q35",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which aspect of security ensures that information is not altered by any unauthorised person?",
+  "options": [
+   "Confidentiality",
+   "Integrity",
+   "Authentication",
+   "Privacy"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Integrity**\n\n**Integrity** means data stay accurate and unaltered. In the CIA triad, confidentiality keeps data from being *read* by outsiders and availability keeps them reachable. Authentication checks who a user is.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security",
+  "nta_question_id": "4324492962"
+ },
+ {
+  "id": "P1-2025DEC-Q36",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "assertion_reason",
+  "question_text": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
+  "assertion": "Increase in average sea surface temperature will contribute towards enhancement of atmospheric CO₂ concentration.",
+  "reason": "Increase in sea surface temperature increases the solubility of CO₂ in ocean water.",
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct",
+   "(A) is not correct but (R) is correct"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (A) is correct but (R) is not correct**\n\nGases dissolve **less** in warmer water. As the sea surface warms, it absorbs less CO₂ and can release some, so more stays in the air. The Assertion is right. The Reason states the opposite of the real effect on solubility.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements",
+  "nta_question_id": "4324492963"
+ },
+ {
+  "id": "P1-2025DEC-Q37",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Suppose the water of a lake is contaminated by a pesticide. Arrange the following in the increasing order of accumulated concentration of the pesticide in the lake ecosystem.",
+  "items": [
+   "Water",
+   "Zooplankton",
+   "Phytoplankton",
+   "Fish",
+   "Bird"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, D, C, B, A",
+   "A, B, C, D, E",
+   "A, C, B, D, E",
+   "C, B, D, E, A"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, C, B, D, E**\n\nPesticides that do not break down, such as DDT, become more concentrated at each step of the food chain (**biomagnification**): water → phytoplankton → zooplankton → fish → fish-eating birds.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "4324492964"
+ },
+ {
+  "id": "P1-2025DEC-Q38",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Disaster)",
+    "items": [
+     "Tropical Cyclone",
+     "Landslides",
+     "Drought",
+     "Earthquake"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Related Term)",
+    "items": [
+     "Solifluction",
+     "Shock waves",
+     "Storm surges",
+     "Famine"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-III, B-I, C-IV, D-II**\n\n- **Tropical cyclones** drive storm surges, a rise of the sea along the coast.\n- **Solifluction**, the slow downhill flow of water-soaked soil, is a mass movement like landslides.\n- **Drought** can lead to famine.\n- **Earthquakes** send out seismic (shock) waves.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management",
+  "nta_question_id": "4324492965"
+ },
+ {
+  "id": "P1-2025DEC-Q39",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The Blue-Baby Syndrome is caused by the contamination of __________ in drinking water.",
+  "options": [
+   "Mercury",
+   "Lead",
+   "Nitrate",
+   "Arsenic"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Nitrate**\n\n**Nitrate**, often from fertiliser run-off, turns to nitrite in an infant’s gut and changes haemoglobin into methaemoglobin, which cannot carry oxygen. The skin turns bluish (methaemoglobinaemia). Mercury causes Minamata disease and arsenic causes blackfoot disease.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Environment and human health",
+  "nta_question_id": "4324492966"
+ },
+ {
+  "id": "P1-2025DEC-Q40",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "The biogas is a mixture of __________.",
+  "options": [
+   "Methane and ethane",
+   "Methane and hydrogen",
+   "Ethanol and methane",
+   "Oxygen and butane"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Methane and hydrogen**\n\nBiogas is mostly **methane** (about 50–75%) and carbon dioxide, with small amounts of **hydrogen**, hydrogen sulphide and water vapour. Carbon dioxide is not offered, so the only pair in which both gases occur in biogas is methane and hydrogen. NTA's final key confirms option (2).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets",
+  "nta_question_id": "4324492967"
+ },
+ {
+  "id": "P1-2025DEC-Q41",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In the National Education Policy-2020, which body has been proposed to frame 'graduate attributes' for higher education programme?",
+  "options": [
+   "University Grants Commission",
+   "University Departments of Curriculum Studies",
+   "National Council for Teacher Education",
+   "General Education Council"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) General Education Council**\n\nNEP 2020 (para 18) proposes the Higher Education Commission of India with four verticals: NHERC (regulation), NAC (accreditation), HEGC (grants) and **GEC** (academic standards). The **General Education Council** is to frame the expected learning outcomes, also called “graduate attributes”, and the National Higher Education Qualification Framework.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Regulators, accreditation and quality assurance",
+  "nta_question_id": "4324492968"
+ },
+ {
+  "id": "P1-2025DEC-Q42",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Which among the following is not true with regards to the UGC guidelines (2022) for pursuing two academic programmes simultaneously?",
+  "options": [
+   "Two full time academic programmes in physical mode are allowed if the class timings for one programme do not overlap with the class timings of the other programme.",
+   "Two academic programmes, one in full time physical mode and another in Open and Distance Learning (ODL)/Online mode are allowed simultaneously.",
+   "Degree or diploma programmes under ODL/Online mode shall be pursued with only such Higher Education Institutions (HEIs) as recognized by UGC/Statutory Council/Govt. of India for running such programmes.",
+   "A student can pursue one full time academic programmes along with Ph.D. in physical mode."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A student can pursue one full time academic programmes along with Ph.D. in physical mode**\n\nThe UGC guidelines of April 2022 allow two programmes at once: both in physical mode if the timings do not clash, one physical with one ODL/online, or two ODL/online. They apply to students of programmes **other than the Ph.D.**, so the last statement is not true.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Regulators, accreditation and quality assurance",
+  "nta_question_id": "4324492969"
+ },
+ {
+  "id": "P1-2025DEC-Q43",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "assertion_reason",
+  "question_text": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).",
+  "assertion": "Education builds character, and enables learners to be ethical, rational, compassionate, and caring.",
+  "reason": "Our current education policy proposes curriculum and pedagogy of Higher Education Institutions (HEIs) to develop among the students a deep sense of respect towards the fundamental duties and constitutional values.",
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "options": [
+   "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+   "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+   "(A) is correct but (R) is not correct",
+   "(A) is not correct but (R) is correct"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)**\n\nBoth statements come from the introduction to NEP 2020: education must build character and make learners ethical, rational, compassionate and caring, and curriculum and pedagogy must develop respect for the Fundamental Duties and constitutional values.\n\nThe Reason describes a **proposal of the policy**. It does not give the reason why education builds character, so it is not the explanation.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "4324492970"
+ },
+ {
+  "id": "P1-2025DEC-Q44",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "sequence",
+  "question_text": "Arrange the following bodies in the chronological order of their establishment:",
+  "items": [
+   "University Grants Commission",
+   "Central Advisory Board on Education",
+   "National Educational Technology Forum",
+   "Indira Gandhi National Open University",
+   "National Medical Commission"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, D, E, C, A",
+   "A, B, E, C, D",
+   "A, B, C, D, E",
+   "B, A, D, E, C"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) B, A, D, E, C**\n\n- **CABE**: first set up in 1920\n- **UGC**: 1953, statutory from 1956\n- **IGNOU**: 1985\n- **National Medical Commission**: September 2020, replacing the Medical Council of India\n- **NETF**: proposed in NEP 2020 (July 2020) and set up after it",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "4324492971"
+ },
+ {
+  "id": "P1-2025DEC-Q45",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "match",
+  "question_text": "Match List - I with List - II.",
+  "lists": {
+   "list_i": {
+    "title": "List - I (Body of a University)",
+    "items": [
+     "Court/Senate",
+     "Executive Council",
+     "Academic Council",
+     "Board of Studies"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List - II (Function)",
+    "items": [
+     "Principle decision making body on academic matters",
+     "To review and advise on the broad policies of the university",
+     "Highest decision making body having members from various fields",
+     "Department specific academic body"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-II, B-III, C-I, D-IV**\n\n- **Court/Senate**: reviews the broad policies and programmes and gives advice.\n- **Executive Council** (Syndicate): the principal executive body, which takes the final decisions.\n- **Academic Council**: decides academic matters such as courses, teaching and examinations.\n- **Board of Studies**: works on the syllabus of one department or subject.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "4324492972"
+ },
+ {
+  "id": "P1-2025DEC-Q46",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "Behaviorists do not recognise which of the following in their study of human action?",
+  "passage": "John B. Watson, an animal experimentalist who argued that all human action is merely a conditioned response to external environmental stimuli, first popularized stimulus-response psychology. Watson's theory became known as behaviorism in recognition of its narrow focus on isolated human behaviors. Behaviorists rejected psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) ordinarily control human action. In contrast to such “mentalist” views, behaviorists argued that the only purpose served by consciousness was to rationalize behaviors after they are triggered by external stimuli. Behaviorists attempted to purge all mentalist terms from their theories and to deal strictly with observable variables - environmental stimuli on the one hand and behaviors on the other. By studying the associations that existed between specific stimuli and specific behaviors, behaviorists hoped to discover previously unknown causes for action. One of the central notions in behaviorism was the idea of conditioning. Behaviorists argued that most human behavior is the result of conditioning by the external environment. We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.",
+  "options": [
+   "Conscious thought",
+   "Environmental stimuli",
+   "Negative stimulus",
+   "Isolated human behavior"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Conscious thought**\n\nThe passage says behaviorists **rejected** the assumption that “conscious thought or reflection” controls action and tried to remove all mentalist terms. The other three are things they did study.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "4324492974"
+ },
+ {
+  "id": "P1-2025DEC-Q47",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "In the passage, instead of the word 'purge', which of the following words can be used:",
+  "passage": "John B. Watson, an animal experimentalist who argued that all human action is merely a conditioned response to external environmental stimuli, first popularized stimulus-response psychology. Watson's theory became known as behaviorism in recognition of its narrow focus on isolated human behaviors. Behaviorists rejected psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) ordinarily control human action. In contrast to such “mentalist” views, behaviorists argued that the only purpose served by consciousness was to rationalize behaviors after they are triggered by external stimuli. Behaviorists attempted to purge all mentalist terms from their theories and to deal strictly with observable variables - environmental stimuli on the one hand and behaviors on the other. By studying the associations that existed between specific stimuli and specific behaviors, behaviorists hoped to discover previously unknown causes for action. One of the central notions in behaviorism was the idea of conditioning. Behaviorists argued that most human behavior is the result of conditioning by the external environment. We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.",
+  "options": [
+   "atone",
+   "acquit",
+   "kill",
+   "cleanse"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) cleanse**\n\n“Purge all mentalist terms from their theories” means to clear the theories of them, so **cleanse** fits. To atone is to make amends, and to acquit is to free from a charge.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "4324492975"
+ },
+ {
+  "id": "P1-2025DEC-Q48",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "According to Behaviorism, all human action is:",
+  "passage": "John B. Watson, an animal experimentalist who argued that all human action is merely a conditioned response to external environmental stimuli, first popularized stimulus-response psychology. Watson's theory became known as behaviorism in recognition of its narrow focus on isolated human behaviors. Behaviorists rejected psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) ordinarily control human action. In contrast to such “mentalist” views, behaviorists argued that the only purpose served by consciousness was to rationalize behaviors after they are triggered by external stimuli. Behaviorists attempted to purge all mentalist terms from their theories and to deal strictly with observable variables - environmental stimuli on the one hand and behaviors on the other. By studying the associations that existed between specific stimuli and specific behaviors, behaviorists hoped to discover previously unknown causes for action. One of the central notions in behaviorism was the idea of conditioning. Behaviorists argued that most human behavior is the result of conditioning by the external environment. We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.",
+  "options": [
+   "Conscious behaviour",
+   "Isolated action",
+   "Conditioned response",
+   "Conscious thought"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Conditioned response**\n\nThe first sentence gives it directly: Watson argued that “all human action is merely a **conditioned response** to external environmental stimuli”.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "4324492976"
+ },
+ {
+  "id": "P1-2025DEC-Q49",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "One widely - held assumption of Psychology is that:",
+  "passage": "John B. Watson, an animal experimentalist who argued that all human action is merely a conditioned response to external environmental stimuli, first popularized stimulus-response psychology. Watson's theory became known as behaviorism in recognition of its narrow focus on isolated human behaviors. Behaviorists rejected psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) ordinarily control human action. In contrast to such “mentalist” views, behaviorists argued that the only purpose served by consciousness was to rationalize behaviors after they are triggered by external stimuli. Behaviorists attempted to purge all mentalist terms from their theories and to deal strictly with observable variables - environmental stimuli on the one hand and behaviors on the other. By studying the associations that existed between specific stimuli and specific behaviors, behaviorists hoped to discover previously unknown causes for action. One of the central notions in behaviorism was the idea of conditioning. Behaviorists argued that most human behavior is the result of conditioning by the external environment. We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.",
+  "options": [
+   "Conscious thought usually controls human action.",
+   "The purpose of consciousness is only to rationalize behaviour.",
+   "Human action is always a conditioned response.",
+   "Conditioning by the external environmental factors leads to a specific behaviour."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Conscious thought usually controls human action**\n\nThe passage calls it “psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) **ordinarily control human action**”. The other three options are the behaviorists' own views.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "4324492977"
+ },
+ {
+  "id": "P1-2025DEC-Q50",
+  "subject": "paper1",
+  "exam_year": 2025,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2025, held 2 January 2026 (second shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. Answers follow NTA's final answer key for this shift (Yoga (100), exam date 02.01.2026, second shift; question IDs matched)."
+  },
+  "answer_source": "official_key",
+  "question_type": "mcq",
+  "question_text": "When people want a reward, they behave in a certain way because of:",
+  "passage": "John B. Watson, an animal experimentalist who argued that all human action is merely a conditioned response to external environmental stimuli, first popularized stimulus-response psychology. Watson's theory became known as behaviorism in recognition of its narrow focus on isolated human behaviors. Behaviorists rejected psychology's widely held assumption that higher mental processes (that is, conscious thought or reflection) ordinarily control human action. In contrast to such “mentalist” views, behaviorists argued that the only purpose served by consciousness was to rationalize behaviors after they are triggered by external stimuli. Behaviorists attempted to purge all mentalist terms from their theories and to deal strictly with observable variables - environmental stimuli on the one hand and behaviors on the other. By studying the associations that existed between specific stimuli and specific behaviors, behaviorists hoped to discover previously unknown causes for action. One of the central notions in behaviorism was the idea of conditioning. Behaviorists argued that most human behavior is the result of conditioning by the external environment. We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.",
+  "options": [
+   "motivation",
+   "positive stimulus",
+   "reflection",
+   "negative stimulus"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) positive stimulus**\n\n“We are conditioned to act in certain ways by positive and negative stimuli - we act to gain rewards or avoid punishments.” Rewards go with the **positive** stimulus and punishments with the negative one.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "4324492978"
+ }
+]
