@@ -56,12 +56,12 @@ def _css_key(text: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_-]", "-", text)
 
 
-def language_toggle(key: str = "lang") -> None:
+def language_toggle(key: str = "lang", compact: bool = False) -> None:
     """English / हिन्दी: which language questions are shown in."""
     if st.session_state.get(key) not in translate.LANG_NAMES:
         st.session_state[key] = translate.EN
     st.segmented_control("Question language", list(translate.LANG_NAMES), key=key, required=True,
-                         format_func=translate.LANG_NAMES.get,
+                         format_func=translate.LANG_NAMES.get, label_visibility="collapsed" if compact else "visible",
                          help="Questions appear in the language of the paper they come from. Pick a language to "
                               "see every question in it; translated questions are marked.")
 

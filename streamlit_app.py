@@ -13,7 +13,7 @@ from pyq.filters import ALL
 from pyq.syllabus import SUBJECTS
 from pyq.ui import (account, admin_page, analytics_page, bank_page, knowledge_page, legal, library_page, plans_page,
                     daily_page, home_page, mock_page, practice_page, protect, review_page, sidebar, state,
-                    notes_page, style, texts_page, trends_page)
+                    notes_page, study_page, style, texts_page, topbar, trends_page, units_page)
 
 st.set_page_config(page_title="UGC NET PYQ Practice", page_icon=":material/insights:", layout="wide")
 style.inject()
@@ -27,11 +27,13 @@ PAGES = {
     # The default page always lives at "/", so it takes no url_path.
     "home": st.Page(home_page.render, title="Home", icon=":material/home:", default=home_first,
                     **({} if home_first else {"url_path": "home"})),
+    "units": st.Page(units_page.render, title="Unit-wise practice", icon=":material/quiz:", url_path="units"),
     "practice": st.Page(practice_page.render, title="Practice", icon=":material/quiz:", default=not home_first,
                         **({"url_path": "practice"} if home_first else {})),
     "mock": st.Page(mock_page.render, title="Mock Test", icon=":material/timer:", url_path="mock"),
     "review": st.Page(review_page.render, title="Review Mistakes", icon=":material/replay:", url_path="review"),
-    "analytics": st.Page(analytics_page.render, title="Performance Analytics", icon=":material/monitoring:", url_path="analytics"),
+    "analytics": st.Page(analytics_page.render, title="My Progress", icon=":material/monitoring:", url_path="analytics"),
+    "study": st.Page(study_page.render, title="Study", icon=":material/auto_stories:", url_path="study"),
     "trends": st.Page(trends_page.render, title="PYQ Trends", icon=":material/trending_up:", url_path="trends"),
     "daily": st.Page(daily_page.render, title="Question of the day", icon=":material/today:", url_path="daily"),
     "knowledge": st.Page(knowledge_page.render, title="Knowledge Base", icon=":material/school:", url_path="knowledge"),
@@ -44,20 +46,24 @@ if admin:   # the Source Library lists the owner's own Drive files and notes
     PAGES["library"] = st.Page(library_page.render, title="Source Library", icon=":material/menu_book:", url_path="library")
     PAGES["admin"] = st.Page(admin_page.render, title="Admin", icon=":material/admin_panel_settings:", url_path="admin")
 
-# Pricing and policies stay reachable after sign-in, in a "Help" menu.
-HELP = dict(zip((p[0] for p in legal.PAGES), legal.st_pages()))
-page = st.navigation({"": list(PAGES.values()), "Help": list(HELP.values())}, position="top")
+# Pricing and policies stay reachable after sign-in, from the footer.
+PAGES |= dict(zip((p[0] for p in legal.PAGES), legal.st_pages()))
+page = st.navigation(list(PAGES.values()), position="hidden")     # topbar draws the four tabs
 
 # Buttons ask for a page change through a callback (state.go); act on it here.
-if (target := st.session_state.pop("goto", None)) and (target in PAGES or target in HELP):
-    st.switch_page(PAGES.get(target) or HELP[target])
+if (target := st.session_state.pop("goto", None)) in PAGES:
+    st.switch_page(PAGES[target])
 
-bank = state.get_bank()
-sidebar.render(bank)
+current = next(key for key, p in PAGES.items() if p.url_path == page.url_path)
+topbar.render(PAGES, current)
+if current in sidebar.PAGES:
+    sidebar.render(state.get_bank())
+else:
+    style.hide_sidebar()
 state.show_notice()
 
-# Tell a user who hasn't unlocked the subject they're looking at how to get it.
-if not admin and page.url_path not in ("plans", "trends", "mock", "daily", *HELP) and page.title != "Home":
+# Tell a user who hasn't unlocked the subject they're practising how to get it.
+if not admin and current == "practice":
     subject, unlocked = st.session_state.f_subject, st.session_state.unlocked
     if subject != ALL and subject not in unlocked:
         with st.container(border=True, horizontal=True, vertical_alignment="center"):
@@ -71,3 +77,5 @@ if not admin and page.url_path not in ("plans", "trends", "mock", "daily", *HELP
             st.button("See plans", icon=":material/workspace_premium:", on_click=state.go, args=("plans",))
 
 page.run()
+if current not in ("practice", "mock", "review"):     # nothing under a question but the question
+    topbar.footer()

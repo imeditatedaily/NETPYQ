@@ -23,6 +23,7 @@ from ..tracker import (Answer, PracticeRun, ReviewLoop, make_answer, new_run,
                        outstanding_mistakes, start_review)
 
 FILTER_KEYS = {"subject": "f_subject", "session": "f_session", "unit": "f_unit", "topic": "f_topic", "qtype": "f_qtype"}
+KEPT_KEYS = (*FILTER_KEYS.values(), "shuffle", "lang")
 
 
 # --- data (cached per server process; reloads when files in data/ or sources/ change) ---
@@ -137,6 +138,10 @@ def init() -> None:
     ss.setdefault("lang", "en")         # question language: "en" or "hi"
     for key in FILTER_KEYS.values():
         ss.setdefault(key, ALL)
+    # Streamlit forgets a widget's value on pages that don't draw it, and the filters are only drawn on some
+    # pages. Writing the value back each run keeps it.
+    for key in KEPT_KEYS:
+        ss[key] = ss[key]
 
 
 def log() -> list[Answer]:
@@ -242,10 +247,21 @@ def advance_practice() -> None:
     st.session_state.run.advance()
 
 
+def open_units(subject: str, session: str = ALL) -> None:
+    """Callback: the unit list of one subject, for every year or one exam; applied by units_page."""
+    st.session_state["un_open"] = {"subject": subject, "session": session}
+    go("units")
+
+
 def practise_topic(subject: str, unit: str, topic: str) -> None:
     """Callback: filter to one micro-topic, start a fresh run on it, open Practice."""
+    practise(subject, unit=unit, topic=topic)
+
+
+def practise(subject: str, session: str = ALL, unit: str = ALL, topic: str = ALL) -> None:
+    """Callback: set the filters, start a fresh run on them, open Practice."""
     ss = st.session_state
-    ss.f_subject, ss.f_session, ss.f_unit, ss.f_topic, ss.f_qtype = subject, ALL, unit, topic, ALL
+    ss.f_subject, ss.f_session, ss.f_unit, ss.f_topic, ss.f_qtype = subject, session, unit, topic, ALL
     ss.run = None
     go("practice")
 

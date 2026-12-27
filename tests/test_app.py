@@ -114,8 +114,8 @@ def test_full_loop_practice_review_to_100_percent_and_revision_plan(at):
     at = click(at, "Finish round 2", "review")
     assert "100%" in at.success[0].value
 
-    at = click(at, "Performance analytics")
-    assert at.title[0].value == "Performance Analytics"
+    at = click(at, "My progress")
+    assert at.title[0].value == "My Progress"
     assert any(h.value == "Topics to Revise" for h in at.header)
     md = texts(at)
     assert "Kleshas and their removal" in md          # 1 of 3 correct = 33%, flagged
@@ -139,7 +139,7 @@ def test_filters_scope_practice(at):
     assert at.metric[3].value == "1 of 1"
 
 
-@pytest.mark.parametrize("page", ["analytics", "bank", "knowledge", "texts", "notes", "library", "review", "mock", "trends", "daily",
+@pytest.mark.parametrize("page", ["home", "units", "study", "analytics", "bank", "knowledge", "texts", "notes", "library", "review", "mock", "trends", "daily",
                                   "plans", "admin"])
 def test_every_page_renders_without_errors(at, page):
     at.session_state["goto"] = page
@@ -175,14 +175,49 @@ def test_home_dashboard_opens_first_and_leads_to_practice(monkeypatch):
     monkeypatch.setattr(config, "START_PAGE", "home")
     at = AppTest.from_file(APP, default_timeout=60).run()
     assert not at.exception, [e.message for e in at.exception]
-    assert at.title[0].value.startswith("Welcome")
+    assert at.title[0].value == "UGC NET previous-year papers"
     md = texts(at)
-    assert "Start practising" in md and "Question of the day" in md and "Practice sets" in md
-    labels = [b.label for b in at.button]
-    assert "Practise" in labels and any(label.startswith("Yoga:") for label in labels)   # subject tile, practice-set button
-    at = click(at, "Start now", page="practice")
+    assert "Paper 1: General" in md and "Paper 2: Yoga" in md and "June 2025" in md
+    assert "Continue where you left off" not in md            # nothing unfinished on a first visit
+    at = at.button(key="home-exam-2025-June-yoga").click().run()
+    assert at.title[0].value == "Yoga: unit-wise practice"
+    assert at.selectbox(key="un_session").value == "2025-June"
+    assert any(b.label == "Practise all 100" for b in at.button)
+    at.session_state["un_open"] = {"subject": "yoga", "session": "2025-June"}
+    at = at.button(key="un-4").click().run()
     assert not at.exception, [e.message for e in at.exception]
     assert at.title[0].value == "Practice"
+    assert "Yoga · 2025 June · Yoga Unit 4: Patanjala Yoga Sutra" in captions(at)
+
+
+def test_the_top_bar_has_four_tabs_and_filters_survive_a_page_without_them(at):
+    from pyq.ui import topbar
+    assert list(topbar.TABS.values()) == ["Home", "Study", "My Progress", "Plans"]
+    assert len(at.sidebar.selectbox) == 4
+    at.session_state["goto"] = "study"
+    at = at.run()
+    assert at.title[0].value == "Study" and not at.sidebar.selectbox
+    at.session_state["goto"] = "practice"
+    at = at.run()
+    assert at.selectbox(key="f_session").value == "undated"
+
+
+def test_full_mock_runs_paper_1_and_paper_2_together(monkeypatch):
+    import pyq.config as config
+    monkeypatch.setattr(config, "START_PAGE", "home")
+    at = AppTest.from_file(APP, default_timeout=60).run()
+    at = at.button(key="home-full-2025-June").click().run()
+    assert not at.exception, [e.message for e in at.exception]
+    test = at.session_state["mock"]
+    assert len(test.question_ids) == 150 and test.duration_s == 180 * 60
+    # Starting another test keeps an unfinished one that has answers.
+    test.answers[test.question_ids[0]] = 1
+    at.session_state["goto"] = "home"
+    at = at.run().button(key="home-full-2024-December").click().run()
+    assert at.session_state["mock"].title == test.title
+    at = click(at, "Yes, submit", "mock")
+    assert not at.exception, [e.message for e in at.exception]
+    assert at.title[0].value == "Mock test result"
 
 
 def test_focus_mode_and_option_cards(at):

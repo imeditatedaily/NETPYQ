@@ -1,136 +1,130 @@
-"""Home: the dashboard a signed-in student lands on — continue, today's question,
-weak topics, subject tiles and the practice sets."""
-
-from collections import defaultdict
+"""Home: the dashboard a signed-in student lands on. Carry on where you stopped, pick a paper by
+syllabus unit, or pick an exam by year."""
 
 import streamlit as st
 
 from ..filters import ALL
-from ..model import PRACTICE
+from ..papers import PAPER1, Session, full_test, on_offer, sessions, timed_paper
 from ..syllabus import SUBJECTS
-from . import state
+from . import mock_page, state
+
+SUBJECT_ORDER = ("paper1", "yoga", "iks")     # Paper 1 first, as in the exam
+RECENT = 6                                    # exam cards shown before "Older papers"
 
 
-def _open_subject(subject: str, session: str = ALL) -> None:
-    ss = st.session_state
-    ss.f_subject, ss.f_session, ss.f_unit, ss.f_topic, ss.f_qtype = subject, session, ALL, ALL, ALL
-    ss.run = None
-    state.go("practice")
-
-
-def _weak_topics(log, limit: int = 3) -> list[tuple[str, str, str, int, int]]:
-    """(subject, unit, topic, correct, attempts) for the weakest topics with at least two answers."""
-    tally = defaultdict(lambda: [0, 0])
-    for a in log:
-        t = tally[(a.subject, a.macro_unit, a.micro_topic)]
-        t[0] += a.is_correct
-        t[1] += 1
-    rows = [(s, u, m, c, n) for (s, u, m), (c, n) in tally.items() if n >= 2 and c / n < 0.7]
-    return sorted(rows, key=lambda r: (r[3] / r[4], -r[4]))[:limit]
-
-
-def _greeting() -> str:
-    name = (st.session_state.get("user") or "").split("@")[0].split(".")[0]
-    return f"Welcome back{', ' + name.title() if name and name.lower() != 'dev' else ''}"
+def _hero(offered) -> None:
+    exams = len({q.session_key for q in offered})
+    units = 10 * len({q.subject for q in offered})
+    years = [q.exam_year for q in offered]
+    with st.container(key="home-hero"):
+        st.title("UGC NET previous-year papers", anchor=False)
+        st.markdown("Every question explained. Choose a syllabus unit or an exam and start.")
+        st.html('<div class="hero-stats">'
+                + "".join(f"<div><b>{n}</b><span>{what}</span></div>" for n, what in
+                          ((f"{len(offered):,}", "past questions"), (exams, f"exams, {min(years)} to {max(years)}"),
+                           (units, "syllabus units"))) + "</div>")
 
 
 def _continue_card(bank) -> None:
-    run = st.session_state.run
-    with st.container(key="home-card-continue"):
-        if run and run.deck and not run.finished and (run.answers or run.position):
-            score = run.score(bank.by_id)
-            st.markdown("#### :material/play_circle: Continue where you left off")
-            st.markdown(f"Attempt #{run.number} · question **{run.position + 1} of {len(run.deck)}** · "
-                        f"{score.correct} / {score.answered} correct  \n{run.filters.describe()}")
-            st.button("Continue practising", icon=":material/arrow_forward:", key="home-continue",
-                      on_click=state.go, args=("practice",))
-        else:
-            st.markdown("#### :material/rocket_launch: Start practising")
-            st.markdown("Pick a subject below, or jump straight into every question you can open.")
-            st.button("Start now", icon=":material/arrow_forward:", key="home-start", on_click=_open_subject, args=(ALL,))
-
-
-def _side_cards(bank) -> None:
+    """Only what is waiting for this student; nothing at all on a first visit."""
+    run, test = st.session_state.run, st.session_state.get("mock")
+    going = run and run.deck and not run.finished and (run.answers or run.position)
+    unfinished = test is not None and not test.submitted
     n_mistakes = len(state.mistakes(bank))
-    with st.container(key="home-card-daily"):
-        st.markdown("#### :material/today: Question of the day")
-        st.caption("One real PYQ every day, with a share button for your study group.")
-        st.button("Open today's question", icon=":material/today:", key="home-daily", on_click=state.go, args=("daily",))
-    with st.container(key="home-card-review"):
-        st.markdown("#### :material/replay: Review mistakes")
-        st.caption(f"{n_mistakes} question(s) you got wrong are waiting." if n_mistakes else
-                   "Nothing to review yet — wrong answers collect here.")
-        st.button("Review now", icon=":material/replay:", key="home-review", disabled=not n_mistakes,
-                  on_click=state.go, args=("review",))
+    if not (going or unfinished or n_mistakes):
+        return
+    with st.container(key="home-card-continue", horizontal=True, vertical_alignment="center"):
+        if unfinished:
+            st.markdown(f"**Unfinished test**  \n{test.title} · {len(test.answers)} of {len(test.question_ids)} answered")
+        elif going:
+            st.markdown(f"**Continue where you left off**  \n{run.filters.describe()} · question "
+                        f"{run.position + 1} of {len(run.deck)}")
+        else:
+            st.markdown(f"**Welcome back**  \n{n_mistakes} question{'' if n_mistakes == 1 else 's'} to try again")
+        if unfinished:
+            st.button("Resume test", key="home-resume", type="primary", on_click=state.go, args=("mock",))
+        if going:
+            st.button("Continue practising", key="home-continue", type="secondary" if unfinished else "primary",
+                      on_click=state.go, args=("practice",))
+        if n_mistakes:
+            st.button(f"Review mistakes ({n_mistakes})", key="home-review", on_click=state.go, args=("review",))
 
 
-def _subject_tiles(bank) -> None:
-    ss = st.session_state
-    full = state.get_full_bank()
-    st.subheader("Your subjects", anchor=False)
-    cols = st.columns(len(SUBJECTS))
-    for col, (sid, info) in zip(cols, SUBJECTS.items()):
-        total = sum(q.subject == sid for q in full.questions)
-        visible = sum(q.subject == sid for q in bank.questions)
-        is_open = ss.get("is_admin") or sid in ss.get("unlocked", set())
-        with col, st.container(key=f"home-subject-{sid}-{'open' if is_open else 'locked'}"):
-            st.markdown(f"#### {info.short}")
-            st.caption(info.display)
-            if is_open:
-                st.markdown(f":green-badge[:material/lock_open: unlocked] **{visible}** questions")
-            else:
-                st.markdown(f":gray-badge[:material/lock: locked] **{visible}** free of {total}")
-            st.button("Practise", icon=":material/quiz:", key=f"home-go-{sid}", disabled=not visible,
-                      on_click=_open_subject, args=(sid,), width="stretch")
-            if not is_open and total > visible:
-                st.button("Unlock", icon=":material/workspace_premium:", key=f"home-unlock-{sid}", type="tertiary",
-                          on_click=state.go, args=("plans",))
+def _subject_cards(bank, offered) -> None:
+    st.subheader("Practise by unit", anchor=False)
+    subjects = [s for s in SUBJECT_ORDER if any(q.subject == s for q in offered)]
+    for col, sid in zip(st.columns(max(2, len(subjects))), subjects):
+        info = SUBJECTS[sid]
+        total = sum(q.subject == sid for q in offered)
+        mine = sum(q.subject == sid for q in bank.questions)
+        full_access = state.has_full_access(sid)
+        with col, st.container(key=f"home-card-subject-{sid}"):
+            st.markdown(f"#### {'Paper 1: General' if sid == PAPER1 else f'Paper 2: {info.name}'}")
+            st.markdown(f"**{total:,}** past questions · **{len(info.units)}** units"
+                        + ("" if full_access or not mine else f"  \n:gray[{mine} free to practise]"))
+            with st.container(horizontal=True):
+                if mine:
+                    st.button("Explore all units", key=f"home-go-{sid}", type="primary",
+                              on_click=state.open_units, args=(sid,))
+                if not full_access:
+                    st.button("Unlock all", icon=":material/lock:", key=f"home-unlock-{sid}",
+                              type="secondary" if mine else "primary", on_click=state.go, args=("plans",))
+    for sid in SUBJECT_ORDER:
+        if sid not in subjects and (n := sum(q.subject == sid for q in bank.questions)):
+            st.button(f"{SUBJECTS[sid].name}: try {n} sample questions", key=f"home-go-{sid}", type="tertiary",
+                      on_click=state.open_units, args=(sid,))
 
 
-def _practice_sets(bank) -> None:
-    by_subject = defaultdict(int)
-    for q in bank.questions:
-        if q.session_key == PRACTICE:
-            by_subject[q.subject] += 1
-    with st.container(key="home-card-sets"):
-        st.markdown("#### :material/library_books: Practice sets")
-        if not by_subject:
-            st.caption("Practice sets in NTA's pattern come with each subject's subscription.")
-            st.button("See plans", icon=":material/workspace_premium:", key="home-sets-plans", on_click=state.go, args=("plans",))
-            return
-        st.caption("Fresh questions written in NTA's exact pattern, by topic.")
-        with st.container(horizontal=True):
-            for sid, n in by_subject.items():
-                st.button(f"{SUBJECTS[sid].short}: {n} questions", icon=":material/quiz:", key=f"home-sets-{sid}",
-                          on_click=_open_subject, args=(sid, PRACTICE))
+def _exam_card(exam: Session) -> None:
+    with st.container(key=f"home-card-exam-{exam.key}"):
+        st.markdown(f"#### {exam.label}")
+        st.caption(f"{sum(s.total for s in exam.subjects)} questions" + (" · official answer key" if exam.official_key else ""))
+        with st.container(horizontal=True, gap="small"):
+            second = next((s.subject for s in exam.subjects if s.subject != PAPER1 and not s.locked), None)
+            test = full_test(exam, second) if second else None
+            if test:
+                st.button(f"Full mock · {test.minutes} min", key=f"home-full-{exam.key}", type="primary",
+                          on_click=mock_page.begin, args=(mock_page.FULL, test))
+            for s in exam.subjects:
+                name = SUBJECTS[s.subject].short
+                if s.locked:
+                    st.button(f"{name} · {s.total}", icon=":material/lock:", key=f"home-lock-{exam.key}-{s.subject}",
+                              on_click=state.go, args=("plans",), help=f"Subscribe to {name} to open this paper.")
+                else:
+                    st.button(f"{name} · {len(s.open)}", key=f"home-exam-{exam.key}-{s.subject}",
+                              on_click=state.open_units, args=(s.subject, exam.key))
 
 
-def _weak_card() -> None:
-    weak = _weak_topics(state.log())
-    with st.container(key="home-card-weak"):
-        st.markdown("#### :material/target: Topics to work on")
-        if not weak:
-            st.caption("Answer a few questions and your weakest topics will show up here.")
-            return
-        for sid, unit, topic, c, n in weak:
-            with st.container(horizontal=True, vertical_alignment="center"):
-                st.markdown(f"**{topic}**  \n:gray[{SUBJECTS[sid].short} · {c}/{n} correct]")
-                st.button("Drill", icon=":material/target:", key=f"home-weak-{sid}-{topic}",
-                          on_click=state.practise_topic, args=(sid, unit, topic))
+def _grid(exams: list[Session]) -> None:
+    for i in range(0, len(exams), 2):
+        for col, exam in zip(st.columns(2), exams[i:i + 2]):
+            with col:
+                _exam_card(exam)
+
+
+def _exams(bank) -> None:
+    exams = sessions(state.get_full_bank().questions, bank.by_id.keys(), SUBJECT_ORDER)
+    # On the free plan, the papers that are open come first instead of being buried among locked ones.
+    if not state.is_admin() and not st.session_state.get("unlocked"):
+        if free := [x for x in exams if x.open]:
+            st.subheader("Free for you", anchor=False)
+            _grid(free)
+            exams = [x for x in exams if not x.open]
+    st.subheader("Past papers by year", anchor=False)
+    _grid(exams[:RECENT])
+    if older := exams[RECENT:]:
+        with st.expander(f"Older papers ({older[-1].label} to {older[0].label})"):
+            _grid(older)
+    st.button("More timed tests and your past scores", icon=":material/timer:", key="home-mocks", type="tertiary",
+              on_click=state.go, args=("mock",))
 
 
 def render() -> None:
     bank = state.get_bank()
-    st.title(_greeting(), anchor=False)
-    log = state.log()
-    correct = sum(a.is_correct for a in log)
-    st.caption(f"{len(log)} answers so far · accuracy {correct / len(log):.0%}" if log else
-               "Your progress is saved to your account as you practise.")
-    left, right = st.columns([3, 2])
-    with left:
-        _continue_card(bank)
-        _weak_card()
-    with right:
-        _side_cards(bank)
-    _subject_tiles(bank)
-    _practice_sets(bank)
+    offered = on_offer(state.get_full_bank().questions)
+    if offered:
+        _hero(offered)
+    _continue_card(bank)
+    if offered:
+        _subject_cards(bank, offered)
+        _exams(bank)
