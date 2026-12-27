@@ -1,0 +1,1720 @@
+[
+ {
+  "id": "P1-2026JUN-Q01",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the ratio between the number of 16 GB Pen Drives sold on Wednesday and Thursday together and the number of 32 GB Pen Drives sold on Thursday?",
+  "passage": "The following table shows the cumulative percentage (%) of the total number of Pen Drives (16 GB and 32 GB) sold and the cumulative number of 16 GB Pen Drives sold by a shopkeeper on four different days from Monday through Thursday. Based on the data in the table, answer the questions that follow.\n\nNote: Total number of Pen Drives sold in all four days is 1400.",
+  "table": {
+   "title": "Day-wise Distribution of Sale of Pen Drives",
+   "columns": [
+    "Day",
+    "Cumulative Percentage of Sale of Pen Drives",
+    "Cumulative number of Sale of 16 GB Pen Drives"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "20%",
+     "160"
+    ],
+    [
+     "Till Tuesday",
+     "60%",
+     "400"
+    ],
+    [
+     "Till Wednesday",
+     "75%",
+     "530"
+    ],
+    [
+     "Till Thursday",
+     "100%",
+     "680"
+    ]
+   ]
+  },
+  "options": [
+   "4 : 3",
+   "7 : 5",
+   "5 : 3",
+   "3 : 2"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 7 : 5**\n\nFirst turn the running totals into daily figures (total 1400):\n\n- Monday: 280 sold, 160 of 16 GB, 120 of 32 GB\n- Tuesday: 560 sold, 240 and 320\n- Wednesday: 210 sold, 130 and 80\n- Thursday: 350 sold, 150 and 200\n\n16 GB on Wednesday and Thursday = 130 + 150 = 280. 32 GB on Thursday = 200. Ratio 280 : 200 = **7 : 5**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "55125113223"
+ },
+ {
+  "id": "P1-2026JUN-Q02",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The number of 32 GB Pen Drives sold on Tuesday and Wednesday together is _______ more than the number of 16 GB Pen Drives sold on Tuesday?",
+  "passage": "The following table shows the cumulative percentage (%) of the total number of Pen Drives (16 GB and 32 GB) sold and the cumulative number of 16 GB Pen Drives sold by a shopkeeper on four different days from Monday through Thursday. Based on the data in the table, answer the questions that follow.\n\nNote: Total number of Pen Drives sold in all four days is 1400.",
+  "table": {
+   "title": "Day-wise Distribution of Sale of Pen Drives",
+   "columns": [
+    "Day",
+    "Cumulative Percentage of Sale of Pen Drives",
+    "Cumulative number of Sale of 16 GB Pen Drives"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "20%",
+     "160"
+    ],
+    [
+     "Till Tuesday",
+     "60%",
+     "400"
+    ],
+    [
+     "Till Wednesday",
+     "75%",
+     "530"
+    ],
+    [
+     "Till Thursday",
+     "100%",
+     "680"
+    ]
+   ]
+  },
+  "options": [
+   "160",
+   "250",
+   "140",
+   "210"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 160**\n\nFirst turn the running totals into daily figures (total 1400):\n\n- Monday: 280 sold, 160 of 16 GB, 120 of 32 GB\n- Tuesday: 560 sold, 240 and 320\n- Wednesday: 210 sold, 130 and 80\n- Thursday: 350 sold, 150 and 200\n\n32 GB on Tuesday and Wednesday = 320 + 80 = 400. 16 GB on Tuesday = 240. Difference = **160**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "55125113224"
+ },
+ {
+  "id": "P1-2026JUN-Q03",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The average number of 32 GB Pen Drives sold on Tuesday, Wednesday and Thursday is _______% more than the number of 16 GB Pen Drives sold on Monday.",
+  "passage": "The following table shows the cumulative percentage (%) of the total number of Pen Drives (16 GB and 32 GB) sold and the cumulative number of 16 GB Pen Drives sold by a shopkeeper on four different days from Monday through Thursday. Based on the data in the table, answer the questions that follow.\n\nNote: Total number of Pen Drives sold in all four days is 1400.",
+  "table": {
+   "title": "Day-wise Distribution of Sale of Pen Drives",
+   "columns": [
+    "Day",
+    "Cumulative Percentage of Sale of Pen Drives",
+    "Cumulative number of Sale of 16 GB Pen Drives"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "20%",
+     "160"
+    ],
+    [
+     "Till Tuesday",
+     "60%",
+     "400"
+    ],
+    [
+     "Till Wednesday",
+     "75%",
+     "530"
+    ],
+    [
+     "Till Thursday",
+     "100%",
+     "680"
+    ]
+   ]
+  },
+  "options": [
+   "15",
+   "35",
+   "25",
+   "20"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 25**\n\nFirst turn the running totals into daily figures (total 1400):\n\n- Monday: 280 sold, 160 of 16 GB, 120 of 32 GB\n- Tuesday: 560 sold, 240 and 320\n- Wednesday: 210 sold, 130 and 80\n- Thursday: 350 sold, 150 and 200\n\nAverage of 32 GB = (320 + 80 + 200) ÷ 3 = 200. Compared with 160 on Monday, the excess is 40, and 40 ÷ 160 = **25%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "55125113225"
+ },
+ {
+  "id": "P1-2026JUN-Q04",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The number of 32 GB Pen Drives sold on Monday is ______% of the number of 16 GB Pen Drives sold on Thursday.",
+  "passage": "The following table shows the cumulative percentage (%) of the total number of Pen Drives (16 GB and 32 GB) sold and the cumulative number of 16 GB Pen Drives sold by a shopkeeper on four different days from Monday through Thursday. Based on the data in the table, answer the questions that follow.\n\nNote: Total number of Pen Drives sold in all four days is 1400.",
+  "table": {
+   "title": "Day-wise Distribution of Sale of Pen Drives",
+   "columns": [
+    "Day",
+    "Cumulative Percentage of Sale of Pen Drives",
+    "Cumulative number of Sale of 16 GB Pen Drives"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "20%",
+     "160"
+    ],
+    [
+     "Till Tuesday",
+     "60%",
+     "400"
+    ],
+    [
+     "Till Wednesday",
+     "75%",
+     "530"
+    ],
+    [
+     "Till Thursday",
+     "100%",
+     "680"
+    ]
+   ]
+  },
+  "options": [
+   "80",
+   "75",
+   "50",
+   "45"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 80**\n\nFirst turn the running totals into daily figures (total 1400):\n\n- Monday: 280 sold, 160 of 16 GB, 120 of 32 GB\n- Tuesday: 560 sold, 240 and 320\n- Wednesday: 210 sold, 130 and 80\n- Thursday: 350 sold, 150 and 200\n\n120 ÷ 150 × 100 = **80%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "55125113226"
+ },
+ {
+  "id": "P1-2026JUN-Q05",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If the number of Pen Drives sold on Friday is 20% more than the number of Pen Drives sold on Thursday and the ratio of 16 GB Pen Drives sold on Friday and 32 GB Pen Drives sold on Friday is 7:3, then what is the number of 16 GB Pen Drives sold on Friday?",
+  "passage": "The following table shows the cumulative percentage (%) of the total number of Pen Drives (16 GB and 32 GB) sold and the cumulative number of 16 GB Pen Drives sold by a shopkeeper on four different days from Monday through Thursday. Based on the data in the table, answer the questions that follow.\n\nNote: Total number of Pen Drives sold in all four days is 1400.",
+  "table": {
+   "title": "Day-wise Distribution of Sale of Pen Drives",
+   "columns": [
+    "Day",
+    "Cumulative Percentage of Sale of Pen Drives",
+    "Cumulative number of Sale of 16 GB Pen Drives"
+   ],
+   "rows": [
+    [
+     "Monday",
+     "20%",
+     "160"
+    ],
+    [
+     "Till Tuesday",
+     "60%",
+     "400"
+    ],
+    [
+     "Till Wednesday",
+     "75%",
+     "530"
+    ],
+    [
+     "Till Thursday",
+     "100%",
+     "680"
+    ]
+   ]
+  },
+  "options": [
+   "374",
+   "334",
+   "260",
+   "294"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 294**\n\nThursday = 25% of 1400 = 350. Friday = 350 × 1.2 = 420. The 16 GB share is 7/10 of 420 = **294**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "55125113227"
+ },
+ {
+  "id": "P1-2026JUN-Q06",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Active learning can be promoted by _________",
+  "options": [
+   "Maintaining attention",
+   "Prompting awareness",
+   "Helping in theoretical knowledge",
+   "Asking students to examine the material from alternative points of view"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Asking students to examine the material from alternative points of view**\n\nActive learning means students *do* something with the material: analyse, compare, question. Looking at it **from different points of view** asks for that kind of thinking. Attention and awareness are needed first, but a student can have both and still be passive.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems",
+  "nta_question_id": "55125113228"
+ },
+ {
+  "id": "P1-2026JUN-Q07",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Who developed social model of Role playing?",
+  "options": [
+   "Donald Oliver",
+   "Fannie Shaftel",
+   "David Johnson",
+   "John Dewey"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Fannie Shaftel**\n\nIn Joyce and Weil's *Models of Teaching*, **role playing** belongs to the social family and is credited to **Fannie and George Shaftel**. Donald Oliver (with James Shaver) is linked with jurisprudential inquiry, David Johnson with cooperative learning, and John Dewey with group investigation.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems",
+  "nta_question_id": "55125113229"
+ },
+ {
+  "id": "P1-2026JUN-Q08",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Arrange the following stages of child development according to Jean Piaget in increasing order.",
+  "items": [
+   "Operational stage",
+   "Pre operational stage",
+   "Sensorimotor stage",
+   "Concrete operational stage",
+   "Preconceptual thought stage"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, C, B, A, D",
+   "C, E, B, D, A",
+   "C, E, A, B, D",
+   "E, C, D, A, B"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) C, E, B, D, A**\n\nPiaget’s order is **sensorimotor** (0–2) → **pre-operational** (2–7) → **concrete operational** (7–11) → **formal operational** (11 onwards), which the paper calls just “operational stage”.\n\nPreconceptual thought (about 2–4) is really the first part of the pre-operational stage, so it comes straight after the sensorimotor stage. Only option (2) has this order.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Educational thinkers and learning theories",
+  "nta_question_id": "55125113230"
+ },
+ {
+  "id": "P1-2026JUN-Q09",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "The curriculum and pedagogy in school learning should be",
+  "items": [
+   "Holistic",
+   "Integrated",
+   "Enjoyable",
+   "Flexible",
+   "Engaging"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B and D only",
+   "B, C and E only",
+   "A, C, D and E only",
+   "A, B, C, D and E"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C, D and E**\n\nChapter 4 of **NEP 2020** is titled “Curriculum and Pedagogy in Schools: Learning Should be **Holistic, Integrated, Enjoyable, and Engaging**”. The policy also asks for **flexibility** in the choice of subjects, so all five apply.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "55125113231"
+ },
+ {
+  "id": "P1-2026JUN-Q10",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Information Communication Technology (ICT) based teaching",
+     "CBCS (Choice Based Credit System)",
+     "CBT (Computer Based Test)",
+     "SWAYAM"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Automated and instant evaluation",
+     "Online education initiative by MHRD",
+     "Use of digital tools",
+     "Flexibility in course selection"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-III, B-IV, C-I, D-II**\n\n- **ICT-based teaching** uses digital tools.\n- **CBCS** lets students choose core, elective and skill courses.\n- **CBT** can be marked automatically and at once.\n- **SWAYAM** is the national MOOC platform started by the MHRD (now Ministry of Education) in 2017.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Online, distance and ICT-based education",
+  "nta_question_id": "55125113232"
+ },
+ {
+  "id": "P1-2026JUN-Q11",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not a method of Scientific Research?",
+  "options": [
+   "Tradition, personal experiences, intuition or authority and all subjective approaches or method",
+   "Field Study Method",
+   "Experimental Method",
+   "Historical Method"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Tradition, personal experiences, intuition or authority and all subjective approaches or method**\n\nTradition, personal experience, intuition and authority are **non-scientific** ways of knowing: they are subjective and cannot be checked by others. Field study, experiment and the historical method all collect evidence systematically.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "55125113233"
+ },
+ {
+  "id": "P1-2026JUN-Q12",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the Descriptive Research?",
+  "options": [
+   "It describes social situations, social events, social systems, social structures etc. The researcher observes/studies and then he describes what he has found.",
+   "It explains the causes of social phenomena.",
+   "It studies subject about which either no information or limited information is available.",
+   "It is based on common sense knowledge based on the accumulated experience and beliefs of people."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) It describes social situations, social events, social systems, social structures etc. The researcher observes/studies and then he describes what he has found**\n\n**Descriptive** research answers “what is it like?”. Option (2) defines *explanatory* research (why) and option (3) *exploratory* research (little is known). Option (4) is common sense, not research.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types",
+  "nta_question_id": "55125113234"
+ },
+ {
+  "id": "P1-2026JUN-Q13",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Number of trials (n) and probability of success (p) for different binomial distributions are given in A-D below. Compute variance of each Binomial distribution and arrange is ascending order.",
+  "items": [
+   "n = 5, p = 0.4",
+   "n = 6, p = 0.6",
+   "n = 8, p = 0.3",
+   "n = 7, p = 0.7"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, D, B, C",
+   "C, B, D, A",
+   "D, B, A, C",
+   "A, B, D, C"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, D, C**\n\nThe variance of a binomial distribution is **np(1 − p)**.\n\n- A: 5 × 0.4 × 0.6 = 1.20\n- B: 6 × 0.6 × 0.4 = 1.44\n- C: 8 × 0.3 × 0.7 = 1.68\n- D: 7 × 0.7 × 0.3 = 1.47\n\nAscending: **A, B, D, C**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "55125113235"
+ },
+ {
+  "id": "P1-2026JUN-Q14",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Characteristics of Scientific Research are",
+  "items": [
+   "Accuracy",
+   "Precision",
+   "Systematization",
+   "Objectivity",
+   "Uncontrolled condition"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E only",
+   "B, C, D and E only",
+   "A, B, C and D only",
+   "C, D and E only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B, C and D only**\n\nScientific research is accurate, precise, systematic and objective. It works under **controlled** conditions, so that the effect of one variable can be separated from others. “Uncontrolled condition” is therefore the odd one.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types",
+  "nta_question_id": "55125113236"
+ },
+ {
+  "id": "P1-2026JUN-Q15",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Population mean (μ) and (1/N) Σxᵢ²)",
+    "items": [
+     "μ = 13, (1/N) Σxᵢ² = 178",
+     "μ = 14, (1/N) Σxᵢ² = 212",
+     "μ = 15, (1/N) Σxᵢ² = 229",
+     "μ = 16, (1/N) Σxᵢ² = 281"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Population Standard Deviation (σ))",
+    "items": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-III, C-I, D-II",
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-III, C-I, D-IV"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-II, B-III, C-I, D-IV**\n\nUse **σ² = (1/N) Σxᵢ² − μ²**.\n\n- A: 178 − 169 = 9, σ = 3\n- B: 212 − 196 = 16, σ = 4\n- C: 229 − 225 = 4, σ = 2\n- D: 281 − 256 = 25, σ = 5",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "55125113237"
+ },
+ {
+  "id": "P1-2026JUN-Q16",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What was the name of the first - film made in India?",
+  "options": [
+   "Bhasmasur-Mohini",
+   "Satyavan-Savitri",
+   "Raja Harish Chandra",
+   "Alam Ara"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Raja Harish Chandra**\n\nDadasaheb Phalke's ***Raja Harishchandra*** (released 3 May 1913) is regarded as the first full-length Indian feature film; it was silent. *Mohini Bhasmasur* (1913) and *Satyavan Savitri* (1914) were his next films. *Alam Ara* (1931) was the first talkie.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "55125113238"
+ },
+ {
+  "id": "P1-2026JUN-Q17",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What was name of the first ever talkie feature film made in India?",
+  "options": [
+   "Lanka Dahan",
+   "Kichak Vadham",
+   "Alam Ara",
+   "Raja Harish Chandra"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Alam Ara**\n\n***Alam Ara***, directed by Ardeshir Irani, was released in Bombay on 14 March 1931. *Raja Harishchandra* (1913) and *Lanka Dahan* (1917) are silent films by Phalke, and *Keechaka Vadham* was an early silent film from South India.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "55125113239"
+ },
+ {
+  "id": "P1-2026JUN-Q18",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Arrange the following organizations in chronological order as per their year of establishment (from earliest to the latest)",
+  "items": [
+   "Directorate of Film Festivals",
+   "National Film Development Corporation",
+   "Film and TV Institute of India, Pune",
+   "Films Division",
+   "Central Board of Film Certification"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, E, C, A, B",
+   "A, B, C, D, E",
+   "B, C, D, E, A",
+   "C, B, A, D, E"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) D, E, C, A, B**\n\n- **Films Division**: 1948\n- **Central Board of Film Certification**: 1951–52, under the Cinematograph Act\n- **FTII, Pune**: 1960\n- **Directorate of Film Festivals**: 1973\n- **NFDC**: 1975",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "55125113240"
+ },
+ {
+  "id": "P1-2026JUN-Q19",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which among the following are different types of communication?",
+  "items": [
+   "Interpersonal",
+   "Mass",
+   "Intrapersonal",
+   "Group",
+   "Travelling"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and E only",
+   "B and E only",
+   "A, B, C and D only",
+   "C, D and E only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B, C and D only**\n\nBy the number of people involved, communication is **intrapersonal** (with oneself), **interpersonal** (between two or a few), **group** or **mass**. Travelling is not a type of communication.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication",
+  "nta_question_id": "55125113241"
+ },
+ {
+  "id": "P1-2026JUN-Q20",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Communication Type)",
+    "items": [
+     "Intrapersonal Communication",
+     "Interpersonal Communication",
+     "Group Communication",
+     "Mass Communication"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Meaning / Examples)",
+    "items": [
+     "Direct face-to-face communication between two persons",
+     "Theatre, dance performances, and Rama Lila",
+     "Books, Press, Cinema, Radio and Television",
+     "Contemplation and talking with self"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-IV, B-I, C-II, D-III**\n\n- **Intrapersonal**: contemplation, talking with oneself.\n- **Interpersonal**: face to face between two persons.\n- **Group**: theatre, dance and Ram Lila, with performers and an audience present together.\n- **Mass**: books, press, cinema, radio and television.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication",
+  "nta_question_id": "55125113242"
+ },
+ {
+  "id": "P1-2026JUN-Q21",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Find the wrong term in the series given below:\n\n8, 10, 24, 78, 320, 1512, 9672",
+  "options": [
+   "78",
+   "1512",
+   "24",
+   "9672"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 1512**\n\nEach step multiplies by n and adds 2n:\n\n- 8 × 1 + 2 = 10\n- 10 × 2 + 4 = 24\n- 24 × 3 + 6 = 78\n- 78 × 4 + 8 = 320\n- 320 × 5 + 10 = **1610**, not 1512\n- 1610 × 6 + 12 = 9672 ✓",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series",
+  "nta_question_id": "55125113243"
+ },
+ {
+  "id": "P1-2026JUN-Q22",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If in a certain code language 'CHAIR' is coded as '64732' and 'EAT' is coded as '571', then how 'CHEATER' will be coded in that language?",
+  "options": [
+   "6457521",
+   "6457215",
+   "6457152",
+   "6475152"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 6457152**\n\nRead the letters off the two words: C = 6, H = 4, A = 7, I = 3, R = 2, E = 5, T = 1. So C-H-E-A-T-E-R = 6-4-5-7-1-5-2 = **6457152**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding",
+  "nta_question_id": "55125113244"
+ },
+ {
+  "id": "P1-2026JUN-Q23",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "3/8 is what part of 1/12?",
+     "Which number gives the same result when added to 1½ and when multiplied by 1½?",
+     "5/12 of which number is equal to 3¾ of 100?",
+     "By how much does 6/(7/8) exceeds (6/7)/8?"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "6¾",
+     "900",
+     "9/2",
+     "3"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-I, C-III, D-IV",
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-II, D-I**\n\n- A: (3/8) ÷ (1/12) = 36/8 = **9/2**\n- B: x + 3/2 = 3x/2 gives x/2 = 3/2, so x = **3**\n- C: 3¾ × 100 = 375, and 375 × 12/5 = **900**\n- D: 6 ÷ 7/8 = 48/7 and (6/7) ÷ 8 = 3/28. 192/28 − 3/28 = 189/28 = **6¾**",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "55125113245"
+ },
+ {
+  "id": "P1-2026JUN-Q24",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The difference between simple and compound interest compounded annually on a certain sum of money for 2 years at 4% per annum is ₹ 1. Find the sum:",
+  "options": [
+   "₹ 676",
+   "₹ 850",
+   "₹ 1250",
+   "₹ 625"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) ₹ 625**\n\nFor two years the difference is P(r/100)². So P × (0.04)² = 1, P = 1 ÷ 0.0016 = **₹625**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "55125113246"
+ },
+ {
+  "id": "P1-2026JUN-Q25",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The percentage profit earned by selling an article for ₹1920 is equal to the percentage loss incurred by selling the same article for ₹ 1280. What should be the selling price of the article so as to make a profit of 25%?",
+  "options": [
+   "₹ 2100",
+   "₹ 1950",
+   "₹ 1900",
+   "₹ 2000"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) ₹ 2000**\n\nEqual profit and loss per cent means the cost lies exactly midway: (1920 + 1280) ÷ 2 = ₹1600. For 25% profit, 1600 × 1.25 = **₹2000**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "55125113247"
+ },
+ {
+  "id": "P1-2026JUN-Q26",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements can not both be false, although they can both be true?",
+  "items": [
+   "All ducks are birds.",
+   "Some ducks are birds.",
+   "Some ducks are not birds.",
+   "No ducks are birds."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and D only",
+   "B and C only",
+   "A and C only",
+   "B and D only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) B and C only**\n\nTwo statements that can both be true but cannot both be false are **subcontraries**: I (Some S is P) and O (Some S is not P), here **B and C**.\n\nA and D are contraries (both can be false, not both true). A–C and B–D are contradictories (exactly one is true).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "55125113248"
+ },
+ {
+  "id": "P1-2026JUN-Q27",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "If the statement \"some animals are birds\" is given as true, which of the following statements can be inferred to be false?",
+  "items": [
+   "Some animals are not birds,",
+   "No animals are birds.",
+   "All animals are birds.",
+   "No birds are animals."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and D only",
+   "B only",
+   "A, B, C and D",
+   "A, B and D only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) B only**\n\nWhen an I statement is true, its contradictory E, **“No animals are birds”** (B), must be false. A (subcontrary) and C (superaltern) stay undetermined, so every option that includes A is out.\n\n**Note:** strictly, D is false too, because “No birds are animals” is just B converted. No option gives “B and D only”, so B only is the best choice.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "55125113249"
+ },
+ {
+  "id": "P1-2026JUN-Q28",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Mister X rightly deserves to be called as a big poet because he comes from a big country.\" Which logical fallacy is committed in the above statement?",
+  "options": [
+   "Slippery Slope",
+   "Hasty Generalization",
+   "Fallacy of Division",
+   "Begging the Question"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Fallacy of Division**\n\nThe argument passes a quality of the whole (a **big** country) on to one of its members (a **big** poet). Going from whole to part is the fallacy of **division**; from part to whole it would be composition.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument",
+  "nta_question_id": "55125113250"
+ },
+ {
+  "id": "P1-2026JUN-Q29",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Arrange the following terms in order of decreasing denotation.",
+  "items": [
+   "Natural Science",
+   "Chemistry",
+   "Science",
+   "Organic Chemistry"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "C, A, B, D",
+   "A, C, B, D",
+   "B, D, A, C",
+   "D, B, A, C"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) C, A, B, D**\n\nDenotation (extension) is the range of things a term covers. From widest to narrowest: **Science → Natural Science → Chemistry → Organic Chemistry**. Connotation (intension) runs the opposite way.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "55125113251"
+ },
+ {
+  "id": "P1-2026JUN-Q30",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "According to the Classical Indian School of Logic, which of the following instruments is based on the relation of invariable concomitance between two events or objects?",
+  "options": [
+   "Pratyakṣa (Perception)",
+   "Anumāna (Inference)",
+   "Upmāna (Analogy)",
+   "Śabda (Verbal testimony)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Anumāna (Inference)**\n\nInvariable concomitance is **vyāpti**, such as “wherever there is smoke, there is fire”. It is the ground of **anumāna**. Perception rests on contact of sense and object, upamāna on similarity, and śabda on the word of a reliable person.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "55125113252"
+ },
+ {
+  "id": "P1-2026JUN-Q31",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Firmware is a ____________.",
+  "options": [
+   "Software",
+   "Hardware",
+   "Combination of hardware and software",
+   "Compiler"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Combination of hardware and software**\n\nFirmware is a program stored permanently in a chip (ROM or flash), such as the BIOS. Exam books describe it as a **combination of hardware and software** because the program and its chip work as one unit.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "55125113253"
+ },
+ {
+  "id": "P1-2026JUN-Q32",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Alternate name of Ethernet card is ________.",
+  "options": [
+   "Network connector",
+   "Modem",
+   "Network Interface Card",
+   "Internet Card"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Network Interface Card**\n\nAn Ethernet card is a **Network Interface Card (NIC)**. It connects a computer to a local network and carries a unique MAC address. A modem converts signals for a telephone, cable or fibre line.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications",
+  "nta_question_id": "55125113254"
+ },
+ {
+  "id": "P1-2026JUN-Q33",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Which of the following is correct sequence of evolution of technologies used in computer generations?",
+  "items": [
+   "Transistor",
+   "Vacuum Tube",
+   "Very large scale integrated circuit",
+   "Ultra large scale integrated circuit",
+   "Integrated circuit"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C, D, E",
+   "B, A, E, D, C",
+   "B, A, E, C, D",
+   "A, C, D, E, B"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) B, A, E, C, D**\n\nFirst generation: **vacuum tubes**. Second: **transistors**. Third: **integrated circuits**. Fourth: **VLSI** microprocessors. Fifth: **ULSI**.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "55125113255"
+ },
+ {
+  "id": "P1-2026JUN-Q34",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct?",
+  "items": [
+   "Snooping means secretly listening to a conversation",
+   "Worm is a firewall",
+   "Keylogger is a network security system",
+   "HTTP is a type of cookies",
+   "Cookies are used to store browsing information"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B and C only",
+   "A, C and E only",
+   "B, D and E only",
+   "A and E only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A and E only**\n\n- **A** ✓ Snooping is unauthorised access to, or listening in on, someone else’s communication.\n- **B** ✗ A worm is malware that spreads by itself.\n- **C** ✗ A keylogger records key presses, usually to steal passwords.\n- **D** ✗ HTTP is the protocol for web pages.\n- **E** ✓ Cookies are small files that store browsing information.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security",
+  "nta_question_id": "55125113256"
+ },
+ {
+  "id": "P1-2026JUN-Q35",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Computer Generation)",
+    "items": [
+     "1 G",
+     "2 G",
+     "3 G",
+     "4 G"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Service)",
+    "items": [
+     "Interactive Multimedia",
+     "Digital voice and data services",
+     "Voice call transmitted in digital form",
+     "Voice call transmitted in analog form"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-IV, C-III, D-II",
+   "A-II, B-III, C-IV, D-I",
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-IV, B-III, C-II, D-I**\n\nThese are generations of **mobile networks**, though the paper’s heading says “Computer Generation”.\n\n- **1G**: analogue voice.\n- **2G**: digital voice.\n- **3G**: digital voice with data services.\n- **4G**: high-speed, interactive multimedia.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications",
+  "nta_question_id": "55125113257"
+ },
+ {
+  "id": "P1-2026JUN-Q36",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are true about Thermal Pollution?",
+  "items": [
+   "It is a kind of water pollution.",
+   "This can be caused form thermal power plants.",
+   "It can severely effect the aquatic life.",
+   "It increases the Dissolved Oxygen (DO) of water body."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C and D",
+   "B, C and D only",
+   "A, B and C only",
+   "A and D only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B and C only**\n\nPower plants use river or lake water for cooling and return it warm. Warm water holds **less** dissolved oxygen, while the animals in it need more, so aquatic life suffers. Statement D says the opposite and is false.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "55125113258"
+ },
+ {
+  "id": "P1-2026JUN-Q37",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Blue baby syndrome, a water borne disease in human infants, is known as",
+  "options": [
+   "Oxyhemoglobinemia",
+   "Memoglobinemia",
+   "Metaglobinemia",
+   "Methemoglobinemia"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Methemoglobinemia**\n\nNitrate in drinking water turns to nitrite in an infant’s gut and changes haemoglobin into **methaemoglobin**, which cannot carry oxygen. Hence the name **methaemoglobinaemia** and the bluish skin.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Environment and human health",
+  "nta_question_id": "55125113259"
+ },
+ {
+  "id": "P1-2026JUN-Q38",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What was the concentration (Atmospheric level) of carbon dioxide (CO₂) just before the industrial revolution?",
+  "options": [
+   "250 ppmv",
+   "280 ppmv",
+   "300 ppmv",
+   "320 ppmv"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 280 ppmv**\n\nIce cores show about **280 ppm** around 1750. The level has since passed 420 ppm, about 50% higher, mainly from burning fossil fuels.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements",
+  "nta_question_id": "55125113260"
+ },
+ {
+  "id": "P1-2026JUN-Q39",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is a biochemical treatment process in the context of waste water?",
+  "options": [
+   "Activated Sludge",
+   "Sedimentation",
+   "Filtration",
+   "Grit Chamber"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Activated Sludge**\n\nIn the **activated sludge** process, aerobic microbes break down dissolved organic matter in an aeration tank: this is secondary (biological) treatment. Sedimentation, filtration and grit chambers are physical processes.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "55125113261"
+ },
+ {
+  "id": "P1-2026JUN-Q40",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are true about Modified Mercalli Scale (MMS)?",
+  "items": [
+   "It measures the impact upon people.",
+   "It is also known as hazard manager's scale.",
+   "Scale size in MMS is much smaller than Richter Scale.",
+   "Uses linear scale for the measurement."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B and C only",
+   "B, C and D only",
+   "A, B and D only",
+   "A, C and D only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B and D only**\n\nThe Modified Mercalli scale grades an earthquake’s **intensity**, its effects on people, buildings and land, in 12 steps from I to XII. Because it describes damage at a place, it is useful to disaster managers. Its steps are a simple (linear) ranking, while the Richter scale is **logarithmic**.\n\nC does not fit: with 12 grades, its scale is not smaller than the familiar 1–10 range of the Richter scale.\n\n**Provisional:** the name in B could not be confirmed in a standard source, so this answer rests on ruling out C.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management",
+  "nta_question_id": "55125113262"
+ },
+ {
+  "id": "P1-2026JUN-Q41",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In Ancient India, the head of the family was called __________.",
+  "options": [
+   "Pitamah",
+   "Rishi",
+   "Guru",
+   "Diksha Guru"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Pitamah**\n\nIn a joint family the eldest male, the grandfather (**pitāmaha**), was the head. The usual textbook term is *kulapa* or *gṛhapati*, which is not offered. A ṛṣi is a seer, and a guru or dīkṣā-guru a teacher.\n\n**Provisional:** chosen as the only family relation among the options.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "55125113263"
+ },
+ {
+  "id": "P1-2026JUN-Q42",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Senior citizens who continue learning will ______________.",
+  "options": [
+   "Never suffer from Alzheimer and senile dementia.",
+   "Suffer from Alzheimer and senile dementia like all old persons.",
+   "Reduce chances of suffering from Alzheimer and senile dementia.",
+   "Suffer from disabilities other than Alzheimer's and senile dementia."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Reduce chances of suffering from Alzheimer and senile dementia**\n\nMental activity through life builds **cognitive reserve** and is linked with a **lower risk** of dementia, or a later start. It is no guarantee, so “never” is wrong. “Like all old persons” is wrong too, since most older people do not develop dementia.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "55125113264"
+ },
+ {
+  "id": "P1-2026JUN-Q43",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Arrange these Education Ministers in chronological order.",
+  "items": [
+   "Shrimati Smriti Irani",
+   "Shri Prakash Javadekar",
+   "Mr. Dharmendra Pradhan",
+   "Shri Ramesh Pokhriyal",
+   "Shri M.M. Pallam Raju"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, B, A, E and C",
+   "E, A, B, D and C",
+   "A, B, C, D and E",
+   "B, A, C, D and E"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) E, A, B, D and C**\n\n- **M. M. Pallam Raju**: 2012–14\n- **Smriti Irani**: 2014–16\n- **Prakash Javadekar**: 2016–19\n- **Ramesh Pokhriyal ‘Nishank’**: 2019–21\n- **Dharmendra Pradhan**: from July 2021\n\nThe post was called Minister of Human Resource Development until 2020.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "55125113265"
+ },
+ {
+  "id": "P1-2026JUN-Q44",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is an ancient treatise on Mathematics?",
+  "options": [
+   "Sāṁkhya Kaumudi",
+   "Sāṁkhya Karika",
+   "Arthasaṁgrah",
+   "Lilavati"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Lilavati**\n\n***Līlāvatī*** (about 1150 CE) is Bhāskara II's treatise on arithmetic and geometry, part of his *Siddhānta Śiromaṇi*. The *Sāṃkhya Kārikā* (Īśvarakṛṣṇa) and its commentary by Vācaspati Miśra, the *Sāṃkhya Tattva Kaumudī*, are philosophy. The *Arthasaṃgraha* of Laugākṣi Bhāskara is on Mīmāṃsā.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "55125113266"
+ },
+ {
+  "id": "P1-2026JUN-Q45",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Schemes)",
+    "items": [
+     "Skill India Mission",
+     "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+     "Skill Hub",
+     "Micro-Credentials"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Description)",
+    "items": [
+     "Nodal Skill Centres",
+     "Skill based Courses and Training Programme",
+     "Skill Ecosystem",
+     "Skill Development and Vocational Training opportunities"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-II, D-III",
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-IV, C-I, D-II"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-I, D-II**\n\n- **Skill India Mission** (2015): the overall skill ecosystem.\n- **PMKVY**: its main scheme for short-term skill development and vocational training.\n- **Skill Hubs**: schools and colleges that act as nodal skill centres for their area.\n- **Micro-credentials**: short, skill-based courses, each certified.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "55125113267"
+ },
+ {
+  "id": "P1-2026JUN-Q46",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "On what basis does linguistic diversity divide a nation?",
+  "passage": "Linguistic diversity divides a nation in terms of regional languages. After independence, state organization was undertaken on the basis of languages. Hindi is not acceptable to southern states. English finds no mention in the VIII Schedule of our Constitution. Yet it is a pity that it has taken the role of our national language. For genuine national integration, the fruit of economic development should be shared by each and every section of the society. Otherwise, the have-nots never think in terms of national unity. Tension and sense of injustice among people is bound to hinder the progress of national integration. Economic development and removal of economic disparities play a vital role in the interest of national integration. Therefore, economic integration will certainly lead to national integration. There must be psychological, emotional, cultural and economic integration among the masses. This implies that people must change their loyalties from petty issues to the nation as a whole. Who lives if India dies?",
+  "options": [
+   "In terms of vernacular language",
+   "In terms of rural language",
+   "In terms of dialects spoken across the country",
+   "In terms of regional languages"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) In terms of regional languages**\n\nThe first sentence says it: “Linguistic diversity divides a nation **in terms of regional languages**.”",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "55125113269"
+ },
+ {
+  "id": "P1-2026JUN-Q47",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following languages is not mentioned in the VIII Schedule of the constitution?",
+  "passage": "Linguistic diversity divides a nation in terms of regional languages. After independence, state organization was undertaken on the basis of languages. Hindi is not acceptable to southern states. English finds no mention in the VIII Schedule of our Constitution. Yet it is a pity that it has taken the role of our national language. For genuine national integration, the fruit of economic development should be shared by each and every section of the society. Otherwise, the have-nots never think in terms of national unity. Tension and sense of injustice among people is bound to hinder the progress of national integration. Economic development and removal of economic disparities play a vital role in the interest of national integration. Therefore, economic integration will certainly lead to national integration. There must be psychological, emotional, cultural and economic integration among the masses. This implies that people must change their loyalties from petty issues to the nation as a whole. Who lives if India dies?",
+  "options": [
+   "Tamil",
+   "English",
+   "Maithli",
+   "Malyalam"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) English**\n\nThe passage says “English finds no mention in the VIII Schedule of our Constitution.” Tamil and Malayalam have been in the Schedule from the start; Maithili was added by the 92nd Amendment (2003). English is an associate official language of the Union under the Official Languages Act, 1963.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "55125113270"
+ },
+ {
+  "id": "P1-2026JUN-Q48",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following in harmful for National Integration?",
+  "passage": "Linguistic diversity divides a nation in terms of regional languages. After independence, state organization was undertaken on the basis of languages. Hindi is not acceptable to southern states. English finds no mention in the VIII Schedule of our Constitution. Yet it is a pity that it has taken the role of our national language. For genuine national integration, the fruit of economic development should be shared by each and every section of the society. Otherwise, the have-nots never think in terms of national unity. Tension and sense of injustice among people is bound to hinder the progress of national integration. Economic development and removal of economic disparities play a vital role in the interest of national integration. Therefore, economic integration will certainly lead to national integration. There must be psychological, emotional, cultural and economic integration among the masses. This implies that people must change their loyalties from petty issues to the nation as a whole. Who lives if India dies?",
+  "options": [
+   "Regional diversity",
+   "Linguistic diversity",
+   "Lack of employment",
+   "Feeling of injustice"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Feeling of injustice**\n\nThe passage says “Tension and **sense of injustice** among people is bound to hinder the progress of national integration.” It says linguistic diversity divides a nation by language, but the word for harm to integration (“bound to hinder”) is used for injustice. Regional diversity and employment are not mentioned.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "55125113271"
+ },
+ {
+  "id": "P1-2026JUN-Q49",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "_________ integration is required for promoting National Integration.",
+  "passage": "Linguistic diversity divides a nation in terms of regional languages. After independence, state organization was undertaken on the basis of languages. Hindi is not acceptable to southern states. English finds no mention in the VIII Schedule of our Constitution. Yet it is a pity that it has taken the role of our national language. For genuine national integration, the fruit of economic development should be shared by each and every section of the society. Otherwise, the have-nots never think in terms of national unity. Tension and sense of injustice among people is bound to hinder the progress of national integration. Economic development and removal of economic disparities play a vital role in the interest of national integration. Therefore, economic integration will certainly lead to national integration. There must be psychological, emotional, cultural and economic integration among the masses. This implies that people must change their loyalties from petty issues to the nation as a whole. Who lives if India dies?",
+  "options": [
+   "Spiritual",
+   "Sociological",
+   "Cultural",
+   "Political"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Cultural**\n\n“There must be psychological, emotional, **cultural** and economic integration among the masses.” Spiritual, sociological and political integration are not in the list.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "55125113272"
+ },
+ {
+  "id": "P1-2026JUN-Q50",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "June",
+  "paper": "Paper 1",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET June 2026, held 30 June 2026 (the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of NTA's question paper, in question-ID order. NTA's final key for this paper was not available to us, so answers are worked out and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What hinders for the progress of National Integration the most?",
+  "passage": "Linguistic diversity divides a nation in terms of regional languages. After independence, state organization was undertaken on the basis of languages. Hindi is not acceptable to southern states. English finds no mention in the VIII Schedule of our Constitution. Yet it is a pity that it has taken the role of our national language. For genuine national integration, the fruit of economic development should be shared by each and every section of the society. Otherwise, the have-nots never think in terms of national unity. Tension and sense of injustice among people is bound to hinder the progress of national integration. Economic development and removal of economic disparities play a vital role in the interest of national integration. Therefore, economic integration will certainly lead to national integration. There must be psychological, emotional, cultural and economic integration among the masses. This implies that people must change their loyalties from petty issues to the nation as a whole. Who lives if India dies?",
+  "options": [
+   "Misuse of regional resources",
+   "Economic disparities",
+   "Improvement in the GDP",
+   "Affirmative action"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Economic disparities**\n\nThe passage gives the removal of **economic disparities** “a vital role” in national integration and says the have-nots never think in terms of national unity. The other options are not mentioned.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "55125113273"
+ }
+]

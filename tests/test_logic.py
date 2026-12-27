@@ -166,7 +166,9 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
         ("2023-December", "Paper 1"): list(range(1, 51)),
         ("2024-June", "Paper 1 (re-exam, 4 Sep 2024)"): list(range(1, 51)),    # Q15 dropped by NTA, kept
         ("2024-December", "Paper 1"): list(range(1, 51)),
-        ("2025-June", "Paper 1"): [n for n in range(1, 51) if n != 8],             # dropped in NTA's final key
+        ("2025-June", "Paper 1"): list(range(1, 51)),                            # Q8 dropped by NTA, kept
+        ("2025-December", "Paper 1"): list(range(1, 51)),
+        ("2026-June", "Paper 1"): list(range(1, 51)),
     }
 
 
