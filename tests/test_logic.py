@@ -102,7 +102,7 @@ def test_explanations_that_name_a_second_accepted_answer_score_it():
 
 
 def test_every_yoga_paper_has_every_question():
-    """Each Yoga paper of 2017-2025 is complete: questions the key cancelled are kept, scored as the key scored them."""
+    """Each Yoga paper of 2017-2026 is complete: questions the key cancelled are kept, scored as the key scored them."""
     from collections import defaultdict
     papers = defaultdict(set)
     for q in shipped_bank().questions:

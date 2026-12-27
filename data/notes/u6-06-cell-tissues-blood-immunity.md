@@ -33,10 +33,10 @@ Syllabus: "Cell physiology: structure and function of cell organelles; membrane 
 | **Peroxisomes** | small sacs with **catalase** | break down H₂O₂ and very-long-chain fatty acids; detoxify alcohol |
 | **Mitochondria** | double membrane; inner folds = **cristae**; matrix with own **DNA** (inherited from the mother) | "**powerhouse**": aerobic respiration, Krebs cycle (matrix), electron transport chain and **ATP** synthesis (inner membrane) |
 | **Centrosome** (two centrioles, 9 triplets) | near nucleus | organises the **spindle** in cell division |
-| **Cytoskeleton** | microfilaments (**actin**), intermediate filaments, **microtubules** (tubulin) | shape, movement, transport |
+| **Cytoskeleton** | microfilaments (**actin**), intermediate filaments, **microtubules** (tubulin) | shape, movement, transport; matching asked: cytoskeleton → structural support, membrane → osmosis, mitochondria → ATP, ribosomes → protein [[PYQ: YOGA-2026JUN-P2-Q135]] |
 | Cilia and flagella | 9 + 2 microtubules | movement (cilia sweep mucus in the airways; sperm flagellum) |
 
-**Cell division** — **mitosis** (two identical diploid cells, for growth and repair: prophase, metaphase, anaphase, telophase) and **meiosis** (four haploid gametes; crossing over). Human cells: **46 chromosomes** (23 pairs; 22 autosome pairs + XX or XY). DNA double helix: Watson and Crick, 1953.
+**Cell division** — **mitosis** (two identical diploid cells, for growth and repair: prophase, metaphase, anaphase, telophase) and **meiosis** (four haploid gametes; crossing over). Human cells: **46 chromosomes** (23 pairs; 22 autosome pairs + XX or XY). DNA double helix: Watson and Crick, 1953. Mitosis divides the nucleus; **cytokinesis** then divides the **cytoplasm**. [[PYQ: YOGA-2025DEC-P2-Q072]]
 
 ## 2. Membrane transport and bioelectric potentials
 
@@ -47,7 +47,7 @@ Syllabus: "Cell physiology: structure and function of cell organelles; membrane 
 | **Osmosis** | passive | movement of **water** across a semipermeable membrane from low to high solute concentration (through **aquaporins**) | — |
 | **Primary active transport** | ATP | against the gradient by a pump | **Na⁺–K⁺ ATPase**: **3 Na⁺ out, 2 K⁺ in** per ATP (Jens Skou, 1957) |
 | **Secondary active transport** | uses the Na⁺ gradient | co-transport (symport) or counter-transport (antiport) | **Na⁺–glucose co-transport (SGLT)** in the gut — the basis of **ORS** |
-| **Endocytosis** | ATP | membrane engulfs material | **phagocytosis** ("cell eating": neutrophils, macrophages), **pinocytosis** ("cell drinking"), receptor-mediated |
+| **Endocytosis** | ATP | membrane engulfs material | **phagocytosis** ("cell eating": neutrophils, macrophages) [[PYQ: YOGA-2025DEC-P2-Q136]], **pinocytosis** ("cell drinking"), receptor-mediated |
 | **Exocytosis** | ATP | vesicles fuse with the membrane | hormone and neurotransmitter release |
 
 **Tonicity:** **isotonic** (0.9% NaCl, "normal saline": no change), **hypotonic** (water enters: RBCs swell and burst — haemolysis), **hypertonic** (water leaves: RBCs shrink — crenation).

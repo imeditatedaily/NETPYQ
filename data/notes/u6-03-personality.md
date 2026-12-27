@@ -47,7 +47,7 @@ Type theories put people into **categories**.
 | **Hippocrates** (Greek; later Galen) | **sanguine** (blood: cheerful), **choleric** (yellow bile: irritable), **melancholic** (black bile: sad), **phlegmatic** (phlegm: calm, slow) | four humours |
 | **Ernst Kretschmer** (1921, *Physique and Character*) | **pyknic** (short, round, stocky: sociable, mood swings; prone to manic-depression), **athletic** (muscular: energetic), **asthenic / leptosomic** (tall, thin: reserved, prone to schizophrenia), dysplastic (mixed) | body build |
 | **William Sheldon** (1940s) | **endomorph** (soft, round → *viscerotonia*: relaxed, loves comfort and food), **mesomorph** (muscular → *somatotonia*: assertive, active), **ectomorph** (thin, fragile → *cerebrotonia*: restrained, intellectual) | somatotype |
-| **Carl Jung** (1921, *Psychological Types*) | **introvert** (energy turned inward) and **extravert** (outward); later others added the **ambivert** | attitude of the psyche |
+| **Carl Jung** (1921, *Psychological Types*) | **introvert** (energy turned inward; shy, withdrawn, says little [[PYQ: YOGA-2025DEC-P2-Q071]]) and **extravert** (outward); later others added the **ambivert** | attitude of the psyche |
 | **Friedman & Rosenman** (1959), cardiologists studying traits and **coronary heart disease** | **Type A** (competitive, impatient, time-urgent, hostile → higher CHD risk) and **Type B** (relaxed, easy-going) | behaviour pattern |
 
 [[PYQ: YOGA-2017JAN-P2-Q14, YOGA-2024DEC-P2-Q074]]

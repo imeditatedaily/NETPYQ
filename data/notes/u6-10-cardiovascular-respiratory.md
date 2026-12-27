@@ -28,7 +28,7 @@ Syllabus: "Cardiovascular system: heart, conducting system, cardiac cycle, blood
 body → **superior and inferior venae cavae** → **right atrium** → **tricuspid valve** → right ventricle → pulmonary valve → **pulmonary artery** (deoxygenated) → **lungs** → **pulmonary veins** (oxygenated) → **left atrium** → **bicuspid valve** → left ventricle → aortic valve → **aorta** → body.
 
 - Order asked: **right auricle → tricuspid valve → pulmonary artery ("pulmonary aorta") → pulmonary veins ("pulmonary vena cava") → bicuspid valve**. [[PYQ: YOGA-2023DEC-P2-Q132]]
-- **Deoxygenated blood flows in the pulmonary artery** — the only adult artery carrying deoxygenated blood (the umbilical arteries do so in the fetus); the pulmonary veins are the only veins carrying oxygenated blood. [[PYQ: YOGA-2020JUN-P2-Q083]]
+- **Deoxygenated blood flows in the pulmonary artery** — the only adult artery carrying deoxygenated blood (the umbilical arteries do so in the fetus); the pulmonary veins are the only veins carrying oxygenated blood. [[PYQ: YOGA-2020JUN-P2-Q083, YOGA-2025DEC-P2-Q097]]
 
 **Circulations**: **pulmonary** (right heart → lungs → left heart) and **systemic** (left heart → body → right heart); special: coronary (heart's own supply; blockage → myocardial infarction), hepatic portal (gut → liver), cerebral.
 

@@ -48,6 +48,7 @@ Syllabus: "Endocrinology" and "Nervous system and glands: endocrine and exocrine
 - A hormone of the **hypothalamus**: **corticotrophin-releasing hormone (CRH)**. [[PYQ: YOGA-2024SEP-P2-Q112]]
 - From the **adrenal cortex**: **glucocorticoids, gonadocorticoids and mineralocorticoids** (melatonin is pineal, prolactin pituitary). [[PYQ: YOGA-2024SEP-P2-Q121]]
 - Hormones of the **pancreas**: **somatostatin and glucagon** (with insulin). [[PYQ: YOGA-2017JAN-P3-Q34]]
+- **Site of action**: gastrin → stomach; thymosin → T-lymphocytes; **inhibin → anterior pituitary** (lowers FSH); secretin → pancreas. [[PYQ: YOGA-2026JUN-P2-Q134]]
 - **α-cells** of the pancreas secrete **glucagon**. [[PYQ: YOGA-2019DEC-P2-Q092]]
 - **Pancreas → insulin; thyroid → thyroxine; pituitary → vasopressin; adrenal → corticoids.** [[PYQ: YOGA-2017NOV-P3-Q66]]
 - **Adrenal medulla → epinephrine; pituitary → oxytocin; adrenal cortex → cortisol; ovaries → oestrogen.** [[PYQ: YOGA-2025JUN-P2-Q051]]
