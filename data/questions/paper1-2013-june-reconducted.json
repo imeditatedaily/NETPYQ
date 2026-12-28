@@ -1,0 +1,1797 @@
+[
+ {
+  "id": "P1-2013JUNR-Q01",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The world population growth rate at a certain reference year was 3.5%. Assuming exponential growth of population, after how many years, the population of the world would have increased by a factor 16?",
+  "options": [
+   "~80 years",
+   "~40 years",
+   "~160 years",
+   "~320 years"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) ~80 years**\n\nAt 3.5% a year the doubling time is about 70 ÷ 3.5 = 20 years. A factor of 16 is four doublings (2⁴), so about **80 years**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2013JUNR-Q02",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Telephone is an example of",
+  "options": [
+   "linear communication",
+   "non-linear communication",
+   "circular",
+   "mechanised"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) linear communication**\n\nThe telephone is the classic case of the **linear** (transmission) model: Shannon and Weaver built it on telephone engineering. A message goes from a source through a channel to a receiver.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2013JUNR-Q03",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Means of grapevine communication are",
+  "options": [
+   "formal",
+   "informal",
+   "critical",
+   "corporate"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) informal**\n\nThe grapevine is **informal** communication, outside official channels.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2013JUNR-Q04",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Communication issues at the international level are addressed by",
+  "options": [
+   "ILO",
+   "ITU",
+   "UNDP",
+   "UNESCO"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) UNESCO**\n\n**UNESCO**'s Communication and Information sector deals with international communication issues: press freedom, the flow of information, media development (it commissioned the MacBride report). The ITU handles the technical side, telecommunications and spectrum.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013JUNR-Q05",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Referential framing used by TV audience connects media with",
+  "options": [
+   "reality",
+   "falsity",
+   "negativity",
+   "passivity"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) reality**\n\nIn referential framing viewers relate what they see on screen to their **real lives**, treating it as about the real world.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013JUNR-Q06",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The communicated knowledge in a classroom is considered as",
+  "options": [
+   "non-pervasive treasure",
+   "limited judgement",
+   "autonomous virtue",
+   "cultural capital"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) cultural capital**\n\nIn Bourdieu's terms the knowledge passed on in school is **cultural capital**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2013JUNR-Q07",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Classroom communication is normally considered as",
+  "options": [
+   "effective",
+   "affective",
+   "cognitive",
+   "non-selective"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) effective**\n\nClassroom communication is face to face, with instant feedback, so it is normally considered **effective**.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2013JUNR-Q08",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A person writes all the numbers from 0 to 99. The number of times digit 3 will be written is",
+  "options": [
+   "18",
+   "19",
+   "20",
+   "21"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 20**\n\nAs a units digit: 3, 13, …, 93, ten times. As a tens digit: 30–39, ten times. Total **20** (33 counts twice, once in each place).",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2013JUNR-Q09",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Starting from point A, Ajit walks 14 metres towards west, he then turns to his right and walks 14 metres and then turns to his left and walks 10 metres. He again turns to his left and walks 14 metres and reaches to the point E. The shortest distance between A and E is",
+  "options": [
+   "38",
+   "42",
+   "52",
+   "24"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 24**\n\nWest 14, right (north) 14, left (west) 10, left (south) 14. The north and south legs cancel, leaving 14 + 10 = **24 m** west.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Directions and distances"
+ },
+ {
+  "id": "P1-2013JUNR-Q10",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A, B, C, D, E and F are sitting around a round table. A is between E and F. E is opposite to D and C is not in either of the neighbouring seats of E. The person opposite to B is",
+  "options": [
+   "C",
+   "D",
+   "A",
+   "F"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) F**\n\nPut E at seat 1 and D opposite at seat 4. A sits next to E (seat 2) with F beyond (seat 3). Seats 5 and 6 remain; C may not sit next to E (seat 6), so C is at 5 and B at 6. Opposite seat 6 is seat 3: **F**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Directions and distances"
+ },
+ {
+  "id": "P1-2013JUNR-Q11",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The missing term in the series 2, 7, 24, 77, ?, 723 is",
+  "options": [
+   "238",
+   "432",
+   "542",
+   "320"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 238**\n\nEach term is three times the last plus 1, 3, 5, 7, 9: 2×3+1 = 7, 7×3+3 = 24, 24×3+5 = 77, 77×3+7 = **238**, and 238×3+9 = 723 checks.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2013JUNR-Q12",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In certain city the Taxi charges comprise of a fixed charge and the charge of the distance travelled. A person paid ₹156 for a journey of 16 km and another person paid ₹204 for the journey of 24 km. The amount paid by a passenger who has travelled 30 km is",
+  "options": [
+   "236",
+   "240",
+   "248",
+   "256"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 240**\n\n8 extra km cost ₹48, so ₹6 a km, and the fixed charge is 156 − 96 = ₹60. For 30 km: 60 + 180 = **₹240**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2013JUNR-Q13",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In certain code HEALTH is written as KHDOWK. The code of NORTH will be",
+  "options": [
+   "QRUWK",
+   "RQWUK",
+   "RWQUK",
+   "RWUKQ"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) QRUWK**\n\nEach letter moves **three places forward** (H→K, E→H, A→D…). NORTH → **QRUWK**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding"
+ },
+ {
+  "id": "P1-2013JUNR-Q14",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Yadav, Arjun, Rajesh and Kamal play cricket. Rajesh and Kamal play tennis but do not play football. Yadav does not play Badminton but play golf. Arjun does not play tennis. Kamal sometimes plays Badminton. Who does play only cricket?",
+  "options": [
+   "Yadav",
+   "Arjun",
+   "Rajesh",
+   "Kamal"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Arjun**\n\nRajesh and Kamal play tennis and Yadav plays golf. Nothing besides cricket is given for **Arjun**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2013JUNR-Q15",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A deductive argument can not be valid:",
+  "options": [
+   "If its premise / premises is/are true and its conclusion is true.",
+   "If its premise / premises is /are true and its conclusion is false.",
+   "If its premise / premises is/are false and its conclusion is false.",
+   "If its premise / premises is / are false and its conclusion is true."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) If its premise / premises is /are true and its conclusion is false.**\n\nValidity rules out exactly one combination: **true premises with a false conclusion**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2013JUNR-Q16",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "An analogical argument is strengthened by",
+  "options": [
+   "making the claim bolder while its premises remain unchanged.",
+   "reducing the claim made on the basis of the premises affirmed.",
+   "remaining the claim unchanged while the evidence in its support is found to exhibit greater frailty.",
+   "None of the above."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) reducing the claim made on the basis of the premises affirmed.**\n\nWith the same evidence, a more **modest conclusion** is better supported. A bolder claim or weaker evidence weakens the analogy.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2013JUNR-Q17",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If two propositions cannot both be false but may both be true, what is the relation between the two propositions?",
+  "options": [
+   "Contrary",
+   "Sub-contrary",
+   "Sub-alternation",
+   "Contradictory"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Sub-contrary**\n\nThat is the **sub-contrary** relation (I and O).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2013JUNR-Q18",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Given below are some codes of arrangements of three items in order of wider scope. Select the correct code.",
+  "options": [
+   "Garments, cloth and shirts",
+   "Cloth, garments and shirts",
+   "Shirts, garments and cloth",
+   "Garments, shirts and cloth"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Shirts, garments and cloth**\n\nEach class takes in the one before: shirts are a kind of garment, and garments are made of cloth. Ordered by widening scope: **shirts, garments, cloth**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2013JUNR-Q19",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is equivalent of the statement 'All atheists are pessimists'?",
+  "options": [
+   "All non-pessimists are non-atheists.",
+   "All non-atheists are non-pessimists.",
+   "All pessimists are atheists.",
+   "None of the above."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) All non-pessimists are non-atheists.**\n\nThe **contrapositive** of an A proposition is equivalent to it: All non-P are non-S, here **All non-pessimists are non-atheists**. Options (2) and (3) are invalid inversions and conversions.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2013JUNR-Q20",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year primary sources recorded the lowest growth in total production of energy?",
+  "passage": "In the following table, trends in production of energy in India by primary sources are given. Study the table and answer Question Nos. 20 to 23. (Production in peta joules)",
+  "table": {
+   "title": "Production of energy in India by primary source (peta joules)",
+   "columns": [
+    "Year",
+    "Coal & lignite",
+    "Crude petroleum",
+    "Natural gas",
+    "Electricity (hydro & nuclear)",
+    "Total"
+   ],
+   "rows": [
+    [
+     "2006-07",
+     "7459",
+     "1423",
+     "1223",
+     "4763",
+     "14,868"
+    ],
+    [
+     "2007-08",
+     "7926",
+     "1429",
+     "1248",
+     "4944",
+     "15,547"
+    ],
+    [
+     "2008-09",
+     "8476",
+     "1403",
+     "1265",
+     "5133",
+     "16,277"
+    ],
+    [
+     "2009-10",
+     "9137",
+     "1411",
+     "1830",
+     "4511",
+     "16,889"
+    ],
+    [
+     "2010-11",
+     "9207",
+     "1579",
+     "2012",
+     "5059",
+     "17,857"
+    ]
+   ]
+  },
+  "options": [
+   "2007–08",
+   "2008–09",
+   "2009–10",
+   "2010–11"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 2009–10**\n\nGrowth in the total: 2007–08 4.6%, 2008–09 4.7%, **2009–10 3.8%**, 2010–11 5.7%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013JUNR-Q21",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which source of energy has shown the highest growth rate in production during 2006-07 to 2010-11?",
+  "passage": "In the following table, trends in production of energy in India by primary sources are given. Study the table and answer Question Nos. 20 to 23. (Production in peta joules)",
+  "table": {
+   "title": "Production of energy in India by primary source (peta joules)",
+   "columns": [
+    "Year",
+    "Coal & lignite",
+    "Crude petroleum",
+    "Natural gas",
+    "Electricity (hydro & nuclear)",
+    "Total"
+   ],
+   "rows": [
+    [
+     "2006-07",
+     "7459",
+     "1423",
+     "1223",
+     "4763",
+     "14,868"
+    ],
+    [
+     "2007-08",
+     "7926",
+     "1429",
+     "1248",
+     "4944",
+     "15,547"
+    ],
+    [
+     "2008-09",
+     "8476",
+     "1403",
+     "1265",
+     "5133",
+     "16,277"
+    ],
+    [
+     "2009-10",
+     "9137",
+     "1411",
+     "1830",
+     "4511",
+     "16,889"
+    ],
+    [
+     "2010-11",
+     "9207",
+     "1579",
+     "2012",
+     "5059",
+     "17,857"
+    ]
+   ]
+  },
+  "options": [
+   "Coal & lignite",
+   "Crude petroleum",
+   "Hydro & nuclear electricity",
+   "Total production of energy"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Coal & lignite**\n\n2006–07 to 2010–11: **coal and lignite +23.4%**, crude +11.0%, hydro and nuclear +6.2%, total +20.1%. Natural gas (+64.5%) grew fastest of all but is not among the options.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013JUNR-Q22",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following primary sources of energy has recorded the highest growth in production in 2008–09?",
+  "passage": "In the following table, trends in production of energy in India by primary sources are given. Study the table and answer Question Nos. 20 to 23. (Production in peta joules)",
+  "table": {
+   "title": "Production of energy in India by primary source (peta joules)",
+   "columns": [
+    "Year",
+    "Coal & lignite",
+    "Crude petroleum",
+    "Natural gas",
+    "Electricity (hydro & nuclear)",
+    "Total"
+   ],
+   "rows": [
+    [
+     "2006-07",
+     "7459",
+     "1423",
+     "1223",
+     "4763",
+     "14,868"
+    ],
+    [
+     "2007-08",
+     "7926",
+     "1429",
+     "1248",
+     "4944",
+     "15,547"
+    ],
+    [
+     "2008-09",
+     "8476",
+     "1403",
+     "1265",
+     "5133",
+     "16,277"
+    ],
+    [
+     "2009-10",
+     "9137",
+     "1411",
+     "1830",
+     "4511",
+     "16,889"
+    ],
+    [
+     "2010-11",
+     "9207",
+     "1579",
+     "2012",
+     "5059",
+     "17,857"
+    ]
+   ]
+  },
+  "options": [
+   "Coal & lignite",
+   "Crude petroleum",
+   "Natural gas",
+   "Hydro & nuclear electricity"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Coal & lignite**\n\n2008–09 over 2007–08: **coal +6.9%**, hydro and nuclear +3.8%, gas +1.4%, crude −1.8%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013JUNR-Q23",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year, production of hydro and nuclear electricity was almost double the production of crude petroleum and natural gas taken together?",
+  "passage": "In the following table, trends in production of energy in India by primary sources are given. Study the table and answer Question Nos. 20 to 23. (Production in peta joules)",
+  "table": {
+   "title": "Production of energy in India by primary source (peta joules)",
+   "columns": [
+    "Year",
+    "Coal & lignite",
+    "Crude petroleum",
+    "Natural gas",
+    "Electricity (hydro & nuclear)",
+    "Total"
+   ],
+   "rows": [
+    [
+     "2006-07",
+     "7459",
+     "1423",
+     "1223",
+     "4763",
+     "14,868"
+    ],
+    [
+     "2007-08",
+     "7926",
+     "1429",
+     "1248",
+     "4944",
+     "15,547"
+    ],
+    [
+     "2008-09",
+     "8476",
+     "1403",
+     "1265",
+     "5133",
+     "16,277"
+    ],
+    [
+     "2009-10",
+     "9137",
+     "1411",
+     "1830",
+     "4511",
+     "16,889"
+    ],
+    [
+     "2010-11",
+     "9207",
+     "1579",
+     "2012",
+     "5059",
+     "17,857"
+    ]
+   ]
+  },
+  "options": [
+   "2006–07",
+   "2007–08",
+   "2008–09",
+   "2009–10"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 2008–09**\n\nHydro and nuclear ÷ (crude + gas): 1.80, 1.85, **1.92** (5133 ÷ 2668 in 2008–09) and 1.39. The nearest to double is 2008–09.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013JUNR-Q24",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The Internet ethical protocol is called",
+  "options": [
+   "net protocol",
+   "netiquette",
+   "net ethics",
+   "net morality"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) netiquette**\n\n**Netiquette**: the etiquette of online behaviour.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2013JUNR-Q25",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Commercial messages on the net are identified as",
+  "options": [
+   "Net ads",
+   "Internet commercials",
+   "Webmercials",
+   "Viral advertisements"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Webmercials**\n\nAdvertising messages online are called **webmercials** (web + commercials).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2013JUNR-Q26",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Manuel Castells was the first to use the term",
+  "options": [
+   "Internet society",
+   "Electronic society",
+   "Network society",
+   "Telematic society"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Network society**\n\nThe **network society** is the term Castells made famous in *The Rise of the Network Society* (1996).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013JUNR-Q27",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "GIF stands for",
+  "options": [
+   "Global Information Format",
+   "Graphics Information Format",
+   "Graphics Interchange File",
+   "Graphics Interchange Format"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Graphics Interchange Format**\n\n**Graphics Interchange Format.**",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2013JUNR-Q28",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not an Operating System?",
+  "options": [
+   "IBM AIX",
+   "Linux",
+   "Sun Solaris",
+   "Firefox"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Firefox**\n\n**Firefox** is a web browser; AIX, Linux and Solaris are operating systems.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2013JUNR-Q29",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following is/are a minority institution(s)?",
+  "items": [
+   "Punjabi University, Patiala",
+   "Osmania University, Hyderabad",
+   "Kashmir University, Srinagar",
+   "St. Stephens College, Delhi"
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the code given below:",
+  "options": [
+   "1 and 2",
+   "2 and 4",
+   "2 only",
+   "4 only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 4 only**\n\n**St. Stephen's College**, Delhi, run by the Delhi Brotherhood Society, is a recognised Christian minority institution. The three universities are state institutions.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2013JUNR-Q30",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct about the National Advisory Council (NAC)?",
+  "items": [
+   "The National Advisory Council is a statutory body.",
+   "It is headed by the Prime Minister of India.",
+   "It facilitates constant interaction with the leaders of civil society.",
+   "It provides policy and legislative inputs to the Government of India."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "2, 3 and 4",
+   "1, 3 and 4",
+   "3 and 4"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 3 and 4**\n\nThe NAC (2004–14) was set up by executive order, not by statute, and was chaired by Sonia Gandhi, not the Prime Minister. It brought in **civil-society voices** (3) and gave **policy and legislative inputs** to the government (4).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013JUNR-Q31",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are voluntary provisions in the 73rd Constitutional Amendment Act (1992)?",
+  "items": [
+   "Minimum age of 21 for contesting elections to Panchayats.",
+   "Indirect elections to the post of Chairperson of Panchayats at the intermediate and district levels.",
+   "Representation of Members of Parliament and State Legislature on Panchayati Raj institutions.",
+   "Reservation of seats for backward classes."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the code given below:",
+  "options": [
+   "1, 2 and 4",
+   "2, 3 and 4",
+   "1, 2 and 3",
+   "3 and 4"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 3 and 4**\n\nThe minimum age of 21 and the indirect election of chairpersons at the intermediate and district levels are **compulsory**. Representation of **MPs and MLAs** in panchayat bodies (3) and **reservation for backward classes** (4) are left to the states.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013JUNR-Q32",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which of the following States the segment of population, which is in majority, enjoys the benefit of reservation of seats in the State Assembly?",
+  "options": [
+   "Meghalaya and Mizoram",
+   "Assam and Nagaland",
+   "Madhya Pradesh and Assam",
+   "Rajasthan and Arunachal Pradesh"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Meghalaya and Mizoram**\n\nIn **Meghalaya and Mizoram** the Scheduled Tribes are the majority, and most assembly seats are reserved for them.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013JUNR-Q33",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following are the ways of acquiring Indian citizenship?",
+  "items": [
+   "Birth",
+   "Descent",
+   "Naturalisation",
+   "Incorporation of territory"
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the code given below:",
+  "options": [
+   "1 and 2",
+   "1 and 4",
+   "1, 2 and 3",
+   "1, 2, 3 and 4"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 1, 2, 3 and 4**\n\nThe Citizenship Act, 1955 provides citizenship by **birth, descent, registration, naturalisation and incorporation of territory**. All four listed are ways.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013JUNR-Q34",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements about the Union Public Service Commission are correct?",
+  "items": [
+   "UPSC is a Constitutional body.",
+   "It serves as an advisory body.",
+   "It is called upon to advise the Government in regard to representation of the Scheduled Castes and Scheduled Tribes in the Civil Service.",
+   "It is consulted on appointments of Chairman and members of Tribunals and Commissions."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the code given below:",
+  "options": [
+   "1, 2 and 3",
+   "1, 2 and 4",
+   "1, 3 and 4",
+   "1 and 2"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 1 and 2**\n\nThe UPSC is a **constitutional** body (Article 315) with an **advisory** role (Article 320). Article 320(4) expressly keeps it out of reservation matters for SCs and STs (3 is false), and it is not consulted on appointments to tribunals and commissions (4 is false).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013JUNR-Q35",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which Committee was chaired by Aruna?",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "options": [
+   "Women's International Year's Committee",
+   "Steering Committee of Women's International Year",
+   "A Committee of Publicity",
+   "Women's Organizations"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Steering Committee of Women's International Year**\n\nShe was 'chairing a **Steering Committee**' during the Women's International Year, 1975.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q36",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Who were made the members of the Committee of Publicity? Choose the answer from codes given below:",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "items": [
+   "Representatives from different political parties.",
+   "Representatives from the leftist parties.",
+   "Representatives from the women's organizations.",
+   "None of the above."
+  ],
+  "item_style": "roman",
+  "prompt": "Codes:",
+  "options": [
+   "(i), (iii)",
+   "(i), (ii)",
+   "(i), (ii), (iii)",
+   "(iv)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) (i), (iii)**\n\nThe committee (the passage describes the Steering Committee, on which the author handled publicity) had '**representatives from different political parties and women's organizations**'. The leftists are mentioned only as claiming a right over Aruna, not as a separate group of members.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q37",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Aruna earned respect because of",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "options": [
+   "she identified with the leftists",
+   "she did not associate with any political party",
+   "chairing a Steering Committee",
+   "she identified with women's organizations"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) she did not associate with any political party**\n\nHer respect came 'not [from] her political affiliations' but from her honesty, integrity and compassion, and she treated all parties alike. Of the options, **not identifying with any party** comes closest; honesty itself is not offered.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q38",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Who tried to monopolize Aruna as their proprietary right?",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "options": [
+   "Women Organizations",
+   "Leftists",
+   "Steering Committee",
+   "Some Political Parties"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Leftists**\n\n'The **leftists** claimed a sort of proprietary right over her.'",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q39",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Aruna's health began to deteriorate from",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "options": [
+   "1985 – 2002",
+   "1998 – 2000",
+   "1981 – 2000",
+   "1989 – 2001"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 1989 – 2001**\n\nHer health declined 'around late eighties and early nineties', and she died in 1996. No option matches exactly; **1989–2001** is the only one that begins in the late eighties.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q40",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Aruna's pet cause(s) in her life was/ were",
+  "passage": "Read the following passage carefully and answer Question Nos. from 35 to 40:\n\nI had occasion to work with her closely during the Women's International Year in 1975 when she was chairing a Steering Committee and made me the member in charge of publicity. Representatives from different political parties and women's organizations were on the committee and though the leftists claimed a sort of proprietary right over her, Aruna encouraged and treated all members alike. It was not her political affiliations or her involvement in a particular cause, which won her respect and recognition, but her utter honesty in public life, her integrity and her compassion for the oppressed which made her an adorable person. She had the courage to differ with and defy the mightiest in the land; yet her human spirit prompted her to work in the worst of slums to offer succour to the poor and the exploited.\n\nIn later years – around late eighties and early nineties – Aruna Asaf Ali's health began to deteriorate. Though her mind remained alert, she could not actively take up her pet causes – action for women's advancement, planning for economic justice, role of media, reaffirmation of values in public affairs etc. Slowly, her movements were restricted and Aruna who had drawn sustenance from common people, from her involvement in public life, became a lonely person. She passed away in July 1996.",
+  "options": [
+   "Role of media",
+   "Economic justice",
+   "Reaffirmation of values in public affairs",
+   "All the above"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) All the above**\n\nHer pet causes included women's advancement, **economic justice, the role of media and values in public affairs**: all of the above.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013JUNR-Q41",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A good teacher must be",
+  "options": [
+   "resourceful and autocratic",
+   "resourceful and participative",
+   "resourceful and authoritative",
+   "resourceful and dominant"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) resourceful and participative**\n\nBesides being resourceful, a good teacher draws students in: **participative**, not autocratic or dominating.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2013JUNR-Q42",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is the best method of teaching?",
+  "options": [
+   "Lecture method",
+   "Discussion method",
+   "Demonstration method",
+   "Question-Answer method"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Discussion method**\n\n**Discussion** makes learning two-way and active, and is generally rated the best general method.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2013JUNR-Q43",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Successful Communication in classroom teaching is",
+  "options": [
+   "Circular",
+   "Reciprocal",
+   "Directional",
+   "Influential"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Reciprocal**\n\nSuccessful classroom communication runs both ways between teacher and students: it is **reciprocal**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2013JUNR-Q44",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following types of evaluation assesses the learning progress to provide continuous feedback to both teachers and students during instruction?",
+  "options": [
+   "Placement evaluation",
+   "Formative evaluation",
+   "Diagnostic evaluation",
+   "Summative"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Formative evaluation**\n\n**Formative** evaluation, carried out during instruction.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2013JUNR-Q45",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is a scaled down teaching situation?",
+  "options": [
+   "Macro teaching",
+   "Team teaching",
+   "Cooperative teaching",
+   "Micro teaching"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Micro teaching**\n\n**Micro-teaching** shrinks class size, lesson length and skill focus so that trainee teachers can practise one skill at a time.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2013JUNR-Q46",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "CLASS stands for",
+  "options": [
+   "Complete Literacy and Studies in Schools",
+   "Computer Literates and Students in Schools",
+   "Computer Literacy and Studies in Schools",
+   "Centre for Literacy and Studies in Schools"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Computer Literacy and Studies in Schools**\n\n**Computer Literacy and Studies in Schools**, a 1984 project that brought computers into Indian schools.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Online, distance and ICT-based education"
+ },
+ {
+  "id": "P1-2013JUNR-Q47",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not a type of experimental method?",
+  "options": [
+   "Single group experiment",
+   "Residual group experiment",
+   "Parallel group experiment",
+   "Rational group experiment"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Residual group experiment**\n\nThe classical experimental designs are the **single-group**, **parallel-group** and **rotation-group** experiments. 'Rational group' here appears to stand for rotation group; '**residual group**' is not a design.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2013JUNR-Q48",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not a non-parametric test?",
+  "options": [
+   "t-test",
+   "Sign test",
+   "Chi-square test",
+   "Run test"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) t-test**\n\nThe **t-test** is parametric (it assumes normality). The sign, chi-square and run tests are non-parametric.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2013JUNR-Q49",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "assertion_reason",
+  "question_text": "Read the following statements – one labelled as Assertion (A) and the other as Reason (R). Find the correct answer from the codes given below:",
+  "assertion": "Qualitative research in India has a long way to go to reach international standards.",
+  "reason": "Because the funding agencies do not support qualitative research in academic institutions.",
+  "options": [
+   "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+   "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+   "(A) is true, but (R) is false.",
+   "Both (A) and (R) are false."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (A) is true, but (R) is false.**\n\nIt is widely held that qualitative research in India still has ground to make up (A). But the reason given is wrong: funding agencies such as the UGC and ICSSR do support qualitative research (R is false).",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2013JUNR-Q50",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Identify the correct sequence of research steps:",
+  "options": [
+   "Selection of topic, review of literature, data collection, interpretation of findings",
+   "Review of literature, selection of topic, data collection, interpretation of findings",
+   "Selection of topic, data collection, review of literature, interpretation of findings",
+   "Selection of topic, review of literature, interpretation of findings, data collection"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Selection of topic, review of literature, data collection, interpretation of findings**\n\nChoose the **topic**, **review the literature**, **collect data**, then **interpret** the findings.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Steps of research"
+ },
+ {
+  "id": "P1-2013JUNR-Q51",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Deconstruction is a popular method of research in",
+  "options": [
+   "Basic Science",
+   "Applied Science",
+   "Social Science",
+   "Literature"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Literature**\n\nDerrida's **deconstruction** is above all a method of reading texts, used widely in **literary** studies.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2013JUNR-Q52",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "With which one of the following techniques communality is associated?",
+  "options": [
+   "Univariate analysis",
+   "Factor analysis",
+   "Case studies",
+   "SWOT analysis"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Factor analysis**\n\n**Communality**, the share of a variable's variance explained by the common factors, is a term from **factor analysis**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics"
+ },
+ {
+  "id": "P1-2013JUNR-Q53",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The variable which impacts the relationship between an independent variable and a dependent variable is known as",
+  "options": [
+   "antecedent variable",
+   "precedent variable",
+   "predictor variable",
+   "control variable"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) control variable**\n\nA third variable that can affect the relationship between the independent and dependent variables is identified and held constant as a **control variable**. (Strictly, a variable that changes the relationship is a moderator, which is not among the options.)\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2013JUNR-Q54",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is a non-probability sampling method?",
+  "options": [
+   "Simple Random Sampling",
+   "Stratified Sampling",
+   "Cluster Sampling",
+   "Quota Sampling"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Quota Sampling**\n\n**Quota sampling** fills quotas by convenience or judgement; the other three use random selection.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2013JUNR-Q55",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "By the year 2022, the Climate Change Action Plan of Government of India aims at installing",
+  "options": [
+   "20,000 MW of wind power",
+   "25,000 MW of wind power",
+   "20,000 MW of solar power",
+   "10,000 MW of solar power"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 20,000 MW of solar power**\n\nThe National Solar Mission under the National Action Plan on Climate Change (2008) set **20,000 MW of grid solar power by 2022**. It was raised to 100 GW in 2015.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets"
+ },
+ {
+  "id": "P1-2013JUNR-Q56",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following biosphere reserves has UNESCO recognition?",
+  "options": [
+   "Manas",
+   "Kanchenjunga",
+   "Seshachalam Hills",
+   "Greater Nicobar"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Greater Nicobar**\n\n**Great Nicobar** joined UNESCO's World Network of Biosphere Reserves in 2013. At the time Manas was a World Heritage Site, not a UNESCO biosphere reserve; Kanchenjunga joined the network only in 2018, and Seshachalam is not in it.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2013JUNR-Q57",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which activity contributes to water pollution more than any other throughout world?",
+  "options": [
+   "Agriculture",
+   "Hydroelectric power generation",
+   "Industry",
+   "Urbanisation"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Agriculture**\n\nWorldwide, **agriculture** is the largest source of water pollution, through fertiliser and pesticide run-off and animal waste.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects"
+ },
+ {
+  "id": "P1-2013JUNR-Q58",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match List – I with List – II and find the correct answer from the codes given below:",
+  "lists": {
+   "list_i": {
+    "title": "List – I (Biosphere Reserve)",
+    "items": [
+     "Nilgiri",
+     "Manas",
+     "Similipal",
+     "Achankmar-Amarkantak"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List – II (Area of Location)",
+    "items": [
+     "Deccan Peninsula",
+     "Chhattisgarh",
+     "Eastern Himalaya",
+     "Western Ghat"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Codes:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-IV, B-III, C-I, D-II**\n\n**Nilgiri**: Western Ghats (IV). **Manas**: Eastern Himalaya (III). **Similipal**: Deccan Peninsula, in Odisha (I). **Achanakmar–Amarkantak**: Chhattisgarh and Madhya Pradesh (II).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2013JUNR-Q59",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "G5 are the five most important emerging economies of world. Which one of the following does not form part of G5?",
+  "options": [
+   "Mexico",
+   "Brazil",
+   "China",
+   "Korea"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Korea**\n\nThe G5 'outreach' group (from 2005) was **Brazil, China, India, Mexico and South Africa**. Korea was not in it.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2013JUNR-Q60",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "June",
+  "paper": "Paper I (re-conducted, 8 Sep 2013)",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2013, re-conducted on 8 September 2013, Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, re-conducted exam) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following nations has the maximum per capita emissions of carbon di-oxide?",
+  "options": [
+   "China",
+   "Japan",
+   "USA",
+   "India"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) USA**\n\nPer person, the **USA** emits far more CO₂ (about 16–17 t a year then) than Japan (about 9), China (about 7) or India (under 2).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements"
+ }
+]

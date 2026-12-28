@@ -41,6 +41,7 @@ Every answer, in Practice or Review, is logged with its question, macro unit, mi
 
 | Paper | Questions | Notes |
 |---|---|---|
+| UGC NET (CBSE) June 2013, Paper I, re-conducted on 8 September 2013 (booklet W-00) | 60 | Q37 and Q39 (passage items whose options fit loosely) are noted; Q4, Q7 and Q53 are flagged as uncertain. |
 | UGC NET (CBSE) December 2013, Paper I (booklet W-00) | 60 | Q25 (no option has *The Resourceful Earth*, 1984, before *Our Common Future*, 1987) and Q41 (a plain count gives 7, not offered) are flagged; Q9 is flagged as uncertain. |
 | UGC NET (CBSE) June 2014, Paper I (booklet J-00-14, set W) | 60 | Q17's Venn diagram is described in words. Q29's printed figures do not fit any option (flagged); Q1, Q4 and Q48 are flagged as uncertain. |
 | UGC NET (CBSE) December 2014, Paper I (booklet D-00-14, set W) | 60 | Q21's Venn diagram is described in words. |
@@ -80,7 +81,7 @@ Each question keeps the booklet's wording, numbering and labels (List I in Roman
 
 **Trend analysis.** The Trend Insight box has two parts.
 
-- **The frequency line is counted, not written.** It comes from the dated papers loaded, counted per subject. For Yoga these are currently January 2017 (Papers II and III), November 2017 (Papers II and III), July 2018, December 2018, June 2019, December 2019, June 2020 (held Nov 2020), June 2021 (held Nov 2021), June 2022 (held July 2022), December 2022, June 2023, December 2023, June 2024 (the cancelled paper and the September re-exam), December 2024 (held Jan 2025) and June 2025; for Paper 1, December 2013, June 2014, December 2014, June 2015, December 2015, July 2016 to December 2018 (three December 2018 sets), June 2019, December 2019, June 2020, June 2021 (held Nov 2021), June 2022, December 2022, June 2023, December 2023, June 2024 (the September re-exam), December 2024, June 2025, December 2025 (held January 2026) and June 2026.
+- **The frequency line is counted, not written.** It comes from the dated papers loaded, counted per subject. For Yoga these are currently January 2017 (Papers II and III), November 2017 (Papers II and III), July 2018, December 2018, June 2019, December 2019, June 2020 (held Nov 2020), June 2021 (held Nov 2021), June 2022 (held July 2022), December 2022, June 2023, December 2023, June 2024 (the cancelled paper and the September re-exam), December 2024 (held Jan 2025) and June 2025; for Paper 1, June 2013 (the 8 September re-conduct), December 2013, June 2014, December 2014, June 2015, December 2015, July 2016 to December 2018 (three December 2018 sets), June 2019, December 2019, June 2020, June 2021 (held Nov 2021), June 2022, December 2022, June 2023, December 2023, June 2024 (the September re-exam), December 2024, June 2025, December 2025 (held January 2026) and June 2026.
 - **The note is written.** It comes from `data/topics.json`: one note per micro-topic on how it is framed, what the examiner targets, the usual traps and a prep move. It makes no claims like "asked 7 times since 2019".
 
 As more papers go in, the following update automatically:
