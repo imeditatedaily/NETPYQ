@@ -39,10 +39,11 @@ Every answer, in Practice or Review, is logged with its question, macro unit, mi
 | UGC NET (NTA) December 2025 cycle, Yoga Paper 2 (held 2 Jan 2026, second shift), Q51–150 | 100 | Transcribed from the page images of **NTA's question paper**, English version, in question-ID order, both passages kept. Every answer follows **NTA's final answer key** for the shift (question IDs matched). All 100 questions are in. |
 | UGC NET (NTA) June 2026 cycle, Yoga Paper 2 (held 30 June 2026), Q51–150 | 100 | Transcribed from the page images of **NTA's question paper**, English version, in question-ID order, both passages kept. NTA's final key was not available: answers worked out from the texts and marked *unverified*. Q54, Q70, Q71, Q87, Q104, Q120 and Q141 are marked *provisional*. All 100 questions are in. |
 
-**Paper 1, CBSE 2015**, from the official question booklets on UGC's NET archive (ugcnetonline.in), English. No CBSE key could be reached, so every answer is worked out and marked *unverified*.
+**Paper 1, CBSE 2012–2015**, from the official question booklets on UGC's NET archive (ugcnetonline.in), English; the booklets' options (A)–(D) are numbered (1)–(4). No CBSE key could be reached, so every answer is worked out and marked *unverified*.
 
 | Paper | Questions | Notes |
 |---|---|---|
+| UGC NET (CBSE) December 2014, Paper I (booklet D-00-14, set W) | 60 | Q21's Venn diagram is described in words. |
 | UGC NET (CBSE) June 2015, Paper I (booklet J-00-15, series A) | 60 | Q40's comparison sign is garbled in the booklet and read as "≥". |
 | UGC NET (CBSE) December 2015, Paper I (booklet D-00-15, series P) | 60 | Q53 (renewable-energy target) is flagged as uncertain. |
 
@@ -79,7 +80,7 @@ Each question keeps the booklet's wording, numbering and labels (List I in Roman
 
 **Trend analysis.** The Trend Insight box has two parts.
 
-- **The frequency line is counted, not written.** It comes from the dated papers loaded, counted per subject. For Yoga these are currently January 2017 (Papers II and III), November 2017 (Papers II and III), July 2018, December 2018, June 2019, December 2019, June 2020 (held Nov 2020), June 2021 (held Nov 2021), June 2022 (held July 2022), December 2022, June 2023, December 2023, June 2024 (the cancelled paper and the September re-exam), December 2024 (held Jan 2025), June 2025, December 2025 (held Jan 2026) and June 2026; for Paper 1, June 2015, December 2015, July 2016 to December 2018 (three December 2018 sets), June 2019, December 2019, June 2020, June 2021 (held Nov 2021), June 2022, December 2022, June 2023, December 2023, June 2024 (the September re-exam), December 2024, June 2025, December 2025 (held January 2026) and June 2026.
+- **The frequency line is counted, not written.** It comes from the dated papers loaded, counted per subject. For Yoga these are currently January 2017 (Papers II and III), November 2017 (Papers II and III), July 2018, December 2018, June 2019, December 2019, June 2020 (held Nov 2020), June 2021 (held Nov 2021), June 2022 (held July 2022), December 2022, June 2023, December 2023, June 2024 (the cancelled paper and the September re-exam), December 2024 (held Jan 2025), June 2025, December 2025 (held Jan 2026) and June 2026; for Paper 1, December 2014, June 2015, December 2015, July 2016 to December 2018 (three December 2018 sets), June 2019, December 2019, June 2020, June 2021 (held Nov 2021), June 2022, December 2022, June 2023, December 2023, June 2024 (the September re-exam), December 2024, June 2025, December 2025 (held January 2026) and June 2026.
 - **The note is written.** It comes from `data/topics.json`: one note per micro-topic on how it is framed, what the examiner targets, the usual traps and a prep move. It makes no claims like "asked 7 times since 2019".
 
 As more papers go in, the following update automatically:
