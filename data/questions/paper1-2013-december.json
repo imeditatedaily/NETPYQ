@@ -1,0 +1,1749 @@
+[
+ {
+  "id": "P1-2013DEC-Q01",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which is the main objective of research?",
+  "options": [
+   "To review the literature",
+   "To summarize what is already known",
+   "To get an academic degree",
+   "To discover new facts or to make fresh interpretation of known facts"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) To discover new facts or to make fresh interpretation of known facts**\n\nResearch exists to **add to knowledge**: to discover new facts or reinterpret known ones. Reviewing the literature is a step in research, not its aim.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2013DEC-Q02",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Sampling error decreases with the",
+  "options": [
+   "decrease in sample size",
+   "increase in sample size",
+   "process of randomization",
+   "process of analysis"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) increase in sample size**\n\nSampling error shrinks as the **sample grows**; the standard error falls with the square root of n.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2013DEC-Q03",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The principles of fundamental research are used in",
+  "options": [
+   "action research",
+   "applied research",
+   "philosophical research",
+   "historical research"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) applied research**\n\n**Applied research** takes the principles found by fundamental research and puts them to work on practical problems.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2013DEC-Q04",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Users who use media for their own ends are identified as",
+  "options": [
+   "Passive audience",
+   "Active audience",
+   "Positive audience",
+   "Negative audience"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Active audience**\n\nIn the uses-and-gratifications view, people who choose media to meet their own needs are an **active audience**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013DEC-Q05",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Classroom communication can be described as",
+  "options": [
+   "Exploration",
+   "Institutionalisation",
+   "Unsignified narration",
+   "Discourse"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Discourse**\n\nClassroom communication is **discourse**: structured, two-way talk between teacher and students.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2013DEC-Q06",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Ideological codes shape our collective",
+  "options": [
+   "Productions",
+   "Perceptions",
+   "Consumptions",
+   "Creations"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Perceptions**\n\nIdeological codes are the shared frames of meaning in a culture. They shape how a community collectively **perceives** the world.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2013DEC-Q07",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In communication, myths have power, but are",
+  "options": [
+   "uncultural.",
+   "insignificant.",
+   "imprecise.",
+   "unpreferred."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) imprecise.**\n\nMyths carry strong cultural meaning, so they have power, but their meanings are loose and open to many readings: they are **imprecise**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2013DEC-Q08",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The first multi-lingual news agency of India was",
+  "options": [
+   "Samachar",
+   "API",
+   "Hindustan Samachar",
+   "Samachar Bharati"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Hindustan Samachar**\n\n**Hindustan Samachar** (1948), founded by S. S. Apte, was India's first multilingual news agency, filing in Indian languages. Samachar Bharati came later (1966).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013DEC-Q09",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Organisational communication can also be equated with",
+  "options": [
+   "intra-personal communication.",
+   "inter-personal communication.",
+   "group communication.",
+   "mass communication."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) group communication.**\n\nAn organisation is a structured group of people working together, so communication inside it is a form of **group communication**.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2013DEC-Q10",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If two propositions having the same subject and predicate terms are such that one is the denial of the other, the relationship between them is called",
+  "options": [
+   "Contradictory",
+   "Contrary",
+   "Sub-contrary",
+   "Sub-alternation"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Contradictory**\n\nWhen one proposition is the exact denial of the other, so that exactly one of them must be true, they are **contradictories** (A–O, E–I).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2013DEC-Q11",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Ananya and Krishna can speak and follow English. Bulbul can write and speak Hindi as Archana does. Archana talks with Ananya also in Bengali. Krishna can not follow Bengali. Bulbul talks with Ananya in Hindi. Who can speak and follow English, Hindi and Bengali?",
+  "options": [
+   "Archana",
+   "Bulbul",
+   "Ananya",
+   "Krishna"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Ananya**\n\n**Ananya** speaks English (with Krishna), Bengali (with Archana) and Hindi (with Bulbul). Nobody else is shown with all three.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2013DEC-Q12",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A stipulative definition may be said to be",
+  "options": [
+   "Always true",
+   "Always false",
+   "Sometimes true, sometimes false",
+   "Neither true nor false"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Neither true nor false**\n\nA stipulative definition *assigns* a meaning by choice; it does not report a fact, so it is **neither true nor false**, only more or less useful.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2013DEC-Q13",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "When the conclusion of an argument follows from its premise/premises conclusively, the argument is called",
+  "options": [
+   "Circular argument",
+   "Inductive argument",
+   "Deductive argument",
+   "Analogical argument"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Deductive argument**\n\nA conclusion that follows with necessity marks a (valid) **deductive** argument.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2013DEC-Q14",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Saturn and Mars are planets like the earth. They borrow light from the Sun and moves around the Sun as the Earth does. So those planets are inhabited by various orders of creatures as the earth is.\n\nWhat type of argument is contained in the above passage?",
+  "options": [
+   "Deductive",
+   "Astrological",
+   "Analogical",
+   "Mathematical"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Analogical**\n\nFrom likenesses with the Earth it infers a further likeness (life): an **argument from analogy**, a weak one, as it happens.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2013DEC-Q15",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Given below are two premises. Four conclusions are drawn from those two premises in four codes. Select the code that states the conclusion validly drawn.\n\nPremises: (i) All saints are religious. (major) (ii) Some honest persons are saints. (minor)",
+  "options": [
+   "All saints are honest.",
+   "Some saints are honest.",
+   "Some honest persons are religious.",
+   "All religious persons are honest."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Some honest persons are religious.**\n\nAll M are P; some S are M; therefore **some S are P**: 'Some honest persons are religious' (the valid mood AII, Darii). 'Some saints are honest' is true too, but only as the converse of the minor premise, not as the syllogism's conclusion.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Syllogisms"
+ },
+ {
+  "id": "P1-2013DEC-Q16",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Find out the region that contributed around 20 percent of the total foreign tourist arrivals in India in 2009.",
+  "passage": "The following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.",
+  "table": {
+   "title": "Foreign tourist arrivals in India by region",
+   "columns": [
+    "Region",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "rows": [
+    [
+     "Western Europe",
+     "1686083",
+     "1799525",
+     "1610086"
+    ],
+    [
+     "North America",
+     "1007276",
+     "1027297",
+     "1024469"
+    ],
+    [
+     "South Asia",
+     "982428",
+     "1051846",
+     "982633"
+    ],
+    [
+     "South East Asia",
+     "303475",
+     "332925",
+     "348495"
+    ],
+    [
+     "East Asia",
+     "352037",
+     "355230",
+     "318292"
+    ],
+    [
+     "West Asia",
+     "171661",
+     "215542",
+     "201110"
+    ]
+   ]
+  },
+  "options": [
+   "Western Europe",
+   "North America",
+   "South Asia",
+   "South East Asia"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) South Asia**\n\nThe 2009 total is 4,485,085. **South Asia** had 982,633, about **21.9%**, the closest to 20%. North America had 22.8% and Western Europe 35.9%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013DEC-Q17",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following regions has recorded the highest negative growth rate of foreign tourist arrivals in India in 2009?",
+  "passage": "The following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.",
+  "table": {
+   "title": "Foreign tourist arrivals in India by region",
+   "columns": [
+    "Region",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "rows": [
+    [
+     "Western Europe",
+     "1686083",
+     "1799525",
+     "1610086"
+    ],
+    [
+     "North America",
+     "1007276",
+     "1027297",
+     "1024469"
+    ],
+    [
+     "South Asia",
+     "982428",
+     "1051846",
+     "982633"
+    ],
+    [
+     "South East Asia",
+     "303475",
+     "332925",
+     "348495"
+    ],
+    [
+     "East Asia",
+     "352037",
+     "355230",
+     "318292"
+    ],
+    [
+     "West Asia",
+     "171661",
+     "215542",
+     "201110"
+    ]
+   ]
+  },
+  "options": [
+   "Western Europe",
+   "North America",
+   "South Asia",
+   "West Asia"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Western Europe**\n\n2008 → 2009: **Western Europe −10.5%**, West Asia −6.7%, South Asia −6.6%, North America −0.3%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013DEC-Q18",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Find out the region that has been showing declining trend in terms of share of foreign tourist arrivals in India in 2008 and 2009.",
+  "passage": "The following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.",
+  "table": {
+   "title": "Foreign tourist arrivals in India by region",
+   "columns": [
+    "Region",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "rows": [
+    [
+     "Western Europe",
+     "1686083",
+     "1799525",
+     "1610086"
+    ],
+    [
+     "North America",
+     "1007276",
+     "1027297",
+     "1024469"
+    ],
+    [
+     "South Asia",
+     "982428",
+     "1051846",
+     "982633"
+    ],
+    [
+     "South East Asia",
+     "303475",
+     "332925",
+     "348495"
+    ],
+    [
+     "East Asia",
+     "352037",
+     "355230",
+     "318292"
+    ],
+    [
+     "West Asia",
+     "171661",
+     "215542",
+     "201110"
+    ]
+   ]
+  },
+  "options": [
+   "Western Europe",
+   "South East Asia",
+   "East Asia",
+   "West Asia"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) East Asia**\n\n**East Asia**'s share fell both years: 7.8% (2007) → 7.4% (2008) → 7.1% (2009). Western Europe's share rose in 2008, South East Asia's rose both years, and West Asia's rose in 2008.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013DEC-Q19",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Identify the region that has shown hyper growth rate of foreign tourist arrivals than the growth rate of the total FTAs in India in 2008.",
+  "passage": "The following table provides details about the Foreign Tourist Arrivals (FTAs) in India from different regions of the world in different years. Study the table carefully and answer questions from 16 to 19 based on this table.",
+  "table": {
+   "title": "Foreign tourist arrivals in India by region",
+   "columns": [
+    "Region",
+    "2007",
+    "2008",
+    "2009"
+   ],
+   "rows": [
+    [
+     "Western Europe",
+     "1686083",
+     "1799525",
+     "1610086"
+    ],
+    [
+     "North America",
+     "1007276",
+     "1027297",
+     "1024469"
+    ],
+    [
+     "South Asia",
+     "982428",
+     "1051846",
+     "982633"
+    ],
+    [
+     "South East Asia",
+     "303475",
+     "332925",
+     "348495"
+    ],
+    [
+     "East Asia",
+     "352037",
+     "355230",
+     "318292"
+    ],
+    [
+     "West Asia",
+     "171661",
+     "215542",
+     "201110"
+    ]
+   ]
+  },
+  "options": [
+   "Western Europe",
+   "North America",
+   "South Asia",
+   "East Asia"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) South Asia**\n\nTotal arrivals grew 6.2% in 2008. Of the options, **South Asia** grew fastest (+7.1%), ahead of Western Europe (+6.7%). North America (+2.0%) and East Asia (+0.9%) lagged behind the total.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2013DEC-Q20",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The post-industrial society is designated as",
+  "options": [
+   "Information society",
+   "Technology society",
+   "Mediated society",
+   "Non-agricultural society"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Information society**\n\nDaniel Bell's post-industrial society, built on knowledge and services, is usually called the **information society**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2013DEC-Q21",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The initial efforts for internet based communication was for",
+  "options": [
+   "Commercial communication",
+   "Military purposes",
+   "Personal interaction",
+   "Political campaigns"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Military purposes**\n\nThe internet began as ARPANET (1969), funded by the US Defense Department for **military** research networks.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2013DEC-Q22",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Internal communication within institutions is done through",
+  "options": [
+   "LAN",
+   "WAN",
+   "EBB",
+   "MMS"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) LAN**\n\nA **local area network** links the computers within a building or campus.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2013DEC-Q23",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Virtual reality provides",
+  "options": [
+   "Sharp pictures",
+   "Individual audio",
+   "Participatory experience",
+   "Preview of new films"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Participatory experience**\n\nVirtual reality immerses the user in a simulated world they can act in: a **participatory experience**.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2013DEC-Q24",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The first virtual university of India came up in",
+  "options": [
+   "Andhra Pradesh",
+   "Maharashtra",
+   "Uttar Pradesh",
+   "Tamil Nadu"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Tamil Nadu**\n\nThe **Tamil Nadu Virtual University** (2001–02) is counted as India's first virtual university.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Online, distance and ICT-based education"
+ },
+ {
+  "id": "P1-2013DEC-Q25",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Arrange the following books in chronological order in which they appeared. Use the code given below:",
+  "items": [
+   "Limits to Growth",
+   "Silent Spring",
+   "Our Common Future",
+   "Resourceful Earth"
+  ],
+  "item_style": "roman",
+  "prompt": "Codes:",
+  "options": [
+   "(i), (iii), (iv), (ii)",
+   "(ii), (iii), (i), (iv)",
+   "(ii), (i), (iii), (iv)",
+   "(i), (ii), (iii), (iv)"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) (ii), (i), (iii), (iv)**\n\n*Silent Spring* (Rachel Carson, 1962) came first, then *The Limits to Growth* (Club of Rome, 1972). Option (3) is the only one that starts correctly.\n\n**Strictly, no option is right**: *The Resourceful Earth* (Simon and Kahn, 1984) appeared before *Our Common Future* (the Brundtland Report, 1987). Option (3), which puts *Our Common Future* third, is the intended answer.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2013DEC-Q26",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following continents is at a greater risk of desertification?",
+  "options": [
+   "Africa",
+   "Asia",
+   "South America",
+   "North America"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Africa**\n\n**Africa**, where about two-thirds of the land is desert or drylands, is the continent most at risk, especially the Sahel.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2013DEC-Q27",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Women are closer to nature than men.\" What kind of perspective is this?",
+  "options": [
+   "Realist",
+   "Essentialist",
+   "Feminist",
+   "Deep ecology"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Essentialist**\n\nTreating women as *by nature* closer to nature assumes a fixed female essence: an **essentialist** view, found in some ecofeminist writing and criticised by other feminists.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2013DEC-Q28",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not a matter of global concern in the removal of tropical forests?",
+  "options": [
+   "Their ability to absorb the chemicals that contribute to depletion of ozone layer.",
+   "Their role in maintaining the oxygen and carbon balance of the earth.",
+   "Their ability to regulate surface and air temperatures, moisture content and reflectivity.",
+   "Their contribution to the biological diversity of the planet."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Their ability to absorb the chemicals that contribute to depletion of ozone layer.**\n\nForests do not soak up ozone-depleting chemicals such as CFCs, so (1) is not a real concern. Their roles in the carbon and oxygen balance, in regulating climate and in biodiversity are.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2013DEC-Q29",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The most comprehensive approach to address the problems of man-environment interaction is one of the following:",
+  "options": [
+   "Natural Resource Conservation Approach",
+   "Urban-industrial Growth Oriented Approach",
+   "Rural-agricultural Growth Oriented Approach",
+   "Watershed Development Approach"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Watershed Development Approach**\n\n**Watershed development** treats land, water, vegetation and the people living in a catchment as one system. It is the most integrated of the four.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2013DEC-Q30",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The major source of the pollutant gas, carbon mono-oxide (CO), in urban areas is",
+  "options": [
+   "Thermal power sector",
+   "Transport sector",
+   "Industrial sector",
+   "Domestic sector"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Transport sector**\n\nIn cities, CO comes mostly from incomplete combustion in **vehicle engines**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects"
+ },
+ {
+  "id": "P1-2013DEC-Q31",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In a fuel cell driven vehicle, the energy is obtained from the combustion of",
+  "options": [
+   "Methane",
+   "Hydrogen",
+   "LPG",
+   "CNG"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Hydrogen**\n\nA fuel cell combines **hydrogen** with oxygen to make electricity and water. Strictly this is electrochemical, not combustion, but hydrogen is the fuel.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets"
+ },
+ {
+  "id": "P1-2013DEC-Q32",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following Councils has been disbanded in 2013?",
+  "options": [
+   "Distance Education Council (DEC)",
+   "National Council for Teacher Education (NCTE)",
+   "National Council of Educational Research and Training (NCERT)",
+   "National Assessment and Accreditation Council (NAAC)"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Distance Education Council (DEC)**\n\nThe **Distance Education Council** (under IGNOU) was dissolved in 2013, and the regulation of distance education passed to the UGC.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Regulators, accreditation and quality assurance"
+ },
+ {
+  "id": "P1-2013DEC-Q33",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct about the National Assessment and Accreditation Council?",
+  "items": [
+   "It is an autonomous institution.",
+   "It is tasked with the responsibility of assessing and accrediting institutions of higher education.",
+   "It is located in Delhi.",
+   "It has regional offices."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1 and 3",
+   "1 and 2",
+   "1, 2 and 4",
+   "2, 3 and 4"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 1 and 2**\n\nNAAC is an **autonomous** body (1), set up by the UGC in 1994, that **assesses and accredits** higher-education institutions (2). It is based in **Bengaluru**, not Delhi (3 is false), and it does not work through regional offices (4).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Regulators, accreditation and quality assurance"
+ },
+ {
+  "id": "P1-2013DEC-Q34",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The power of the Supreme Court of India to decide disputes between two or more States falls under its",
+  "options": [
+   "Advisory Jurisdiction",
+   "Appellate Jurisdiction",
+   "Original Jurisdiction",
+   "Writ Jurisdiction"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Original Jurisdiction**\n\nDisputes between the Centre and states, or between states, come straight to the Supreme Court under its **original jurisdiction** (Article 131).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013DEC-Q35",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct?",
+  "items": [
+   "There are seven Union Territories in India.",
+   "Two Union Territories have Legislative Assemblies",
+   "One Union Territory has a High Court.",
+   "One Union Territory is the capital of two States."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1 and 3 only",
+   "2 and 4 only",
+   "2, 3 and 4 only",
+   "1, 2, 3 and 4"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 1, 2, 3 and 4**\n\nIn 2013 all four held: there were **seven** Union Territories; **Delhi and Puducherry** had legislative assemblies; **Delhi** had its own High Court; and **Chandigarh** was the capital of both Punjab and Haryana. (The count has changed since, with Jammu & Kashmir and Ladakh in 2019 and the merger of the two western UTs in 2020.)",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013DEC-Q36",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are correct about the Central Information Commission?",
+  "items": [
+   "The Central Information Commission is a statutory body.",
+   "The Chief Information Commissioner and other Information Commissioners are appointed by the President of India.",
+   "The Commission can impose a penalty upto a maximum of ₹25,000/-",
+   "It can punish an errant officer."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1 and 2 only",
+   "1, 2 and 4",
+   "1, 2 and 3",
+   "2, 3 and 4"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 1, 2 and 3**\n\nThe CIC is a **statutory** body under the RTI Act (1). Its members are **appointed by the President** (2), and it can fine an information officer up to **₹25,000** (3). It cannot itself punish an officer; it can only recommend disciplinary action (4 is false).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013DEC-Q37",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Who among the following conducted the CNN-IBN – The Hindu 2013 Election Tracker Survey across 267 constituencies in 18 States?",
+  "options": [
+   "The Centre for the Study of Developing Societies (CSDS)",
+   "The Association for Democratic Reforms (ADR)",
+   "CNN and IBN",
+   "CNN, IBN and The Hindu"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) The Centre for the Study of Developing Societies (CSDS)**\n\nThe survey was carried out by the **CSDS** (Lokniti) for the media partners.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2013DEC-Q38",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In certain code TEACHER is written as VGCEJGT. The code of CHILDREN will be",
+  "options": [
+   "EKNJFTGP",
+   "EJKNFTGP",
+   "KNJFGTP",
+   "None of these"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) EJKNFTGP**\n\nEach letter moves **two places forward** (T→V, E→G, A→C…). CHILDREN → C→E, H→J, I→K, L→N, D→F, R→T, E→G, N→P = **EJKNFTGP**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding"
+ },
+ {
+  "id": "P1-2013DEC-Q39",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A person has to buy both apples and mangoes. The cost of one apple is ₹7/- whereas that of a mango is ₹5/-. If the person has ₹38, the number of apples he can buy is",
+  "options": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 4**\n\nSpending all ₹38 with at least one of each: 7a + 5m = 38. Only a = 4 works (28 + 10, so two mangoes). With 1, 2 or 3 apples the remainder (31, 24, 17) is not a multiple of 5.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2013DEC-Q40",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A man pointing to a lady said, \"The son of her only brother is the brother of my wife\". The lady is related to the man as",
+  "options": [
+   "Mother's sister",
+   "Grand mother",
+   "Mother-in-law",
+   "Sister of Father-in-law"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Sister of Father-in-law**\n\nHer brother's son is the man's wife's brother, so her brother is his wife's father, the man's father-in-law. The lady is the **sister of his father-in-law**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Blood relations"
+ },
+ {
+  "id": "P1-2013DEC-Q41",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In this series\n\n6, 4, 1, 2, 2, 8, 7, 4, 2, 1, 5, 3, 8, 6, 2, 2, 7, 1, 4, 1, 3, 5, 8, 6,\n\nhow many pairs of successive numbers have a difference of 2 each?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "8"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 5**\n\n**The options do not fit a plain count.** Every neighbouring pair that differs by 2 gives 7: 6–4, 4–2, 5–3, 8–6, 1–3, 3–5 and 8–6 again. The options seem to count only the pairs where the number **drops** by 2 (6→4, 4→2, 5→3, 8→6, 8→6), which gives **5**, option (2). Treat this item with caution.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2013DEC-Q42",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The mean marks obtained by a class of 40 students is 65. The mean marks of half of the students is found to be 45. The mean marks of the remaining students is",
+  "options": [
+   "85",
+   "60",
+   "70",
+   "65"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 85**\n\nTotal = 40 × 65 = 2600. Twenty students account for 20 × 45 = 900, so the other twenty have 1700, a mean of **85**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2013DEC-Q43",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Anil is twice as old as Sunita. Three years ago, he was three times as old as Sunita. The present age of Anil is",
+  "options": [
+   "6 years",
+   "8 years",
+   "12 years",
+   "16 years"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 12 years**\n\nA = 2S and A − 3 = 3(S − 3), so 2S − 3 = 3S − 9 and S = 6. Anil is **12**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2013DEC-Q44",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is a social network?",
+  "options": [
+   "amazon.com",
+   "eBay",
+   "gmail.com",
+   "Twitter"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Twitter**\n\n**Twitter** is a social network. Amazon and eBay are shopping sites and Gmail is e-mail.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2013DEC-Q45",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The population information is called parameter while the corresponding sample information is known as",
+  "options": [
+   "Universe",
+   "Inference",
+   "Sampling design",
+   "Statistics"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Statistics**\n\nA value describing the population is a parameter; the corresponding value computed from a sample is a **statistic**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics"
+ },
+ {
+  "id": "P1-2013DEC-Q46",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The outlook for conservation heritage changed",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "options": [
+   "after the establishment of the International Centre for the Study of the Preservation and Restoration of Cultural Property.",
+   "after training the specialists in the field.",
+   "after extending UNESCO's assistance to the educational institutions.",
+   "after ASI's measures to protect the monuments."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) after the establishment of the International Centre for the Study of the Preservation and Restoration of Cultural Property.**\n\n'Heritage conservation practices improved worldwide **after ICCROM was established**' in 1959.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q47",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The inter-government organization was appreciated because of",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "options": [
+   "increasing number of members to 126.",
+   "imparting training to professionals and sharing technical expertise.",
+   "consistent investment in conservation.",
+   "its proactive role in renovation and restoration."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) imparting training to professionals and sharing technical expertise.**\n\nIt 'has done a commendable job by **training more than 4,000 professionals**, providing practice standards, and **sharing technical expertise**'.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q48",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Indian conservation movement will be successful if there would be",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "options": [
+   "Financial support from the Government of India.",
+   "Non-governmental organisations role and participation in the conservation movement.",
+   "consistent investment, rigorous attention, and dedicated research and dissemination of awareness for conservation.",
+   "Archaeological Survey of India's meaningful assistance."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) consistent investment, rigorous attention, and dedicated research and dissemination of awareness for conservation.**\n\nThe lessons to imbibe are '**consistent investment, rigorous attention, and dedicated research and dissemination**'.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q49",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "As per the surveys of historical monuments in India, there is very small number of protected monuments. As per given the total number of monuments and enlisted number of protected monuments, percentage comes to",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "options": [
+   "10 percent",
+   "11 percent",
+   "12 percent",
+   "13 percent"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 10 percent**\n\n6,600 protected monuments plus over 60,000 unprotected structures make about 66,600 in all, and 6,600 ÷ 66,600 ≈ **10%**. (Dividing 6,600 by 60,000 alone gives 11%, but that leaves the protected monuments out of the total.)",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q50",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "What should India learn from Europe to conserve our cultural heritage?",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "items": [
+   "There should be significant budget provision to conserve our cultural heritage.",
+   "Establish dedicated labs and training institutions.",
+   "Force the government to provide sufficient funds.",
+   "Conservation should be made part of mainstream research and engineering institutes."
+  ],
+  "item_style": "roman",
+  "prompt": "Choose correct answer from the codes given below:",
+  "options": [
+   "(i), (ii), (iii), (iv)",
+   "(i), (ii), (iv)",
+   "(i), (ii)",
+   "(i), (iii), (iv)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) (i), (ii), (iv)**\n\nThe passage holds up **significant budget provision** (Italy) and making conservation part of **mainstream research and engineering institutes** ('as has been done in Europe') as the lessons. It also counts dedicated research among the positive lessons, which is how (ii) gets in. Nothing is said about *forcing* the government (iii), so option (2) is the best fit.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q51",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "INTACH is known for its contribution for conservation of our cultural heritage. The full form of INTACH is",
+  "passage": "Read the following passage carefully and answer questions 46 to 51:\n\nHeritage conservation practices improved worldwide after the International Centre for the Study of the Preservation and Restoration of Cultural Property (ICCROM) was established with UNESCO's assistance in 1959. The inter-governmental organisation with 126 member states has done a commendable job by training more than 4,000 professionals, providing practice standards, and sharing technical expertise. In this golden jubilee year, as we acknowledge its key role in global conservation, an assessment of international practices would be meaningful to the Indian conservation movement. Consistent investment, rigorous attention, and dedicated research and dissemination are some of the positive lessons to imbibe. Countries such as Italy have demonstrated that prioritising heritage with significant budget provision pays. On the other hand, India, which is no less endowed in terms of cultural capital, has a long way to go. Surveys indicate that in addition to the 6,600 protected monuments, there are over 60,000 equally valuable heritage structures that await attention. Besides the small group in the service of Archaeological Survey of India, there are only about 150 trained conservation professionals. In order to overcome this severe shortage the emphasis has been on setting up dedicated labs and training institutions. It would make much better sense for conservation to be made part of mainstream research and engineering institutes, as has been done in Europe.\n\nIncreasing funding and building institutions are the relatively easy part. The real challenge is to redefine international approaches to address local contexts. Conservation cannot limit itself to enhancing the art-historical value of the heritage structures, which international charters perhaps overemphasise. The effort has to be broad-based: It must also serve as a means to improving the quality of life in the area where the heritage structures are located. The first task therefore is to integrate conservation efforts with sound development plans that take care of people living in the heritage vicinity. Unlike in western countries, many traditional building crafts survive in India, and conservation practices offer an avenue to support them. This has been acknowledged by the Indian National Trust for Art and Cultural Heritage charter for conservation but is yet to receive substantial state support. More strength for heritage conservation can be mobilised by aligning it with the green building movement. Heritage structures are essentially eco-friendly and conservation could become a vital part of the sustainable building practices campaign in future.",
+  "options": [
+   "International Trust for Art and Cultural Heritage.",
+   "Intra-national Trust for Art and Cultural Heritage",
+   "Integrated Trust for Art and Cultural Heritage",
+   "Indian National Trust for Art and Cultural Heritage"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Indian National Trust for Art and Cultural Heritage**\n\nThe passage itself names it: the **Indian National Trust for Art and Cultural Heritage**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2013DEC-Q52",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "While delivering lecture if there is some disturbance in the class, a teacher should",
+  "options": [
+   "keep quiet for a while and then continue.",
+   "punish those causing disturbance.",
+   "motivate to teach those causing disturbance.",
+   "not bother of what is happening in the class."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) keep quiet for a while and then continue.**\n\nA short pause is usually enough to draw attention back without confrontation; then the teacher **continues**. Punishment escalates the problem and ignoring it lets it grow.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2013DEC-Q53",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Effective teaching is a function of",
+  "options": [
+   "Teacher's satisfaction.",
+   "Teacher's honesty and commitment.",
+   "Teacher's making students learn and understand.",
+   "Teacher's liking for professional excellence."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Teacher's making students learn and understand.**\n\nTeaching is judged by its result: it is effective when the teacher **makes students learn and understand**.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2013DEC-Q54",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The most appropriate meaning of learning is",
+  "options": [
+   "Acquisition of skills",
+   "Modification of behaviour",
+   "Personal adjustment",
+   "Inculcation of knowledge"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Modification of behaviour**\n\nLearning is classically defined as a relatively lasting **modification of behaviour** through experience; skills and knowledge are parts of it.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Educational thinkers and learning theories"
+ },
+ {
+  "id": "P1-2013DEC-Q55",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Arrange the following teaching process in order:",
+  "items": [
+   "Relate the present knowledge with previous one",
+   "Evaluation",
+   "Reteaching",
+   "Formulating instructional objectives",
+   "Presentation of instructional materials"
+  ],
+  "item_style": "roman",
+  "prompt": "Codes:",
+  "options": [
+   "(i), (ii), (iii), (iv), (v)",
+   "(ii), (i), (iii), (iv), (v)",
+   "(v), (iv), (iii), (i), (ii)",
+   "(iv), (i), (v), (ii), (iii)"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (iv), (i), (v), (ii), (iii)**\n\nFirst **formulate the objectives** (iv), then **link to previous knowledge** (i), **present the material** (v), **evaluate** (ii), and **reteach** (iii) where evaluation shows gaps.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2013DEC-Q56",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "CIET stands for",
+  "options": [
+   "Centre for Integrated Education and Technology",
+   "Central Institute for Engineering and Technology",
+   "Central Institute for Education Technology",
+   "Centre for Integrated Evaluation Techniques."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Central Institute for Education Technology**\n\nThe **Central Institute of Educational Technology**, a unit of NCERT.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Online, distance and ICT-based education"
+ },
+ {
+  "id": "P1-2013DEC-Q57",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Teacher's role at higher education level is to",
+  "options": [
+   "provide information to students.",
+   "promote self learning in students.",
+   "encourage healthy competition among students.",
+   "help students to solve their problems."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) promote self learning in students.**\n\nAt the higher-education level the teacher's main role is to make students independent learners: to **promote self-learning**.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Objectives of teaching and higher education"
+ },
+ {
+  "id": "P1-2013DEC-Q58",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The Verstehen School of Understanding was popularised by",
+  "options": [
+   "German Social Scientists",
+   "American Philosophers",
+   "British Academicians",
+   "Italian Political Analysts"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) German Social Scientists**\n\n*Verstehen* (interpretive understanding) comes from **German** thinkers: Dilthey, and above all Max Weber.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2013DEC-Q59",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The sequential operations in scientific research are",
+  "options": [
+   "Co-variation, Elimination of Spurious Relations, Generalisation, Theorisation",
+   "Generalisation, Co-variation, Theorisation, Elimination of Spurious Relations",
+   "Theorisation, Generalisation, Elimination of Spurious Relations, Co-variation",
+   "Elimination of Spurious Relations, Theorisation, Generalisation, Co-variation"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Co-variation, Elimination of Spurious Relations, Generalisation, Theorisation**\n\nScientific inquiry first finds that variables **co-vary**, then **rules out spurious** explanations, then **generalises** the relation, and finally builds **theory**.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Steps of research"
+ },
+ {
+  "id": "P1-2013DEC-Q60",
+  "subject": "paper1",
+  "exam_year": 2013,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2013 (held 29 December 2013), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code W-00, December 2013) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In sampling, the lottery method is used for",
+  "options": [
+   "Interpretation",
+   "Theorisation",
+   "Conceptualisation",
+   "Randomisation"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Randomisation**\n\nDrawing lots gives every unit an equal chance of selection: **randomisation**, as in simple random sampling.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ }
+]
