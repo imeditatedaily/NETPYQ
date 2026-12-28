@@ -1,0 +1,2111 @@
+[
+ {
+  "id": "P1-2012DEC-Q01",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The English word 'Communication' is derived from the words",
+  "options": [
+   "Communis and Communicare",
+   "Communist and Commune",
+   "Communism and Communalism",
+   "Communion and Common sense"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Communis and Communicare**\n\nFrom Latin *communis* (common) and *communicare* (to share, to make common).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication"
+ },
+ {
+  "id": "P1-2012DEC-Q02",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Chinese Cultural Revolution leader Mao Zedong used a type of communication to talk to the masses is known as",
+  "options": [
+   "Mass line communication",
+   "Group communication",
+   "Participatory communication",
+   "Dialogue communication"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Mass line communication**\n\nMao's '**mass line**': ideas gathered 'from the masses', systematised by the party, and taken back 'to the masses'.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2012DEC-Q03",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Conversing with the spirits and ancestors is termed as",
+  "options": [
+   "Transpersonal communication",
+   "Intrapersonal communication",
+   "Interpersonal communication",
+   "Face-to-face communication"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Transpersonal communication**\n\nCommunication that goes beyond the self to the spiritual (with spirits, ancestors or the divine) is called **transpersonal**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2012DEC-Q04",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The largest circulated daily newspaper among the following is",
+  "options": [
+   "The Times of India",
+   "The Indian Express",
+   "The Hindu",
+   "The Deccan Herald"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) The Times of India**\n\n**The Times of India** has the largest circulation of any English daily in India.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2012DEC-Q05",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The pioneer of the silent feature film in India was",
+  "options": [
+   "K.A. Abbas",
+   "Satyajit Ray",
+   "B.R. Chopra",
+   "Dada Sahib Phalke"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Dada Sahib Phalke**\n\n**Dadasaheb Phalke** made *Raja Harishchandra* (1913), India's first full-length silent feature film.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2012DEC-Q06",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Classroom communication of a teacher rests on the principle of",
+  "options": [
+   "Infotainment",
+   "Edutainment",
+   "Entertainment",
+   "Power equation"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Edutainment**\n\nClassroom communication should teach while holding interest: **edutainment**.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2012DEC-Q07",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The missing number in the series:\n\n0, 6, 24, 60, 120, ?, 336\n\nis",
+  "options": [
+   "240",
+   "220",
+   "280",
+   "210"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 210**\n\nEach term is n³ − n: 0, 6, 24, 60, 120, then 6³ − 6 = **210**, and 7³ − 7 = 336 checks.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2012DEC-Q08",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A group of 7 members having a majority of boys is to be formed out of 6 boys and 4 girls. The number of ways the group can be formed is",
+  "options": [
+   "80",
+   "100",
+   "90",
+   "110"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 100**\n\nA majority of boys means at least 4 boys. 4 boys + 3 girls: C(6,4)·C(4,3) = 15 × 4 = 60. 5 boys + 2 girls: 6 × 6 = 36. 6 boys + 1 girl: 1 × 4 = 4. Total **100**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2012DEC-Q09",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The number of observations in a group is 40. The average of the first 10 members is 4.5 and the average of the remaining 30 members is 3.5. The average of the whole group is",
+  "options": [
+   "4",
+   "15/2",
+   "15/4",
+   "6"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 15/4**\n\n(10 × 4.5 + 30 × 3.5) ÷ 40 = (45 + 105) ÷ 40 = 150 ÷ 40 = **15/4** (3.75).",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2012DEC-Q10",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If MOHAN is represented by the code KMFYL, then COUNT will be represented by",
+  "options": [
+   "AMSLR",
+   "MSLAR",
+   "MASRL",
+   "SAMLR"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) AMSLR**\n\nEach letter moves **two places back** (M→K, O→M, H→F, A→Y, N→L). COUNT → **AMSLR**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding"
+ },
+ {
+  "id": "P1-2012DEC-Q11",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The sum of the ages of two persons A and B is 50. 5 years ago, the ratio of their ages was 5/3. The present age of A and B are",
+  "options": [
+   "30, 20",
+   "35, 15",
+   "38, 12",
+   "40, 10"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 30, 20**\n\n(A − 5) : (B − 5) = 5 : 3 with A + B = 50. Then 3(45 − B) = 5(B − 5), so 135 − 3B = 5B − 25 and B = 20, A = **30**. Check: 25 : 15 = 5 : 3.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2012DEC-Q12",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Let a means minus (–), b means multiplied by (×), C means divided by (÷) and D means plus (+). The value of\n\n90 D 9 a 29 C 10 b 2\n\nis",
+  "options": [
+   "8",
+   "10",
+   "12",
+   "14"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 14**\n\nSubstituting gives 90 + 9 − 29 ÷ 10 × 2. **Strictly by the order of operations this is 93.2, which is not an option.** The options assume working **left to right**: 90 + 9 = 99, − 29 = 70, ÷ 10 = 7, × 2 = **14**, the intended answer.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2012DEC-Q13",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Consider the Assertion–I and Assertion–II and select the right code given below:\n\nAssertion–I: Even Bank-lockers are not safe. Thieves can break them and take away your wealth. But thieves can not go to heaven. So you should keep your wealth in heaven.\n\nAssertion–II: The difference of skin-colour of beings is because of the distance from the sun and not because of some permanent traits. Skin-colour is the result of body's reaction to the sun and its rays.",
+  "options": [
+   "Both the assertions-I and II are forms of argument.",
+   "The assertion-I is an argument but the assertion-II is not.",
+   "The assertion-II is an argument but the assertion-I is not.",
+   "Both the assertions are explanations of facts."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) The assertion-I is an argument but the assertion-II is not.**\n\nAssertion I gives reasons for a conclusion ('so you should keep your wealth in heaven'): an **argument**. Assertion II tells why an accepted fact (differences in skin colour) occurs: an **explanation**, not an argument.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2012DEC-Q14",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "By which of the following proposition, the proposition 'some men are not honest' is contradicted?",
+  "options": [
+   "All men are honest.",
+   "Some men are honest.",
+   "No men are honest.",
+   "All of the above."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) All men are honest.**\n\nThe contradictory of an O proposition is the A proposition: **All men are honest**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2012DEC-Q15",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A stipulative definition is",
+  "options": [
+   "always true",
+   "always false",
+   "sometimes true sometimes false",
+   "neither true nor false"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) neither true nor false**\n\nIt assigns a meaning by choice, so it is **neither true nor false**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2012DEC-Q16",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Choose the appropriate alternative given in the codes to replace the question mark.\n\nExaminer – Examinee, Pleader – Client, Preceptor – ?",
+  "options": [
+   "Customer",
+   "Path-finder",
+   "Perceiver",
+   "Disciple"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Disciple**\n\nEach pairs a person with the one they serve or teach: the preceptor's counterpart is the **disciple**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument"
+ },
+ {
+  "id": "P1-2012DEC-Q17",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "If the statement 'most of the students are obedient' is taken to be true, which one of the following pair of statements can be claimed to be true?",
+  "items": [
+   "All obedient persons are students.",
+   "All students are obedient.",
+   "Some students are obedient.",
+   "Some students are not disobedient."
+  ],
+  "item_style": "roman",
+  "prompt": "Codes:",
+  "options": [
+   "I & II",
+   "II & III",
+   "III & IV",
+   "II & IV"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) III & IV**\n\n'Most' guarantees '**Some students are obedient**' (III), and its obverse '**Some students are not disobedient**' (IV). It does not give 'all' in either direction.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2012DEC-Q18",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Choose the right code:\n\nA deductive argument claims that:",
+  "items": [
+   "The conclusion does not claim something more than that which is contained in the premises.",
+   "The conclusion is supported by the premise/premises conclusively.",
+   "If the conclusion is false, then premise/premises may be either true or false.",
+   "If premise/combination of premises is true, then conclusion must be true."
+  ],
+  "item_style": "roman",
+  "prompt": "Codes:",
+  "options": [
+   "I and II",
+   "I and III",
+   "II and III",
+   "All the above"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) I and II**\n\nA deductive argument claims that its conclusion says **no more than the premises contain** (I) and **follows from them conclusively** (II). Statement III is wrong: if a valid conclusion is false, at least one premise must be false. Statement IV is also true, but no option pairs it correctly, so the answer is (1).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2012DEC-Q19",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "How many activities in the social services are there where the expenditure has been less than 5 percent of the total expenditures incurred on the social services in 2008-09?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "One",
+   "Three",
+   "Five",
+   "All the above"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Three**\n\nSocial services took 12.94% in 2008–09, and 5% of that is about 0.65. Below it: information and broadcasting (0.22), welfare of SC/ST and OBC (0.35) and labour and employment (0.27), so **three**. Social welfare and nutrition (0.72) is just above.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q20",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year, the expenditures on the social services have increased at the highest rate?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "2007-08",
+   "2008-09",
+   "2009-10",
+   "2010-11"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 2008-09**\n\nThe social-services share rose 17% in **2008–09** (11.06 → 12.94), against 0.9% in 2009–10 and 7.4% in 2010–11.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q21",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following activities remains almost stagnant in terms of share of expenditures?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "North-eastern areas",
+   "Welfare to SC/ST & OBC",
+   "Information & broadcasting",
+   "Social welfare and nutrition"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Information & broadcasting**\n\n**Information and broadcasting** barely moves: 0.22, 0.22, 0.20, 0.22.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q22",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following item's expenditure share is almost equal to the remaining three items in the given years?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "Information & broadcasting",
+   "Welfare to SC/ST and OBC",
+   "Labour and employment",
+   "Social welfare & nutrition"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Social welfare & nutrition**\n\n**Social welfare and nutrition** roughly equals the other three combined each year: 0.82 vs 0.85, 0.72 vs 0.84, 0.79 vs 0.83, 1.06 vs 1.10.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q23",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following items of social services has registered the highest rate of increase in expenditures during 2007-08 to 2010-11?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "Education, sports & youth affairs",
+   "Welfare to SC/ST & OBC",
+   "Social welfare & nutrition",
+   "Overall social services"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Welfare to SC/ST & OBC**\n\n2007–08 to 2010–11: **welfare of SC/ST and OBC +75%** (0.36 → 0.63), social welfare +29%, overall +27%, education +11%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q24",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following items has registered the highest rate of decline in terms of expenditure during 2007-08 to 2009-10?",
+  "passage": "On the basis of the data given in the following table, give answers to questions from 19 to 24.",
+  "table": {
+   "title": "Government expenditure on social services (as percent of total expenditure)",
+   "columns": [
+    "Item",
+    "2007-08",
+    "2008-09",
+    "2009-10",
+    "2010-11"
+   ],
+   "rows": [
+    [
+     "Social services (total)",
+     "11.06",
+     "12.94",
+     "13.06",
+     "14.02"
+    ],
+    [
+     "(a) Education, sports & youth affairs",
+     "4.02",
+     "4.04",
+     "3.96",
+     "4.46"
+    ],
+    [
+     "(b) Health & family welfare",
+     "2.05",
+     "1.91",
+     "1.90",
+     "2.03"
+    ],
+    [
+     "(c) Water supply, housing, etc.",
+     "2.02",
+     "2.31",
+     "2.20",
+     "2.27"
+    ],
+    [
+     "(d) Information & broadcasting",
+     "0.22",
+     "0.22",
+     "0.20",
+     "0.22"
+    ],
+    [
+     "(e) Welfare to SC/ST & OBC",
+     "0.36",
+     "0.35",
+     "0.41",
+     "0.63"
+    ],
+    [
+     "(f) Labour and employment",
+     "0.27",
+     "0.27",
+     "0.22",
+     "0.25"
+    ],
+    [
+     "(g) Social welfare & nutrition",
+     "0.82",
+     "0.72",
+     "0.79",
+     "1.06"
+    ],
+    [
+     "(h) North-eastern areas",
+     "0.00",
+     "1.56",
+     "1.50",
+     "1.75"
+    ],
+    [
+     "(i) Other social services",
+     "1.29",
+     "1.55",
+     "1.87",
+     "1.34"
+    ],
+    [
+     "Total government expenditure",
+     "100.00",
+     "100.00",
+     "100.00",
+     "100.00"
+    ]
+   ]
+  },
+  "options": [
+   "Labour and employment",
+   "Health & family welfare",
+   "Social welfare & nutrition",
+   "Education, sports & youth affairs"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Labour and employment**\n\n2007–08 to 2009–10: **labour and employment −18.5%** (0.27 → 0.22), health −7.3%, social welfare −3.7%, education −1.5%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2012DEC-Q25",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "ALU stands for",
+  "options": [
+   "American Logic Unit",
+   "Alternate Local Unit",
+   "Alternating Logic Unit",
+   "Arithmetic Logic Unit"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Arithmetic Logic Unit**\n\n**Arithmetic Logic Unit**, the part of the CPU that does calculations and comparisons.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2012DEC-Q26",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A Personal Computer uses a number of chips mounted on a circuit board called",
+  "options": [
+   "Microprocessor",
+   "System Board",
+   "Daughter Board",
+   "Mother Board"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Mother Board**\n\nThe main circuit board is the **motherboard**.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software"
+ },
+ {
+  "id": "P1-2012DEC-Q27",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Computer Virus is a",
+  "options": [
+   "Hardware",
+   "Bacteria",
+   "Software",
+   "None of these"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Software**\n\nA computer virus is a malicious **program**, that is, software.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2012DEC-Q28",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is correct?",
+  "options": [
+   "(17)10 = (17)16",
+   "(17)10 = (17)8",
+   "(17)10 = (10111)2",
+   "(17)10 = (10001)2"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) (17)10 = (10001)2**\n\n17 = 16 + 1 = **10001** in binary. (17)₁₆ = 23, (17)₈ = 15 and (10111)₂ = 23.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Number systems and data representation"
+ },
+ {
+  "id": "P1-2012DEC-Q29",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The file extension of MS-Word document in Office 2007 is _______.",
+  "options": [
+   ".pdf",
+   ".doc",
+   ".docx",
+   ".txt"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) .docx**\n\nFrom Office 2007, Word saves as **.docx** (XML-based); .doc was the older format.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2012DEC-Q30",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "_______ is a protocol used by e-mail clients to download e-mails to your computer.",
+  "options": [
+   "TCP",
+   "FTP",
+   "SMTP",
+   "POP"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) POP**\n\n**POP** (Post Office Protocol) downloads mail to the client; SMTP sends it.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2012DEC-Q31",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is a source of methane?",
+  "options": [
+   "Wetlands",
+   "Foam Industry",
+   "Thermal Power Plants",
+   "Cement Industry"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Wetlands**\n\n**Wetlands** are the largest natural source of methane, from anaerobic decay.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements"
+ },
+ {
+  "id": "P1-2012DEC-Q32",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "'Minamata disaster' in Japan was caused by pollution due to",
+  "options": [
+   "Lead",
+   "Mercury",
+   "Cadmium",
+   "Zinc"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Mercury**\n\nMinamata disease (1950s) came from **methylmercury** in factory waste, which built up in fish.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Environment and human health"
+ },
+ {
+  "id": "P1-2012DEC-Q33",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Biomagnification means increase in the",
+  "options": [
+   "concentration of pollutants in living organisms",
+   "number of species",
+   "size of living organisms",
+   "biomass"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) concentration of pollutants in living organisms**\n\nPersistent pollutants become **more concentrated** at each step up the food chain.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects"
+ },
+ {
+  "id": "P1-2012DEC-Q34",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Nagoya Protocol is related to",
+  "options": [
+   "Climate change",
+   "Ozone depletion",
+   "Hazardous waste",
+   "Biodiversity"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Biodiversity**\n\nThe Nagoya Protocol (2010) on access and benefit-sharing falls under the Convention on **Biological Diversity**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Climate change and international agreements"
+ },
+ {
+  "id": "P1-2012DEC-Q35",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The second most important source after fossil fuels contributing to India's energy needs is",
+  "options": [
+   "Solar energy",
+   "Nuclear energy",
+   "Hydropower",
+   "Wind energy"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Hydropower**\n\nAfter coal, oil and gas, **hydropower** made the largest contribution (in 2012).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets"
+ },
+ {
+  "id": "P1-2012DEC-Q36",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In case of earthquakes, an increase of magnitude 1 on Richter Scale implies",
+  "options": [
+   "a ten-fold increase in the amplitude of seismic waves.",
+   "a ten-fold increase in the energy of the seismic waves.",
+   "two-fold increase in the amplitude of seismic waves.",
+   "two-fold increase in the energy of seismic waves."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) a ten-fold increase in the amplitude of seismic waves.**\n\nEach whole step means **ten times the wave amplitude** (and about 32 times the energy).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management"
+ },
+ {
+  "id": "P1-2012DEC-Q37",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not a measure of Human Development Index?",
+  "options": [
+   "Literacy Rate",
+   "Gross Enrolment",
+   "Sex Ratio",
+   "Life Expectancy"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Sex Ratio**\n\nThe HDI (as then defined) combined life expectancy, education (literacy and enrolment) and income. **Sex ratio** is not part of it.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2012DEC-Q38",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "India has the highest number of students in colleges after",
+  "options": [
+   "the U.K.",
+   "the U.S.A.",
+   "Australia",
+   "Canada"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) the U.S.A.**\n\nOf the options, only the **USA** had more higher-education students than India. (China, which is not listed, had the most of all.)",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2012DEC-Q39",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following statement(s) is/are not correct about the Attorney General of India?",
+  "items": [
+   "The President appoints a person, who is qualified to be a Judge of a High Court, to be the Attorney General of India.",
+   "He has the right of audience in all the Courts of the country.",
+   "He has the right to take part in the proceedings of the Lok Sabha and the Rajya Sabha.",
+   "He has a fixed tenure."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1 and 4",
+   "2, 3 and 4",
+   "3 and 4",
+   "3 only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 1 and 4**\n\nThe Attorney General must be qualified to be a judge of the **Supreme Court**, not a High Court, so (1) is wrong. The office has no fixed tenure; the AG serves at the President's pleasure, so (4) is wrong. The AG does have a right of audience in all courts (2) and may take part in Parliament's proceedings without a vote (3).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2012DEC-Q40",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following prefix President Pranab Mukherjee desires to be discontinued while interacting with Indian dignitaries as well as in official notings?",
+  "items": [
+   "His Excellency",
+   "Mahamahim",
+   "Hon'ble",
+   "Shri/Smt."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1 and 3",
+   "2 and 3",
+   "1 and 2",
+   "1, 2 and 3"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 1 and 2**\n\nIn 2012 President Mukherjee dropped '**His Excellency**' and '**Mahamahim**'. 'Hon'ble' and 'Shri/Smt.' remained in use.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2012DEC-Q41",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Which of the following can be done under conditions of financial emergency?",
+  "items": [
+   "State Legislative Assemblies can be abolished.",
+   "Central Government can acquire control over the budget and expenditure of States.",
+   "Salaries of the Judges of the High Courts and the Supreme Court can be reduced.",
+   "Right to Constitutional Remedies can be suspended."
+  ],
+  "item_style": "numbers",
+  "prompt": "Select the correct answer from the codes given below:",
+  "options": [
+   "1, 2 and 3",
+   "2, 3 and 4",
+   "1 and 2",
+   "2 and 3"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 2 and 3**\n\nUnder Article 360 the Centre can **direct states on financial matters**, including their budgets (2), and **salaries of Supreme Court and High Court judges can be cut** (3). State assemblies cannot be abolished, and suspending constitutional remedies belongs to a national emergency, not a financial one.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2012DEC-Q42",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match List – I with List – II and select the correct answer from the codes given below:",
+  "lists": {
+   "list_i": {
+    "title": "List – I",
+    "items": [
+     "Poverty Reduction Programme",
+     "Human Development Scheme",
+     "Social Assistance Scheme",
+     "Minimum Need Scheme"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List – II",
+    "items": [
+     "Mid-day Meals",
+     "Indira Awas Yojana (IAY)",
+     "National Old Age Pension (NOAP)",
+     "MNREGA"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Codes:",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-IV, B-I, C-III, D-II**\n\nPoverty reduction: **MGNREGA** (IV). Human development: **mid-day meals** (I). Social assistance: **National Old Age Pension** (III). Minimum needs: **Indira Awas Yojana** (II).",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2012DEC-Q43",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "For an efficient and durable learning, learner should have",
+  "options": [
+   "ability to learn only",
+   "requisite level of motivation only",
+   "opportunities to learn only",
+   "desired level of ability and motivation"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) desired level of ability and motivation**\n\nLasting learning needs both **ability and motivation**; either alone falls short.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics"
+ },
+ {
+  "id": "P1-2012DEC-Q44",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Classroom communication must be",
+  "options": [
+   "Teacher centric",
+   "Student centric",
+   "General centric",
+   "Textbook centric"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Student centric**\n\nClassroom communication should centre on the **students**: their needs, responses and understanding.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2012DEC-Q45",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The best method of teaching is to",
+  "options": [
+   "impart information",
+   "ask students to read books",
+   "suggest good reference material",
+   "initiate a discussion and participate in it"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) initiate a discussion and participate in it**\n\n**Starting a discussion and taking part in it** keeps learning active and two-way.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2012DEC-Q46",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Interaction inside the classroom should generate",
+  "options": [
+   "Argument",
+   "Information",
+   "Ideas",
+   "Controversy"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Ideas**\n\nGood classroom interaction should spark **ideas**: new thinking, not just the transfer of information or argument for its own sake.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2012DEC-Q47",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "\"Spare the rod and spoil the child\", gives the message that",
+  "options": [
+   "punishment in the class should be banned.",
+   "corporal punishment is not acceptable.",
+   "undesirable behaviour must be punished.",
+   "children should be beaten with rods."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) undesirable behaviour must be punished.**\n\nThe proverb says that if discipline is withheld the child is spoilt: **undesirable behaviour must be checked**. It is not a literal call to beat children (corporal punishment is now banned).",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Factors affecting teaching"
+ },
+ {
+  "id": "P1-2012DEC-Q48",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The type of communication that the teacher has in the classroom, is termed as",
+  "options": [
+   "Interpersonal",
+   "Mass communication",
+   "Group communication",
+   "Face-to-face communication"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Group communication**\n\nA teacher speaking with a class of students is engaged in **group communication**.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Classroom communication"
+ },
+ {
+  "id": "P1-2012DEC-Q49",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is an indication of the quality of a research journal?",
+  "options": [
+   "Impact factor",
+   "h-index",
+   "g-index",
+   "i10-index"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Impact factor**\n\nThe **impact factor** measures a *journal*'s citations. The h-, g- and i10-indices measure individual researchers.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences"
+ },
+ {
+  "id": "P1-2012DEC-Q50",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Good 'research ethics' means",
+  "options": [
+   "Not disclosing the holdings of shares/stocks in a company that sponsors your research.",
+   "Assigning a particular research problem to one Ph.D./research student only.",
+   "Discussing with your colleagues confidential data from a research paper that you are reviewing for an academic journal.",
+   "Submitting the same research manuscript for publishing in more than one journal."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Assigning a particular research problem to one Ph.D./research student only.**\n\nGiving each research problem to **one student only** avoids duplication and disputes over credit. The others are misconduct: hidden conflicts of interest, breaching reviewer confidentiality and duplicate submission.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research ethics"
+ },
+ {
+  "id": "P1-2012DEC-Q51",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following sampling methods is based on probability?",
+  "options": [
+   "Convenience sampling",
+   "Quota sampling",
+   "Judgement sampling",
+   "Stratified sampling"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Stratified sampling**\n\n**Stratified** sampling draws randomly within strata; the other three are non-probability methods.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2012DEC-Q52",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following references is written according to American Psychological Association (APA) format?",
+  "options": [
+   "Sharma, V. (2010). Fundamentals of Computer Science. New Delhi : Tata McGraw Hill",
+   "Sharma, V. 2010. Fundamentals of Computer Science. New Delhi : Tata McGraw Hill",
+   "Sharma.V. 2010. Fundamentals of Computer Science, New Delhi : Tata McGraw Hill",
+   "Sharma, V. (2010), Fundamentals of Computer Science, New Delhi : Tata McGraw Hill"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Sharma, V. (2010). Fundamentals of Computer Science. New Delhi : Tata McGraw Hill**\n\nAPA: Author, Initial. (**Year**). *Title*. Place: Publisher. The year goes in brackets followed by a full stop.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research writing, publication and conferences"
+ },
+ {
+  "id": "P1-2012DEC-Q53",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Arrange the following steps of research in correct sequence:\n\n1. Identification of research problem 2. Listing of research objectives 3. Collection of data 4. Methodology 5. Data analysis 6. Results and discussion",
+  "options": [
+   "1 – 2 – 3 – 4 – 5 – 6",
+   "1 – 2 – 4 – 3 – 5 – 6",
+   "2 – 1 – 3 – 4 – 5 – 6",
+   "2 – 1 – 4 – 3 – 5 – 6"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 1 – 2 – 4 – 3 – 5 – 6**\n\nProblem, then objectives, then **methodology before data collection**, then analysis, then results and discussion.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Steps of research"
+ },
+ {
+  "id": "P1-2012DEC-Q54",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Identify the incorrect statement:",
+  "options": [
+   "A hypothesis is made on the basis of limited evidence as a starting point for further investigations.",
+   "A hypothesis is a basis for reasoning without any assumption of its truth.",
+   "Hypothesis is a proposed explanation for a phenomenon.",
+   "Scientific hypothesis is a scientific theory."
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Scientific hypothesis is a scientific theory.**\n\nA hypothesis is a tentative explanation still to be tested. A **theory** is a well-tested, broad explanation, so a hypothesis is not a theory.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2012DEC-Q55",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The popular view about the process of urbanization in developing countries is",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "Positive",
+   "Negative",
+   "Neutral",
+   "Unspecified"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Negative**\n\nThe popular view links cities with degradation, slums, poverty, crime and chaos: **negative**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2012DEC-Q56",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The average annual increase in the number of urbanites in developing countries, from 1950 to 2000 A.D. was close to",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "30 million",
+   "40 million",
+   "50 million",
+   "60 million"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 30 million**\n\nFrom 300 million to 2 billion is an increase of 1,700 million over 50 years: about 34 million a year, closest to **30 million**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2012DEC-Q57",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The reality of urbanization is reflected in",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "How well the situation has been managed.",
+   "How badly the situation has gone out of control.",
+   "How fast has been the tempo of urbanization.",
+   "How fast the environment has degraded."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) How well the situation has been managed.**\n\n'The wonder really is **how well the world has coped**, and not how badly.'",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2012DEC-Q58",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not considered as an indicator of urban quality of life?",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "Tempo of urbanization",
+   "Provision of basic services",
+   "Access to social amenities",
+   "All the above"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Tempo of urbanization**\n\nQuality of life is judged by services and amenities: water, sanitation, power, health, education, transport. The **pace of urbanisation** is not an indicator of it.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2012DEC-Q59",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The author in this passage has tried to focus on",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "Extension of Knowledge",
+   "Generation of Environmental Consciousness",
+   "Analytical Reasoning",
+   "Descriptive Statement"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Analytical Reasoning**\n\nThe author tests a popular view against the evidence, weighing numbers and improvements to reach a judgement: **analytical reasoning**.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2012DEC-Q60",
+  "subject": "paper1",
+  "exam_year": 2012,
+  "exam_cycle": "December",
+  "paper": "Paper I",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) December 2012 (held 30 December 2012), Paper I: 60 questions, of which candidates answered 50. Transcribed from the official question booklet (code D-00-12, set W) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In the above passage, the author intends to state",
+  "passage": "Read the following passage carefully and answer the questions (55 to 60):\n\nThe popular view of towns and cities in developing countries and of urbanization process is that despite the benefits and comforts it brings, the emergence of such cities connotes environmental degradation, generation of slums and squatters, urban poverty, unemployment, crimes, lawlessness, traffic chaos etc. But what is the reality? Given the unprecedental increase in urban population over the last 50 years from 300 million in 1950 to 2 billion in 2000 in developing countries, the wonder really is how well the world has coped, and not how badly.\n\nIn general, the urban quality of life has improved in terms of availability of water and sanitation, power, health and education, communication and transport. By way of illustration, a large number of urban residents have been provided with improved water in urban areas in Asia's largest countries such as China, India, Indonesia and Philippines. Despite that, the access to improved water in terms of percentage of total urban population seems to have declined during the last decade of 20th century, though in absolute numbers, millions of additional urbanites, have been provided improved services. These countries have made significant progress in the provision of sanitation services too, together, providing for an additional population of more than 293 million citizens within a decade (1990-2000). These improvements must be viewed against the backdrop of rapidly increasing urban population, fiscal crunch and strained human resources and efficient and quality-oriented public management.",
+  "options": [
+   "The hazards of the urban life",
+   "The sufferings of the urban life",
+   "The awareness of human progress",
+   "The limits to growth"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) The awareness of human progress**\n\nThe passage argues that cities have coped well and improved quality of life. Its intent is **awareness of human progress**.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ }
+]
