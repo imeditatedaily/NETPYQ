@@ -176,6 +176,7 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
         ("2025-June", "Paper 1"): list(range(1, 51)),                            # Q8 dropped by NTA, kept
         ("2025-December", "Paper 1"): list(range(1, 51)),
         ("2026-June", "Paper 1"): list(range(1, 51)),
+        ("2026-December", "Paper 1"): list(range(1, 51)),
     }
 
 

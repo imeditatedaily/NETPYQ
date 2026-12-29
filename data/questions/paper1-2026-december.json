@@ -1,0 +1,1830 @@
+[
+ {
+  "id": "P1-2026DEC-Q01",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which student has obtained the highest aggregate marks in all the subjects?",
+  "passage": "The following table contains the data pertaining to the number of marks obtained by five students (Mohan, Shyam, Arjun, Vipin and Atul) in five subjects viz., Mathematics, Chemistry, Physics, Computer Science and English. The maximum marks against each subject are given in brackets. Based on the data answer the questions (1-5) that follow:",
+  "table": {
+   "title": "Marks obtained by five students (maximum marks in brackets)",
+   "columns": [
+    "Students",
+    "Mathematics (150)",
+    "Chemistry (200)",
+    "Physics (200)",
+    "Computer Science (150)",
+    "English (100)"
+   ],
+   "rows": [
+    [
+     "Mohan",
+     "90",
+     "150",
+     "160",
+     "120",
+     "60"
+    ],
+    [
+     "Shyam",
+     "120",
+     "140",
+     "120",
+     "100",
+     "65"
+    ],
+    [
+     "Arjun",
+     "90",
+     "120",
+     "140",
+     "80",
+     "70"
+    ],
+    [
+     "Vipin",
+     "75",
+     "100",
+     "120",
+     "120",
+     "65"
+    ],
+    [
+     "Atul",
+     "60",
+     "125",
+     "100",
+     "90",
+     "75"
+    ]
+   ]
+  },
+  "options": [
+   "Arjun",
+   "Shyam",
+   "Vipin",
+   "Mohan"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Mohan**\n\nAdd each row: Mohan 90 + 150 + 160 + 120 + 60 = **580**; Shyam 545; Arjun 500; Vipin 480; Atul 450. Mohan is highest.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "481804117709"
+ },
+ {
+  "id": "P1-2026DEC-Q02",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The number of students who obtained 60% or above marks in all the five subjects is",
+  "passage": "The following table contains the data pertaining to the number of marks obtained by five students (Mohan, Shyam, Arjun, Vipin and Atul) in five subjects viz., Mathematics, Chemistry, Physics, Computer Science and English. The maximum marks against each subject are given in brackets. Based on the data answer the questions (1-5) that follow:",
+  "table": {
+   "title": "Marks obtained by five students (maximum marks in brackets)",
+   "columns": [
+    "Students",
+    "Mathematics (150)",
+    "Chemistry (200)",
+    "Physics (200)",
+    "Computer Science (150)",
+    "English (100)"
+   ],
+   "rows": [
+    [
+     "Mohan",
+     "90",
+     "150",
+     "160",
+     "120",
+     "60"
+    ],
+    [
+     "Shyam",
+     "120",
+     "140",
+     "120",
+     "100",
+     "65"
+    ],
+    [
+     "Arjun",
+     "90",
+     "120",
+     "140",
+     "80",
+     "70"
+    ],
+    [
+     "Vipin",
+     "75",
+     "100",
+     "120",
+     "120",
+     "65"
+    ],
+    [
+     "Atul",
+     "60",
+     "125",
+     "100",
+     "90",
+     "75"
+    ]
+   ]
+  },
+  "options": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 2**\n\n60% of each maximum: Mathematics 90, Chemistry 120, Physics 120, Computer Science 90, English 60.\n\n- **Mohan** (90, 150, 160, 120, 60) clears every cut-off, just on the line in Mathematics and English.\n- **Shyam** (120, 140, 120, 100, 65) clears every cut-off.\n- Arjun fails in Computer Science (80 < 90); Vipin (75) and Atul (60) fail in Mathematics.\n\nSo **2** students.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "481804117707"
+ },
+ {
+  "id": "P1-2026DEC-Q03",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In which subject the percentage (%) of average marks obtained by the five students is highest?",
+  "passage": "The following table contains the data pertaining to the number of marks obtained by five students (Mohan, Shyam, Arjun, Vipin and Atul) in five subjects viz., Mathematics, Chemistry, Physics, Computer Science and English. The maximum marks against each subject are given in brackets. Based on the data answer the questions (1-5) that follow:",
+  "table": {
+   "title": "Marks obtained by five students (maximum marks in brackets)",
+   "columns": [
+    "Students",
+    "Mathematics (150)",
+    "Chemistry (200)",
+    "Physics (200)",
+    "Computer Science (150)",
+    "English (100)"
+   ],
+   "rows": [
+    [
+     "Mohan",
+     "90",
+     "150",
+     "160",
+     "120",
+     "60"
+    ],
+    [
+     "Shyam",
+     "120",
+     "140",
+     "120",
+     "100",
+     "65"
+    ],
+    [
+     "Arjun",
+     "90",
+     "120",
+     "140",
+     "80",
+     "70"
+    ],
+    [
+     "Vipin",
+     "75",
+     "100",
+     "120",
+     "120",
+     "65"
+    ],
+    [
+     "Atul",
+     "60",
+     "125",
+     "100",
+     "90",
+     "75"
+    ]
+   ]
+  },
+  "options": [
+   "English",
+   "Computer Science",
+   "Physics",
+   "Chemistry"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Computer Science**\n\nAverage ÷ maximum for each subject:\n\n- Mathematics 435 ÷ 5 = 87 of 150 = 58%\n- Chemistry 635 ÷ 5 = 127 of 200 = 63.5%\n- Physics 640 ÷ 5 = 128 of 200 = 64%\n- Computer Science 510 ÷ 5 = 102 of 150 = **68%**\n- English 335 ÷ 5 = 67 of 100 = 67%\n\nComputer Science is highest, English a close second.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "481804117708"
+ },
+ {
+  "id": "P1-2026DEC-Q04",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is the overall percent marks obtained by Arjun in all the five subjects taken together?",
+  "passage": "The following table contains the data pertaining to the number of marks obtained by five students (Mohan, Shyam, Arjun, Vipin and Atul) in five subjects viz., Mathematics, Chemistry, Physics, Computer Science and English. The maximum marks against each subject are given in brackets. Based on the data answer the questions (1-5) that follow:",
+  "table": {
+   "title": "Marks obtained by five students (maximum marks in brackets)",
+   "columns": [
+    "Students",
+    "Mathematics (150)",
+    "Chemistry (200)",
+    "Physics (200)",
+    "Computer Science (150)",
+    "English (100)"
+   ],
+   "rows": [
+    [
+     "Mohan",
+     "90",
+     "150",
+     "160",
+     "120",
+     "60"
+    ],
+    [
+     "Shyam",
+     "120",
+     "140",
+     "120",
+     "100",
+     "65"
+    ],
+    [
+     "Arjun",
+     "90",
+     "120",
+     "140",
+     "80",
+     "70"
+    ],
+    [
+     "Vipin",
+     "75",
+     "100",
+     "120",
+     "120",
+     "65"
+    ],
+    [
+     "Atul",
+     "60",
+     "125",
+     "100",
+     "90",
+     "75"
+    ]
+   ]
+  },
+  "options": [
+   "72.5",
+   "62.5",
+   "70.5",
+   "60"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 62.5**\n\nArjun's total is 90 + 120 + 140 + 80 + 70 = 500 out of 150 + 200 + 200 + 150 + 100 = 800, i.e. 500 ÷ 800 = **62.5%**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "481804117705"
+ },
+ {
+  "id": "P1-2026DEC-Q05",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is the average marks obtained by all the five students in Physics?",
+  "passage": "The following table contains the data pertaining to the number of marks obtained by five students (Mohan, Shyam, Arjun, Vipin and Atul) in five subjects viz., Mathematics, Chemistry, Physics, Computer Science and English. The maximum marks against each subject are given in brackets. Based on the data answer the questions (1-5) that follow:",
+  "table": {
+   "title": "Marks obtained by five students (maximum marks in brackets)",
+   "columns": [
+    "Students",
+    "Mathematics (150)",
+    "Chemistry (200)",
+    "Physics (200)",
+    "Computer Science (150)",
+    "English (100)"
+   ],
+   "rows": [
+    [
+     "Mohan",
+     "90",
+     "150",
+     "160",
+     "120",
+     "60"
+    ],
+    [
+     "Shyam",
+     "120",
+     "140",
+     "120",
+     "100",
+     "65"
+    ],
+    [
+     "Arjun",
+     "90",
+     "120",
+     "140",
+     "80",
+     "70"
+    ],
+    [
+     "Vipin",
+     "75",
+     "100",
+     "120",
+     "120",
+     "65"
+    ],
+    [
+     "Atul",
+     "60",
+     "125",
+     "100",
+     "90",
+     "75"
+    ]
+   ]
+  },
+  "options": [
+   "135",
+   "140",
+   "128",
+   "130"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 128**\n\nPhysics marks: 160 + 120 + 140 + 120 + 100 = 640; 640 ÷ 5 = **128**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables",
+  "nta_question_id": "481804117706"
+ },
+ {
+  "id": "P1-2026DEC-Q06",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the given data-collection techniques is least likely to be used in a qualitative research study?",
+  "options": [
+   "Focused group discussion",
+   "Participant observation",
+   "Structured interview",
+   "Unstructured interview"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Structured interview**\n\nQualitative research wants open, rich accounts in the participant's own words, so it relies on focus groups, participant observation and unstructured or semi-structured interviews. A **structured interview** (fixed questions, fixed order, often fixed answer choices) produces standardised data and belongs to quantitative survey work.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs",
+  "nta_question_id": "481804117720"
+ },
+ {
+  "id": "P1-2026DEC-Q07",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The standard form translation of the statement of \"Roses are fragrant\" is",
+  "options": [
+   "All roses are fragrant things.",
+   "No roses are fragrant things.",
+   "Some roses are fragrant things.",
+   "Some roses are not fragrant things."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) All roses are fragrant things.**\n\nA plural subject with no quantifier (\"Roses are fragrant\") is read as a claim about the whole class, so it becomes the universal affirmative (A) proposition **\"All roses are fragrant things\"**, with the predicate turned into a class noun.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition",
+  "nta_question_id": "481804117713"
+ },
+ {
+  "id": "P1-2026DEC-Q08",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "At which of the following levels of significance Alpha error is the maximum?",
+  "options": [
+   "0.01",
+   "0.10",
+   "0.05",
+   "0.02"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 0.10**\n\nAlpha (Type I) error is the chance of rejecting a true null hypothesis, and the level of significance *is* that chance. The largest level offered, **0.10**, allows the most Type I error (10%).",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing",
+  "nta_question_id": "481804117722"
+ },
+ {
+  "id": "P1-2026DEC-Q09",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the processes of interpersonal perception in sequential order:",
+  "items": [
+   "Organisation",
+   "Stimulation",
+   "Interpretation",
+   "Recall",
+   "Memory"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, E, C, D",
+   "B, A, E, C, D",
+   "A, C, B, D, E",
+   "B, A, C, E, D"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) B, A, C, E, D**\n\nPerception of other people runs in five stages: **stimulation** (B, something catches our senses), **organisation** (A, we group it into patterns), **interpretation**–evaluation (C), **memory** (E, it is stored) and **recall** (D, it is retrieved later). B, A, C, E, D.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "481804117733"
+ },
+ {
+  "id": "P1-2026DEC-Q10",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Three friends Gita, Madhu and Deepika had lunch at a restaurant. Towards the payment of the bill, Gita paid 2/3 as much as Madhu paid and Madhu paid 2/5 as much as Deepika paid. What fraction of the bill Madhu paid?",
+  "options": [
+   "5/8",
+   "7/25",
+   "6/25",
+   "4/25"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 6/25**\n\nLet Deepika pay 15 units. Madhu pays 2/5 of that = 6, and Gita pays 2/3 of Madhu's = 4. The bill is 15 + 6 + 4 = 25, so Madhu paid **6/25**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "481804117717"
+ },
+ {
+  "id": "P1-2026DEC-Q11",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the following areas under a normal probability curve in the ascending order.",
+  "items": [
+   "Below a standard score of Z = 0.5",
+   "Above a standard score of Z = 0.5",
+   "Below a standard score of Z = 1.5",
+   "Above a standard score of Z = 1.5"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "C, A, B, D",
+   "D, B, C, A",
+   "C, B, A, D",
+   "D, B, A, C"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) D, B, A, C**\n\nUsing the standard normal table: above z = 1.5 ≈ 0.067 (D); above z = 0.5 ≈ 0.309 (B); below z = 0.5 ≈ 0.691 (A); below z = 1.5 ≈ 0.933 (C). Smallest to largest: **D, B, A, C**.\n\nNo table is needed: the further a tail starts from the mean, the smaller it is, and each \"below\" area is 1 minus the matching \"above\" area.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "481804117731"
+ },
+ {
+  "id": "P1-2026DEC-Q12",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Type of Computer)",
+    "items": [
+     "Minicomputers",
+     "Microcomputers",
+     "Mainframe computers",
+     "Supercomputers"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Feature)",
+    "items": [
+     "personal computers",
+     "the most common computers in the late 1960's",
+     "fastest and highest capacity computers",
+     "known as workstations"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-IV, C-II, D-III",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-IV, B-I, C-II, D-III**\n\n- **Supercomputers** are the fastest, highest-capacity machines (D-III).\n- **Microcomputers** are personal computers (B-I).\n- **Mainframes** were the usual computers of large organisations through the 1960s (C-II).\n- That leaves **minicomputers** with workstations (A-IV); in textbook usage both are mid-range machines between PCs and mainframes.\n\nOnly option (4) has B-I and D-III.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "481804117749"
+ },
+ {
+  "id": "P1-2026DEC-Q13",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following online simulation tools can be used to teach an abstract science concept?",
+  "items": [
+   "PhET",
+   "Seesaw",
+   "Miro",
+   "Flip",
+   "Labster"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, C and D only",
+   "A and E only",
+   "B, C, D and E only",
+   "B and E only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A and E only**\n\n**PhET** (University of Colorado) and **Labster** are interactive science simulations and virtual labs that let learners see and manipulate things they cannot observe directly. Seesaw is a student-portfolio app, Miro an online whiteboard and Flip a video-discussion tool: useful in class, but not simulations.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems",
+  "nta_question_id": "481804117738"
+ },
+ {
+  "id": "P1-2026DEC-Q14",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the following memory sizes in increasing order of their values:",
+  "items": [
+   "17 TB",
+   "2 PB",
+   "115 GB",
+   "20 MB"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, C, A, B",
+   "D, C, B, A",
+   "C, D, A, B",
+   "D, A, C, B"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) D, C, A, B**\n\nEach step up (MB → GB → TB → PB) is 1024 times larger, so the unit decides the order here: 20 MB (D) < 115 GB (C) < 17 TB (A) < 2 PB (B).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "481804117735"
+ },
+ {
+  "id": "P1-2026DEC-Q15",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "What among the following can be correctly inferred from \"Human cloning—like abortion, contraception, pornography and euthanasia—is intrinsically evil and thus should never be allowed\"?",
+  "items": [
+   "It is an argument with no missing premises.",
+   "What is intrinsically evil should never be allowed; is the conclusion.",
+   "It is an Enthymeme.",
+   "What is intrinsically evil should never be allowed; is the unstated premise.",
+   "Evil is the norm of life, is the unstated premise."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and B only",
+   "B and C only",
+   "C and D only",
+   "D and E only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) C and D only**\n\nThe stated premise is \"human cloning is intrinsically evil\"; the conclusion (after \"thus\") is \"human cloning should never be allowed\". To make it valid we must supply **\"what is intrinsically evil should never be allowed\"**, which is left unsaid (D). An argument with an unstated premise is an **enthymeme** (C).\n\nSo A is false (a premise is missing), B mislabels the missing premise as the conclusion, and E is not needed by the argument at all.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "481804117736"
+ },
+ {
+  "id": "P1-2026DEC-Q16",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Pollutants)",
+    "items": [
+     "Phosphorous",
+     "Ammonia",
+     "Nickle",
+     "DDT"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Source)",
+    "items": [
+     "Human Waste",
+     "Detergent",
+     "Pesticide",
+     "Industry"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-I, C-IV, D-III**\n\n- **Phosphorus** in waste water comes largely from phosphate builders in **detergents** (A-II).\n- **Ammonia** comes from the breakdown of urea and proteins in **human waste** and sewage (B-I).\n- **Nickel** is a heavy metal discharged by **industry**: plating, alloys and batteries (C-IV).\n- **DDT** is an organochlorine **pesticide** (D-III).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "481804117742"
+ },
+ {
+  "id": "P1-2026DEC-Q17",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "A learning process in which students are divided into groups and each member is given a part of the material to learn, allowing them to become experts on their pieces and teach it to others in their group, is an example of",
+  "options": [
+   "Jigsaw Classroom",
+   "Inquiry Learning",
+   "Learning preferences",
+   "Flipped Classroom"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Jigsaw Classroom**\n\nThis is Elliot Aronson's **jigsaw** method of cooperative learning: each learner holds one piece of the puzzle, so the group needs everyone's piece. Flipped classrooms move instruction to home and practice to class; inquiry learning starts from questions the learners investigate.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems",
+  "nta_question_id": "481804117715"
+ },
+ {
+  "id": "P1-2026DEC-Q18",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following is an example of closed-source software?",
+  "options": [
+   "OpenOffice",
+   "Microsoft Windows",
+   "Android",
+   "Chrome"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Microsoft Windows**\n\n**Microsoft Windows** is proprietary: its source code is not released. OpenOffice is open source, and Android and Chrome are built on open-source projects (AOSP and Chromium).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "481804117729"
+ },
+ {
+  "id": "P1-2026DEC-Q19",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The Second member of Panchavayava syllogism consists in",
+  "options": [
+   "the restatement of the propositum.",
+   "the application of the universal proposition with its example to the minor term of the inference.",
+   "the assertion of the middle term by which we know that the Paksha is or is not related to the Sadhya.",
+   "the assertion of Vyapti."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) the assertion of the middle term by which we know that the Paksha is or is not related to the Sadhya.**\n\nThe Nyāya five-membered inference runs: **pratijñā** (thesis), **hetu** (reason), **udāharaṇa** (example, carrying the vyāpti), **upanaya** (application) and **nigamana** (conclusion). The second member, hetu, states the middle term through which the paksha is known to be related to the sādhya.\n\nOption (1) is nigamana, (2) is upanaya and (4) is udāharaṇa.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments",
+  "nta_question_id": "481804117712"
+ },
+ {
+  "id": "P1-2026DEC-Q20",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "A fallacy in which a generalization is mistakenly applied to a particular case to which the generalization does not apply is known as",
+  "options": [
+   "Fallacy of Accident",
+   "Fallacy of Division",
+   "Fallacy of Composition",
+   "Begging the question"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Fallacy of Accident**\n\nApplying a rule that holds in general to an exceptional case (\"cutting people is a crime, so surgeons are criminals\") is the **fallacy of accident**. Division and composition move properties between a whole and its parts; begging the question assumes the conclusion.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument",
+  "nta_question_id": "481804117710"
+ },
+ {
+  "id": "P1-2026DEC-Q21",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In a certain coding scheme, 'I go to the temple' is coded as 54 and 'We go to the temple' as 57. What will be the code for 'She goes to the temple'?",
+  "options": [
+   "69",
+   "81",
+   "95",
+   "74"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 74**\n\nThe code is the sum of the squares of the word lengths.\n\n- I go to the temple: 1² + 2² + 2² + 3² + 6² = 1 + 4 + 4 + 9 + 36 = 54\n- We go to the temple: 4 + 4 + 4 + 9 + 36 = 57\n- She goes to the temple: 9 + 16 + 4 + 9 + 36 = **74**",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Coding–decoding",
+  "nta_question_id": "481804117718"
+ },
+ {
+  "id": "P1-2026DEC-Q22",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "A train moving with an average speed of 60 km/hr reaches its destination in time. If it runs with an average speed of 50 km/hr, it becomes late by 30 minutes. The total distance covered by the train is",
+  "options": [
+   "75 km",
+   "120 km",
+   "150 km",
+   "180 km"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 150 km**\n\nd/50 − d/60 = 1/2 hour, so d(6 − 5)/300 = 1/2 and d = **150 km**. Check: 150 km takes 2.5 h at 60 km/h and 3 h at 50 km/h.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "481804117716"
+ },
+ {
+  "id": "P1-2026DEC-Q23",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Concepts)",
+    "items": [
+     "Ethnocentrism",
+     "Prejudice",
+     "Racism",
+     "Stereotype"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Definitions)",
+    "items": [
+     "Irrational dislike, suspicion, or hatred of a particular group, race, religion",
+     "Perceptions about others on the basis of their ethnic group membership",
+     "Belief and practice of racial privilege or social advantages based on race",
+     "Negatively judging aspects of another culture by the standards of one's own culture"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-I, C-III, D-II",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-IV, B-I, C-III, D-II**\n\n- **Ethnocentrism**: judging another culture by your own culture's standards (A-IV).\n- **Prejudice**: an irrational dislike or hatred of a group (B-I).\n- **Racism**: belief in and practice of racial privilege (C-III).\n- **Stereotype**: perceiving people through their group membership (D-II).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Barriers to communication",
+  "nta_question_id": "481804117744"
+ },
+ {
+  "id": "P1-2026DEC-Q24",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following statements is/are true about computers?",
+  "items": [
+   "It is a machine with electronic and electromechanical parts.",
+   "It is programmable.",
+   "It is capable of processing data."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B and C only",
+   "B only",
+   "C only",
+   "A, B and C"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B and C**\n\nAll three describe a computer: an electronic (with some electromechanical) machine, **programmable**, that accepts and **processes data** into information.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "481804117745"
+ },
+ {
+  "id": "P1-2026DEC-Q25",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Descriptive Measure)",
+    "items": [
+     "Mean",
+     "Standard deviation",
+     "Median",
+     "Correlation coefficient"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Characteristic)",
+    "items": [
+     "gets affected by a change of scale but remains unaffected by a change of origin.",
+     "gets affected by a change of scale as well as by a change of origin.",
+     "is not affected by a change of scale but gets affected by a change of order in data.",
+     "Doesn't get affected by replacing an outlier (extremely large/small score) with its nearest non-outlier."
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-IV, C-I, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-III, B-I, C-IV, D-II"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-I, C-IV, D-III**\n\n- **Mean**: adding a constant shifts it and multiplying rescales it, so it changes with both origin and scale (A-II).\n- **Standard deviation**: unchanged by a shift of origin, but multiplied by the scale factor (B-I).\n- **Median**: depends only on the middle position, so pulling an outlier in to its nearest non-outlier leaves it unchanged (C-IV).\n- **Correlation coefficient**: unaffected by changes of origin and scale (for positive scale factors), but it changes if the pairing or order of the data is disturbed (D-III).",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics",
+  "nta_question_id": "481804117740"
+ },
+ {
+  "id": "P1-2026DEC-Q26",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following types of institutions can avail the Academic Bank of Credit facility?",
+  "items": [
+   "Public universities recognized by UGC",
+   "Private universities recognized by UGC",
+   "All degree colleges with 2(f) status conferred by UGC",
+   "Other institutions recognized by any statutory regulatory bodies"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, C, and D only",
+   "A, B, C, and D",
+   "A, B, and C only",
+   "A, and D only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, B, C, and D**\n\nThe Academic Bank of Credits (UGC regulations, 2021, widened in 2022) is open to higher education institutions in general: public and private universities recognised by UGC, colleges with 2(f) status, and institutions recognised by other statutory regulators all register on the ABC portal. So **all four**.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "481804117743"
+ },
+ {
+  "id": "P1-2026DEC-Q27",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which principle do Solar ponds use to generate thermal energy?",
+  "options": [
+   "Photovoltaics",
+   "Salt gradient",
+   "Refraction",
+   "Thermocouple"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Salt gradient**\n\nA solar pond has dense, very salty water at the bottom and fresher water on top. This **salt gradient** stops convection, so the bottom layer traps solar heat (it can pass 80 °C) and the heat is drawn off for use.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Energy sources and national targets",
+  "nta_question_id": "481804117723"
+ },
+ {
+  "id": "P1-2026DEC-Q28",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Terms)",
+    "items": [
+     "Attribution",
+     "Consensus",
+     "Consistency",
+     "Distinctiveness"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Meaning)",
+    "items": [
+     "Information regarding the extent to which a specific person shows similar behavior to a given stimulus across time.",
+     "The processes through which one seeks to determine the causes behind others' behavior.",
+     "Information regarding the extent to which a given person reacts in the same manner to different stimuli or situations.",
+     "Information regarding the extent to which behavior by one person is shown by others as well."
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-III, B-I, C-IV, D-II",
+   "A-IV, B-III, C-II, D-I",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-IV, C-I, D-III**\n\nThese are Kelley's covariation terms.\n\n- **Attribution** is the process of finding the causes of others' behaviour (A-II).\n- **Consensus**: do other people behave the same way? (B-IV)\n- **Consistency**: does this person behave the same way to this stimulus over time? (C-I)\n- **Distinctiveness**: does the person react the same way to different stimuli? (D-III)",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Nature and characteristics of communication",
+  "nta_question_id": "481804117748"
+ },
+ {
+  "id": "P1-2026DEC-Q29",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Artificial Intelligence is associated with which generation?",
+  "options": [
+   "Second",
+   "Third",
+   "Fourth",
+   "Fifth"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Fifth**\n\nThe **fifth generation** of computers (from the 1980s on) is defined by artificial intelligence, natural-language processing and parallel processing. The second used transistors, the third ICs and the fourth microprocessors.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Computer hardware, memory and software",
+  "nta_question_id": "481804117728"
+ },
+ {
+  "id": "P1-2026DEC-Q30",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "What is the correct sequence of the Ozone Depleting Potential of following Ozone Depleting Substances from lowest to highest?",
+  "items": [
+   "Hydro Chloro Fluoro Carbon (HCFC-123)",
+   "Chloro Fluoro Carbon (CFC-11)",
+   "Hydro Fluoro Carbon (HFC-134a)",
+   "Halon-1211"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C, D",
+   "A, B, D, C",
+   "C, A, B, D",
+   "C, B, A, D"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) C, A, B, D**\n\nOzone depleting potential is measured against CFC-11 = 1. **HFC-134a** has no chlorine, so its ODP is 0 (C); **HCFC-123** about 0.02 (A); **CFC-11** 1 (B); **Halon-1211**, which carries bromine, about 3 (D). C, A, B, D.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "481804117732"
+ },
+ {
+  "id": "P1-2026DEC-Q31",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following statistical tests is most appropriate for comparison of three independent group means?",
+  "options": [
+   "Three independent t-tests",
+   "One-way analysis of variance followed with t-tests",
+   "One-way analysis of variance followed with LSD tests",
+   "One-way analysis of variance followed with Tukey's test"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) One-way analysis of variance followed with Tukey's test**\n\nThree groups call for a **one-way ANOVA**, then a post-hoc test that controls the error rate across all pairwise comparisons. **Tukey's HSD** does this. Repeated t-tests, and Fisher's LSD (unprotected t-tests in effect), inflate the Type I error.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing",
+  "nta_question_id": "481804117721"
+ },
+ {
+  "id": "P1-2026DEC-Q32",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "According to Nyaya, the perception of fragrance through the statement \"I see a piece of fragrant sandalwood\" cannot be explained in the absence of",
+  "options": [
+   "Samanyatodrista",
+   "Yogaja",
+   "Kaivalya",
+   "Jnanalakshana"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Jnanalakshana**\n\nThe eye cannot sense fragrance, yet we \"see\" the sandalwood as fragrant. Nyāya explains this by **jñānalakṣaṇa** pratyakṣa, an extraordinary perception in which past knowledge of the smell is presented along with what the eye sees. Yogaja is the yogi's perception; sāmānyatodṛṣṭa is a kind of inference, not perception.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Analogy and types of argument",
+  "nta_question_id": "481804117711"
+ },
+ {
+  "id": "P1-2026DEC-Q33",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the following fractions in increasing order of their values.",
+  "items": [
+   "2/3",
+   "7/4",
+   "5/3",
+   "5/7"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, A, C, D",
+   "D, A, C, B",
+   "A, C, D, B",
+   "A, D, C, B"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, D, C, B**\n\nAs decimals: 2/3 ≈ 0.667 (A), 5/7 ≈ 0.714 (D), 5/3 ≈ 1.667 (C), 7/4 = 1.75 (B). In increasing order: **A, D, C, B**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "481804117730"
+ },
+ {
+  "id": "P1-2026DEC-Q34",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following are associated with a particular type of emotion?",
+  "items": [
+   "Associations with some basic instincts or drives.",
+   "Aroused as a result of perception.",
+   "Accompanied by the specific physiological changes",
+   "Its sudden rise but slow death"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A and B only",
+   "B and C only",
+   "A, C and D only",
+   "A, B, C and D"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C and D**\n\nTextbook accounts of emotion list all four: each emotion is linked with a basic instinct or drive (fear with escape), is aroused through perception of a situation, is accompanied by specific bodily changes, and rises suddenly but dies away slowly.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "481804117737"
+ },
+ {
+  "id": "P1-2026DEC-Q35",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Criticisms concerning promotion of commodification, fetish and consumerism are usually associated with which of the following?",
+  "options": [
+   "Media advertising",
+   "Public relations",
+   "Social mobilization",
+   "News production"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Media advertising**\n\nCritical theorists accuse **advertising** of turning everything into a commodity, of commodity fetishism (goods standing for status or happiness) and of driving consumerism. The other three are not usually charged with this.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "481804117726"
+ },
+ {
+  "id": "P1-2026DEC-Q36",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following pollutants did classical (London) smog contain far more than photochemical smog?",
+  "options": [
+   "SO₂",
+   "NO₂",
+   "NO",
+   "CO"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) SO₂**\n\nLondon smog came from burning coal in cold, damp air: smoke plus **sulphur dioxide** and the sulphuric acid formed from it. Photochemical (Los Angeles) smog comes from vehicle NOₓ and hydrocarbons reacting in sunlight to form ozone.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "481804117724"
+ },
+ {
+  "id": "P1-2026DEC-Q37",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "As per the data in NEP (2020), arrange the following countries in ascending order of the percentage (%) of workforce in the age group of 19-24 who have received formal vocational education.",
+  "items": [
+   "USA",
+   "Germany",
+   "South Korea",
+   "India"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, C, A, B",
+   "D, A, B, C",
+   "D, A, C, B",
+   "C, A, B, D"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) D, A, B, C**\n\nNEP 2020 (para 16.1) quotes under 5% for India, against 52% in the USA, 75% in Germany and 96% in South Korea. Ascending: **India, USA, Germany, South Korea**.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "481804117734"
+ },
+ {
+  "id": "P1-2026DEC-Q38",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The inability to store in long-term memory information that occurs after an amnesia-inducing event is known as",
+  "options": [
+   "Anterograde Amnesia",
+   "Temporal Lobe",
+   "Phonological Loop",
+   "Retrograde Amnesia"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Anterograde Amnesia**\n\nLosing the ability to lay down *new* memories after the injury is **anterograde** amnesia. Retrograde amnesia is the loss of memories formed *before* the event.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics",
+  "nta_question_id": "481804117714"
+ },
+ {
+  "id": "P1-2026DEC-Q39",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In a recruitment process, a candidate obtained marks as per following details: 80% in written examination, 60% in interview. If the weights of the written examination and the interview are 3 and 2, what is his weighted average percentage of marks?",
+  "options": [
+   "65",
+   "68",
+   "70",
+   "72"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) 72**\n\n(80 × 3 + 60 × 2) ÷ (3 + 2) = (240 + 120) ÷ 5 = **72**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages",
+  "nta_question_id": "481804117719"
+ },
+ {
+  "id": "P1-2026DEC-Q40",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Identify the correct statements regarding the landfill gases.",
+  "items": [
+   "They are produced by decomposition of Municipal Solid Waste.",
+   "They contain a significant amount of methane.",
+   "They contribute to the global warming.",
+   "They contribute to air pollution."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B and C only",
+   "B, C and D only",
+   "A, C and D only",
+   "A, B, C and D"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C and D**\n\nLandfill gas forms when organic municipal waste decomposes without air (A). It is roughly half **methane** and half CO₂ (B). Methane is a strong greenhouse gas (C), and the gas also carries odorous and toxic trace compounds into the air (D). All four are correct.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Pollution: sources and effects",
+  "nta_question_id": "481804117739"
+ },
+ {
+  "id": "P1-2026DEC-Q41",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Citizen journalism in mainstream news media intends to",
+  "options": [
+   "improve the speed of news reporting",
+   "reduce trust deficit through citizen participation",
+   "assist in public gatekeeping functions",
+   "help the media to solve citizen problems directly"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) reduce trust deficit through citizen participation**\n\nWhen mainstream outlets open space for citizens' reports (user-generated content, \"citizen reporter\" slots), the stated aim is to make the news more participatory and so **win back public trust**. Speed is a side effect, and the newsroom keeps its gatekeeping role.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "481804117725"
+ },
+ {
+  "id": "P1-2026DEC-Q42",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "NEP (2020) has pointed out the urgent need of revitalization of Teacher Education sector and its regulatory system in order to raise standards, and restore",
+  "items": [
+   "integrity",
+   "credibility",
+   "efficacy",
+   "affordability",
+   "high quality"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, C, and E only",
+   "B, C, D, and E only",
+   "A, B, C, and E only",
+   "A, B, C, D, and E"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B, C, and E only**\n\nNEP 2020 (para 15.1) says teacher education and its regulatory system need revitalising \"to raise standards and restore **integrity, credibility, efficacy, and high quality**\". Affordability is not in the list.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "481804117741"
+ },
+ {
+  "id": "P1-2026DEC-Q43",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following statements are true?",
+  "items": [
+   "Events that disrupt the status quo make news.",
+   "Native advertising and advertorials are sponsored content.",
+   "Editorials are hard news stories.",
+   "Journalistic and editorial functions are complementary in news presentation."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A and B only",
+   "B and D only",
+   "B, C and D only",
+   "A, B and D only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B and D only**\n\nA is true: disruption of the normal is a core news value. B is true: native ads and advertorials are paid content dressed as editorial. D is true: reporting and editing work together. C is false: editorials are opinion, not hard news.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media",
+  "nta_question_id": "481804117746"
+ },
+ {
+  "id": "P1-2026DEC-Q44",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The acronym 'NCIVE' stands for:",
+  "options": [
+   "National Committee for the Integration of Vocational Education",
+   "National Council for the Integration of Vocational Education",
+   "National Council for Inclusion of Vocational Education",
+   "National Committee for Incorporation of Vocational Education"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) National Committee for the Integration of Vocational Education**\n\nNEP 2020 (para 16.5) asks the Ministry to set up a **National Committee for the Integration of Vocational Education** (NCIVE), with experts in vocational education and representatives across ministries, to oversee this work.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education",
+  "nta_question_id": "481804117727"
+ },
+ {
+  "id": "P1-2026DEC-Q45",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I (Constitutional provision)",
+    "items": [
+     "Article 21 A",
+     "Article 45",
+     "Article 51 A (k)",
+     "Article 46"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II (Focus area)",
+    "items": [
+     "Duty of parents/guardians to provide opportunities for education to children between the age 6 to 14 years",
+     "Right to free and compulsory education for all children between the age 6 to 14 years",
+     "Early childhood care and education for all children between the age of 6 years",
+     "Promotion of educational and economic interests of SC, ST and other weaker sections"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-III, C-I, D-IV",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-II, B-III, C-I, D-IV**\n\n- **Article 21A**: the fundamental right to free and compulsory education for children aged 6–14 (A-II).\n- **Article 45** (as substituted in 2002): early childhood care and education for children below 6 (B-III).\n- **Article 51A(k)**: the fundamental duty of parents and guardians to provide opportunities for education to children aged 6–14 (C-I).\n- **Article 46**: promotion of the educational and economic interests of SCs, STs and other weaker sections (D-IV).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Polity, governance and constitutional bodies",
+  "nta_question_id": "481804117747"
+ },
+ {
+  "id": "P1-2026DEC-Q46",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The dual concern of Cryptology is to",
+  "passage": "Cryptology is a short step from the secret languages of children and the underworld to the world of secret intelligence, with its dual concern to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other. Cryptology is essentially a two-part science. One branch of the subject, cryptography, deals with the task of making messages secure, so that they cannot be understood by an enemy. The other branch, cryptoanalysis, is concerned with extracting the meaning from enemy messages that have been intercepted. The two branches are often referred to as 'code-making' and 'code-breaking'; but these popular names are inadequate, because they fail to distinguish the special sense of 'code' in this field. In cryptology code has to be distinguished from cipher. A code is a system of phrases, words, syllables, or letters, each of which has an associated 'code word' or 'code number'; it may be 'decoded' using a 'codebook'. A cipher, by contrast, is a system by which a message is 'enciphered' by transforming its letters in various ways, by substitution or transposition; it may be 'deciphered' using a 'key'.",
+  "options": [
+   "penetrate the corresponding security systems of the other side",
+   "preserve the military, commercial and scientific security of one side",
+   "to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other",
+   "transfer messages"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other**\n\nThe first sentence names *both* halves of the \"dual concern\": protecting one's own security **and** penetrating the other side's. Options (1) and (2) give only one half each.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "481804117751"
+ },
+ {
+  "id": "P1-2026DEC-Q47",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Cryptoanalysis is concerned with",
+  "passage": "Cryptology is a short step from the secret languages of children and the underworld to the world of secret intelligence, with its dual concern to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other. Cryptology is essentially a two-part science. One branch of the subject, cryptography, deals with the task of making messages secure, so that they cannot be understood by an enemy. The other branch, cryptoanalysis, is concerned with extracting the meaning from enemy messages that have been intercepted. The two branches are often referred to as 'code-making' and 'code-breaking'; but these popular names are inadequate, because they fail to distinguish the special sense of 'code' in this field. In cryptology code has to be distinguished from cipher. A code is a system of phrases, words, syllables, or letters, each of which has an associated 'code word' or 'code number'; it may be 'decoded' using a 'codebook'. A cipher, by contrast, is a system by which a message is 'enciphered' by transforming its letters in various ways, by substitution or transposition; it may be 'deciphered' using a 'key'.",
+  "options": [
+   "Sending messages to the enemy",
+   "Decoding enemy messages that have been intercepted",
+   "Making messages secure",
+   "Creating a chain of messages"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Decoding enemy messages that have been intercepted**\n\nThe passage: cryptoanalysis \"is concerned with extracting the meaning from enemy messages that have been intercepted\", i.e. code-breaking. Making messages secure (3) is cryptography.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "481804117753"
+ },
+ {
+  "id": "P1-2026DEC-Q48",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Cryptography deals with",
+  "passage": "Cryptology is a short step from the secret languages of children and the underworld to the world of secret intelligence, with its dual concern to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other. Cryptology is essentially a two-part science. One branch of the subject, cryptography, deals with the task of making messages secure, so that they cannot be understood by an enemy. The other branch, cryptoanalysis, is concerned with extracting the meaning from enemy messages that have been intercepted. The two branches are often referred to as 'code-making' and 'code-breaking'; but these popular names are inadequate, because they fail to distinguish the special sense of 'code' in this field. In cryptology code has to be distinguished from cipher. A code is a system of phrases, words, syllables, or letters, each of which has an associated 'code word' or 'code number'; it may be 'decoded' using a 'codebook'. A cipher, by contrast, is a system by which a message is 'enciphered' by transforming its letters in various ways, by substitution or transposition; it may be 'deciphered' using a 'key'.",
+  "options": [
+   "Decoding messages",
+   "Making messages that can be easily understood",
+   "Making messages secure, so that they cannot be understood by an enemy",
+   "Intercepting messages"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Making messages secure, so that they cannot be understood by an enemy**\n\nStated directly: cryptography \"deals with the task of making messages secure, so that they cannot be understood by an enemy\" (code-making).",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "481804117752"
+ },
+ {
+  "id": "P1-2026DEC-Q49",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In Cipher system a message is 'enciphered' by",
+  "passage": "Cryptology is a short step from the secret languages of children and the underworld to the world of secret intelligence, with its dual concern to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other. Cryptology is essentially a two-part science. One branch of the subject, cryptography, deals with the task of making messages secure, so that they cannot be understood by an enemy. The other branch, cryptoanalysis, is concerned with extracting the meaning from enemy messages that have been intercepted. The two branches are often referred to as 'code-making' and 'code-breaking'; but these popular names are inadequate, because they fail to distinguish the special sense of 'code' in this field. In cryptology code has to be distinguished from cipher. A code is a system of phrases, words, syllables, or letters, each of which has an associated 'code word' or 'code number'; it may be 'decoded' using a 'codebook'. A cipher, by contrast, is a system by which a message is 'enciphered' by transforming its letters in various ways, by substitution or transposition; it may be 'deciphered' using a 'key'.",
+  "options": [
+   "transforming its letters in various ways, by substitution or transposition",
+   "'codebook'",
+   "the advice of mathematicians",
+   "the advice of logicians"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) transforming its letters in various ways, by substitution or transposition**\n\nThe last sentence: a cipher enciphers a message \"by transforming its letters in various ways, by substitution or transposition\". The codebook belongs to codes, not ciphers.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "481804117755"
+ },
+ {
+  "id": "P1-2026DEC-Q50",
+  "subject": "paper1",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 1",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Every answer was worked out independently and matches the answer marked on the coaching copy of the sheet the owner shared, so the answers are marked cross-checked."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "A code can be decoded using a",
+  "passage": "Cryptology is a short step from the secret languages of children and the underworld to the world of secret intelligence, with its dual concern to preserve the military, commercial and scientific security of one side, and to penetrate the corresponding security systems of the other. Cryptology is essentially a two-part science. One branch of the subject, cryptography, deals with the task of making messages secure, so that they cannot be understood by an enemy. The other branch, cryptoanalysis, is concerned with extracting the meaning from enemy messages that have been intercepted. The two branches are often referred to as 'code-making' and 'code-breaking'; but these popular names are inadequate, because they fail to distinguish the special sense of 'code' in this field. In cryptology code has to be distinguished from cipher. A code is a system of phrases, words, syllables, or letters, each of which has an associated 'code word' or 'code number'; it may be 'decoded' using a 'codebook'. A cipher, by contrast, is a system by which a message is 'enciphered' by transforming its letters in various ways, by substitution or transposition; it may be 'deciphered' using a 'key'.",
+  "options": [
+   "a cipher",
+   "a codebook",
+   "a dictionary",
+   "a thesaurus"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) a codebook**\n\nA code \"may be 'decoded' using a 'codebook'\", while a cipher is deciphered with a key.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension",
+  "nta_question_id": "481804117754"
+ }
+]

@@ -68,7 +68,7 @@ A newborn has about **270–300** bones; many fuse. Largest bone: **femur**; sma
 
 [[PYQ: YOGA-2017JAN-P2-Q44, YOGA-2018DEC-P2-Q31]]
 
-**Carpals (wrist), 8** — proximal row: **scaphoid, lunate**, triquetrum, pisiform; distal row: trapezium, trapezoid, **capitate**, hamate (mnemonic: *"Some Lovers Try Positions That They Can't Handle"*). **Tarsals, 7**: talus, calcaneus (heel, largest tarsal), navicular, cuboid, 3 cuneiforms.
+**Carpals (wrist), 8** — proximal row: **scaphoid, lunate**, triquetrum, pisiform; distal row: trapezium, trapezoid, **capitate**, hamate (mnemonic: *"Some Lovers Try Positions That They Can't Handle"*). Asked: lunate, hamate, trapezium and pisiform are wrist bones; the maxilla is not. [[PYQ: YOGA-2026DEC-P2-Q100]] **Tarsals, 7**: talus, calcaneus (heel, largest tarsal), navicular, cuboid, 3 cuneiforms.
 
 **Bones and their locations** (matching questions):
 - **Malleus** (and incus, stapes) → **ear**; **maxilla** → **upper jaw**; **scaphoid** → **wrist**; **sternum** → **chest**. [[PYQ: YOGA-2019JUN-P2-Q44]]

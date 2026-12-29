@@ -95,7 +95,7 @@ Matching asked: **cerebrum** → controls emotions, hearing and vision; **cerebe
 | XI | Accessory | motor | sternocleidomastoid, trapezius |
 | XII | Hypoglossal | motor | tongue movement |
 
-The **fourth cranial nerve is the trochlear**. [[PYQ: YOGA-2019DEC-P2-Q087]]
+The **fourth cranial nerve is the trochlear**. [[PYQ: YOGA-2019DEC-P2-Q087]] Nerves I, II and VIII are **purely sensory**, with no motor neurons: so the optic nerve (II) is the answer when asked which carries no motor fibres. [[PYQ: YOGA-2026DEC-P2-Q087]]
 
 **Meninges, CSF and blood–brain barrier** [[LIKELY]]:
 - **Meninges** (outside → in): **dura mater**, **arachnoid mater**, **pia mater**; CSF flows in the **subarachnoid space**.
@@ -161,5 +161,7 @@ Light-sensitive pigments **are** present in the cones; and different combination
 **Order of hearing**: **auricle → tympanic membrane → ossicles → vestibule** (stapes pushes the oval window) → **cochlea** (hair cells turn vibration into nerve impulses → cochlear nerve → auditory cortex, temporal lobe). [[PYQ: YOGA-2025JUN-P2-Q092]]
 
 **Taste** (gustation) — taste buds on the tongue's papillae; five basic tastes: **sweet, sour, salty, bitter, umami**; nerves VII, IX, X. **Smell** (olfaction) — olfactory epithelium in the nasal roof; nerve I; the only sense not relayed through the thalamus first; closely tied to the limbic system (emotion, memory).
+
+**Epidermis**, from the surface inward: stratum **corneum** → **lucidum** (thick skin only) → **granulosum** → **spinosum** → **germinativum** (basale, where new cells form). [[PYQ: YOGA-2026DEC-P2-Q076]]
 
 **Skin senses** [[LIKELY]]: **Meissner's corpuscles** (light touch), **Merkel discs** (touch, pressure), **Pacinian corpuscles** (deep pressure, vibration), **Ruffini endings** (stretch), **free nerve endings** (pain, temperature). **Proprioceptors**: muscle spindles, Golgi tendon organs, joint receptors — the basis of body awareness in asana.

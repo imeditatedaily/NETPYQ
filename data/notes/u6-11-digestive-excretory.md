@@ -54,6 +54,8 @@ Total length ~9 m (in the cadaver). Wall layers (from inside): **mucosa**, **sub
 - **Chief (peptic) cells**: **pepsinogen** → pepsin (protein digestion); gastric lipase;
 - **G cells**: **gastrin**; mucous cells: protective mucus and bicarbonate.
 
+Minor gastric enzymes, as matched in a question: **gastric lipase** splits butter fat into fatty acids and glycerides; **gastric amylase** turns starch into dextrin and maltose; **gelatinase** breaks gelatin and meat collagen into peptides; **rennin** curdles milk. [[PYQ: YOGA-2026DEC-P2-Q116]]
+
 **Pancreas** — exocrine part: ~1.5 L/day of alkaline juice (pH ~8) with **trypsinogen** (activated to trypsin by enterokinase), chymotrypsinogen, **pancreatic amylase**, **lipase** (main fat-digesting enzyme), nucleases, and bicarbonate (neutralises acid chyme).
 
 **Intestinal juice** (succus entericus): brush-border enzymes — maltase, sucrase, **lactase** (its lack = lactose intolerance), peptidases, enterokinase.

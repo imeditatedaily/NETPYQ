@@ -1,0 +1,3304 @@
+[
+ {
+  "id": "YOGA-2026DEC-P2-Q051",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 51,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "According to Brihadaranyaka Upanishad",
+  "items": [
+   "Vak Rigved",
+   "Man Yajurved",
+   "Pran Samved",
+   "Man Atharvaved",
+   "Pran Rigved"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "B, C, D Only",
+   "D, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A, B, C Only**\n\nBṛhadāraṇyaka 1.5.5 equates the three Vedas with speech, mind and breath: **speech is the Ṛgveda, mind the Yajurveda and prāṇa the Sāmaveda**. So A, B and C are right; D (mind as Atharvaveda) and E (prāṇa as Ṛgveda) mix up the pairs.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Brihadaranyaka Upanishad",
+  "nta_question_id": "481804117816"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q052",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 52,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What should be done before Exhalation according to Yogakundalyupanishad?",
+  "options": [
+   "Mula Bandha",
+   "Uddiyana Bandha",
+   "Jalandhara Bandha",
+   "Asana"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Uddiyana Bandha**\n\nThe Upaniṣad gives the same rule as Haṭha Pradīpikā: mūla bandha is applied at the start of practice, jālandhara at the end of inhalation, and **uḍḍiyāna at the end of retention, just before exhalation** (kumbhakānte recakādau).",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Yogakundali Upanishad",
+  "nta_question_id": "481804117775"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q053",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 53,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II according to Siddhasiddantapaddati:",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Mahasalila",
+     "Mahavayu",
+     "Mahateja",
+     "Mahaprithivi"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Raktavarna",
+     "Pitavarna",
+     "Swetavarna",
+     "Dhumravarna"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-I, C-III, D-II",
+   "A-IV, B-II, C-III, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-IV, B-III, C-II, D-I"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-III, B-IV, C-I, D-II**\n\nThe great elements carry their classical colours: **water white** (mahāsalila, śveta), **air smoky** (mahāvāyu, dhūmra), **fire red** (mahāteja, rakta) and **earth yellow** (mahāpṛthivī, pīta). A-III, B-IV, C-I, D-II.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Siddha Siddhanta Paddhati",
+  "nta_question_id": "481804117840"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q054",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 54,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II according to Bhagavadgita",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Sattva",
+     "Rajas",
+     "Tamas",
+     "Ahara"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Burning",
+     "Increase Happiness",
+     "Three Types",
+     "Half-Cooked"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-IV, B-III, C-I, D-II",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-II, C-IV, D-I"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-II, B-I, C-IV, D-III**\n\nGītā 17.7–10 on food:\n\n- Food is of **three kinds** (āhāras tv api sarvasya trividhaḥ, 17.7): D-III.\n- **Sāttvic** food increases life, strength, health and **happiness** (17.8): A-II.\n- **Rājasic** food is bitter, sour, salty, very hot, pungent, dry and **burning** (vidāhin, 17.9): B-I.\n- **Tāmasic** food is yātayāma, rendered here as **half-cooked** or spoiled (17.10): C-IV.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117831"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q055",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 55,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "According to Trisikhabrahmana, arrange the following Yama practices in order:",
+  "items": [
+   "Daya",
+   "Arjava",
+   "Asteya",
+   "Brahmacharya",
+   "Satya"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, C, D, A, B",
+   "A, B, D, C, E",
+   "E, D, C, B, A",
+   "D, C, B, E, A"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) E, C, D, A, B**\n\nTriśikhibrāhmaṇa lists ten yamas: ahiṃsā, **satya, asteya, brahmacarya, dayā, ārjava**, kṣamā, dhṛti, mitāhāra and śauca. The five given fall in the order Satya, Asteya, Brahmacharya, Daya, Arjava: E, C, D, A, B.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Trishikhibrahmana Upanishad",
+  "nta_question_id": "481804117805"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q056",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 56,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The sloka, Uddhredatmanatmanam natmanamavasadayet | Atmaiva hyatmano bandhuratmaiva ripuratmanah, is describe in the Bhagavad Gita-",
+  "options": [
+   "Bhagavad Gita 5/5",
+   "Bhagavad Gita 6/5",
+   "Bhagavad Gita 5/6",
+   "Bhagavad Gita 6/6"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Bhagavad Gita 6/5**\n\n\"Let one lift oneself by oneself and not degrade oneself; the self alone is one's friend and the self alone one's enemy\" is **Gītā 6.5**, in the chapter on dhyāna yoga. The next verse (6.6) explains when the self is friend and when enemy.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117774"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q057",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 57,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Write in order the characteristics of Paramatma according to Swetaswatara Upanishad?",
+  "items": [
+   "Shantam",
+   "Nishkriyam",
+   "Niravadyam",
+   "Nishkalam",
+   "Paramsetum"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, B, A, C, E",
+   "A, B, C, D, E",
+   "A, D, B, E, C",
+   "E, A, D, C, B"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) D, B, A, C, E**\n\nŚvetāśvatara 6.19 describes the Supreme as *niṣkalaṃ niṣkriyaṃ śāntaṃ niravadyaṃ nirañjanam, amṛtasya paraṃ setum*: partless, actionless, peaceful, blameless, stainless, the highest bridge to immortality. Nishkalam, Nishkriyam, Shantam, Niravadyam, Paramsetum: D, B, A, C, E.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Shvetashvatara Upanishad",
+  "nta_question_id": "481804117796"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q058",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 58,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II according to Aitareya Upanishad:",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Ambha",
+     "Marichi",
+     "Mara",
+     "Aapa"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Antariksha",
+     "Prithvi",
+     "Below Prithvi",
+     "Swarg"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-II, B-I, C-IV, D-III",
+   "A-III, B-II, C-I, D-IV",
+   "A-IV, B-I, C-II, D-III"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-IV, B-I, C-II, D-III**\n\nAitareya 1.1.2 names the four worlds the Self created: **ambhas**, the waters beyond heaven (svarga, A-IV); **marīci**, the rays, which are the mid-region (antarikṣa, B-I); **mara**, the mortal world, the earth (C-II); and **āpaḥ**, the waters below the earth (D-III).",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Aitareya Upanishad",
+  "nta_question_id": "481804117830"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q059",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 59,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Duration of each cardiac cycle is about",
+  "options": [
+   "0.8 Sec",
+   "0.88 Sec",
+   "0.3 Sec",
+   "0.5 Sec"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 0.8 Sec**\n\nAt a resting heart rate of about 72 beats a minute, one cycle lasts 60 ÷ 72 ≈ **0.8 s**: about 0.1 s of atrial systole, 0.3 s of ventricular systole and 0.4 s of diastole.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: respiratory system",
+  "nta_question_id": "481804117783"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q060",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 60,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which is not correct for the Swetashwetaropanisha?",
+  "items": [
+   "This belongs to the Krishna Yajurvediya Branch.",
+   "There are five chapters in this Upanishada.",
+   "In the first chapter, there is a query about the origin of the world.",
+   "In this Upanishada, there is a description of the human body with nine doors.",
+   "The last Rishi directed that this divine knowledge is given only to worthy persons."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C, D, E only",
+   "A, C, D, E only",
+   "A, B, D, E only",
+   "A, B, C, E only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, C, D, E only**\n\nCheck each statement:\n\n- A is true: it belongs to the Kṛṣṇa Yajurveda.\n- **B is false**: the Upaniṣad has **six** chapters, not five.\n- C is true: it opens by asking what the cause of the world is (1.1).\n- D is true: 3.18 speaks of the embodied self in the city of nine gates.\n- E is true: 6.22 forbids giving the teaching to anyone not calm, or not a son or disciple.\n\nThe question is worded the wrong way round: no option is \"B only\". The options list the *true* statements, and the set that leaves out the one false statement (B) is option (2).",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Shvetashvatara Upanishad",
+  "nta_question_id": "481804117826"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q061",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 61,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "List the correct sequence to conduct a yogic lesson",
+  "items": [
+   "Creating an environment suitable.",
+   "Allot time for getting the feel of the practice.",
+   "Establish the concept of yoga practice by verbal instruction.",
+   "Give demonstration.",
+   "Analyze the whole performance into suitable parts or stages."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C, E, D",
+   "A, C, D, E, B",
+   "A, E, C, D, B",
+   "A, D, B, C, E"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, C, D, E, B**\n\nA lesson moves from setting to whole to parts to practice: prepare a **suitable environment** (A), **introduce the practice in words** (C), **demonstrate** it whole (D), **break it into stages** (E), and finally **give time for the learners to get the feel** of it themselves (B).",
+  "macro_unit": "Yoga Unit 9: Applications of Yoga",
+  "micro_topic": "Methods of teaching yoga",
+  "nta_question_id": "481804117803"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q062",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 62,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Until which nadi's impurities are eliminated, the pranayama should be practised according to Hathapradipika?",
+  "options": [
+   "Ida Nadi",
+   "Pingala Nadi",
+   "Sushumna Nadi",
+   "Saraswati Nadi"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Sushumna Nadi**\n\nHaṭha Pradīpikā 2.4–2.6: while the nāḍīs are full of impurity the breath cannot enter the middle channel, so prāṇāyāma is to be practised daily, with a sāttvic mind, **until the impurities lodged in suṣumṇā are cleared**.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Pranayama in Hatha Pradipika",
+  "nta_question_id": "481804117788"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q063",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 63,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which Nadi is affected during Prarthana in Pranam Mudra, according to Swami Dhirendra Bramhachari ji?",
+  "options": [
+   "Ida",
+   "Hastajiva",
+   "Manovaha",
+   "Kuhu"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Manovaha**\n\nPrārthanā, standing with palms joined in praṇāma mudrā, is the opening practice of Dhirendra Brahmachari's *sūkṣma vyāyāma*. It is a concentration exercise, so it is linked with **manovaha nāḍī**, the channel of the mind; the other three are among the classical nāḍīs of the body.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 9: Applications of Yoga",
+  "micro_topic": "Contemporary yogic practices",
+  "nta_question_id": "481804117764"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q064",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 64,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following statements is incorrect regarding the explanation of Devotion (Bhakti) in the Narada Bhakti Sutras?",
+  "options": [
+   "Devotion is Param-premrupa",
+   "Devotion is Amrit-swarupa",
+   "Upon knowing which, a human becomes intoxicated, stunned, and self-absorbed.",
+   "Prema-bhakti is Desirable"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Prema-bhakti is Desirable**\n\nSūtras 2, 3 and 6 say bhakti is of the nature of supreme love (parama-prema-rūpā), of the nature of nectar (amṛta-svarūpā), and that knowing it one becomes intoxicated, still and delighted in the Self. Sūtra 7 says the opposite of option (4): bhakti **is not of the nature of desire** (sā na kāmayamānā), because it is renunciation.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Narada Bhakti Sutra",
+  "nta_question_id": "481804117758"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q065",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 65,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "In terms of the number of verses, which of the following sequences in ascending order is correct –",
+  "items": [
+   "Samatvam yoga uchyate",
+   "Nainam chhindanti shastrani",
+   "Yogi tasmaan yogi bhavarjuna",
+   "Yoga bhavati dukhhaha",
+   "Gahana karmano gatih"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "B, A, E, D, C",
+   "B, A, C, E, D",
+   "A, B, E, D, C",
+   "B, D, C, A, E"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) B, A, E, D, C**\n\nLocate each phrase in the Gītā: *nainaṃ chindanti śastrāṇi* 2.23 (B); *samatvaṃ yoga ucyate* 2.48 (A); *gahanā karmaṇo gatiḥ* 4.17 (E); *yogo bhavati duḥkhahā* 6.17 (D); *tasmād yogī bhavārjuna* 6.46 (C). In ascending order: B, A, E, D, C.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117813"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q066",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 66,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following chittas is Anasaya?",
+  "options": [
+   "Mantraja",
+   "Tapaja",
+   "Dhyanaja",
+   "Aushadhija"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Dhyanaja**\n\nYoga Sūtra 4.1 lists five sources of siddhi (birth, herbs, mantra, austerity, samādhi). Sūtra 4.6 says that of the minds so produced, only the one **born of meditation (dhyānaja) is free of latent impressions** (anāśaya).",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Kaivalya Pada: dharmamegha and kaivalya",
+  "nta_question_id": "481804117780"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q067",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 67,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II regarding the practices related to Mudras according to Hathayogapradipika:",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Mahamudra",
+     "Mahabandha",
+     "Khechari",
+     "Shaktichalanam"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Yonimudra",
+     "Vajrasanam",
+     "Kantabandha",
+     "Jihvabandha"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-III, B-IV, C-II, D-I",
+   "A-IV, B-III, C-II, D-I",
+   "A-III, B-I, C-II, D-IV"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-III, B-IV, C-I, D-II**\n\nTwo links settle it. **Mahāmudrā** is held with the chin lock (kaṇṭha bandha, A-III), and **śakticālana** is done sitting in **vajrāsana** (D-II). Only option (1) has both. It also links mahābandha with the tongue lock (B-IV) and khecarī with yoni mudrā (C-I).",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Mudras and bandhas in Hatha Pradipika",
+  "nta_question_id": "481804117844"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q068",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 68,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Write the names of Prajnan in reverse order according to Aitareya Upanishad:",
+  "items": [
+   "Vijnan",
+   "Medha",
+   "Manisha",
+   "Kaam",
+   "Sankalp"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, B, A, C, D",
+   "C, B, D, A, E",
+   "D, E, C, B, A",
+   "B, E, C, A, D"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) D, E, C, B, A**\n\nAitareya 3.2 lists the names of prajñāna: saṃjñāna, ājñāna, **vijñāna**, prajñāna, **medhā**, dṛṣṭi, dhṛti, mati, **manīṣā**, jūti, smṛti, **saṅkalpa**, kratu, asu, **kāma**, vaśa. Forward the five run A, B, C, E, D, so in reverse: **D, E, C, B, A**.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Aitareya Upanishad",
+  "nta_question_id": "481804117797"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q069",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 69,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Acharya Hemachandra",
+     "Somadevasuri",
+     "Haribhadrasuri",
+     "Shritulsi"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Yogabindu",
+     "Manonushasanam",
+     "Yogashastra",
+     "Yogasara"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-III, B-IV, C-I, D-II**\n\nThese are Jaina yoga texts. Hemacandra wrote the **Yogaśāstra** (A-III), Haribhadra Sūri the **Yogabindu** (C-I) and Ācārya Tulsī the **Manonuśāsanam** (D-II), which leaves the **Yogasāra** with Somadeva Sūri (B-IV).",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Yoga in Jainism and Buddhism",
+  "nta_question_id": "481804117837"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q070",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 70,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match correctly the cell organelles with its functions",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Mitochondria",
+     "Lysosome",
+     "Peroxisomes",
+     "Ribosomes"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Degradation of wornout organelles",
+     "Production of energy",
+     "Synthesis of Protein",
+     "Oxygen utilization"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-IV, D-III",
+   "A-II, B-I, C-IV, D-III",
+   "A-II, B-I, C-III, D-IV",
+   "A-II, B-IV, C-III, D-I"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-II, B-I, C-IV, D-III**\n\nMitochondria **produce energy** as ATP (A-II); lysosomes **digest worn-out organelles** (B-I); peroxisomes carry out **oxygen-using** oxidations, breaking down peroxides and fatty acids (C-IV); ribosomes **synthesise protein** (D-III).",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: cell and tissues",
+  "nta_question_id": "481804117832"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q071",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 71,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II related to Avasthas according to Hathapradipika:",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Arambhavastha",
+     "Ghatavastha",
+     "Parichayavastha",
+     "Nishpattiavastha"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Yogeswarasama",
+     "Sahajaananda",
+     "Paramananda",
+     "Divyadeha"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-I, C-IV, D-II",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-II, D-I**\n\nHaṭha Pradīpikā 4.69–77 on the four stages of nāda:\n\n- **Ārambha**: the yogi gets a **divine body**, radiant and fragrant (A-IV).\n- **Ghaṭa**: piercing the Viṣṇu knot, a sign of **supreme bliss** (B-III).\n- **Paricaya**: mastering the joy of the mind, **natural bliss** (sahajānanda) arises (C-II).\n- **Niṣpatti**: the mind becomes one and the yogi is **equal to the Lord** (yogīśvara-sama) (D-I).",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Nadanusandhana in Hatha Pradipika",
+  "nta_question_id": "481804117843"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q072",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 72,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "According to the Narada Bhakti Sutras, Prema-rupa Bhakti (devotion in the form of love), while being one, is of eleven types; the correct sequence of those described eleven types is",
+  "items": [
+   "Kantasakti, Vatsalyasakti",
+   "Poojasakti, Smarnasakti (Devotional attachment, attachment through remembrance)",
+   "Gun-mahatmayaasakti, Roopaasakti (Attachment to great qualities, attachment to form)",
+   "Aatmanivedanaasakti, Tanmayaasakti, Paramviharaasakti (Attachment to self-surrender, attachment to that Maya, attachment to the supreme abode)",
+   "Dasyaasakti, Sakhyaasakti (Devotional attachment, friendly attachment)"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "C, B, E, D, A",
+   "A, B, C, D, E",
+   "C, B, E, A, D",
+   "C, A, D, B, E"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) C, B, E, A, D**\n\nSūtra 82 lists the eleven attachments in this order: guṇa-māhātmya, rūpa (C); pūjā, smaraṇa (B); dāsya, sakhya (E); vātsalya, kāntā (A); ātma-nivedana, tanmayatā, parama-viraha (D). The last is the attachment of supreme *separation* (viraha), which the item renders as \"supreme abode\".",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Narada Bhakti Sutra",
+  "nta_question_id": "481804117804"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q073",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 73,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which practice is very useful to minimize Klesas as per Yogadarsana?",
+  "options": [
+   "Kriya Yoga",
+   "Jnana yoga",
+   "Bhakti Yoga",
+   "Raja yoga"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Kriya Yoga**\n\nYoga Sūtra 2.2: kriyā yoga (tapas, svādhyāya, Īśvara-praṇidhāna, 2.1) is practised **to weaken the kleśas** (kleśa-tanūkaraṇa) and to bring about samādhi.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Kriya Yoga",
+  "nta_question_id": "481804117779"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q074",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 74,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following will not come under Mahayoga according to Hatharatnavali:",
+  "items": [
+   "Karma Yoga",
+   "Mantra Yoga",
+   "Bhakti Yoga",
+   "Jnana Yoga",
+   "Laya Yoga"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "B, C, D Only",
+   "D, E Only",
+   "A, C, D Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, C, D Only**\n\nHaṭharatnāvalī counts four yogas in the great yoga: **mantra, laya, haṭha and rāja**. Karma, bhakti and jñāna yoga (A, C, D) are not among them.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Hatha Ratnavali",
+  "nta_question_id": "481804117820"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q075",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 75,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which chapter of Siddhasiddhantapaddhatih describes the avadhutayogilaksana?",
+  "options": [
+   "Chapter 2",
+   "Chapter 4",
+   "Chapter 5",
+   "Chapter 6"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Chapter 6**\n\nSiddha Siddhānta Paddhati has six upadeśas: the origin of the body, its study, knowledge of the body, its support, its unity with the Supreme, and finally the **marks of the avadhūta yogi**, in the **sixth**.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Siddha Siddhanta Paddhati",
+  "nta_question_id": "481804117772"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q076",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 76,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Name the correct sequence of layers of the epidermis of the skin",
+  "items": [
+   "Stratum corneum",
+   "Stratum spinosum",
+   "Stratum lucidum",
+   "Stratum granulosum",
+   "Stratum germinativum"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, C, D, B, E",
+   "A, B, C, D, E",
+   "A, B, E, C, D",
+   "E, A, B, C, D"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A, C, D, B, E**\n\nFrom the surface inward: stratum **corneum**, **lucidum** (in thick skin), **granulosum**, **spinosum** and **germinativum** (basale), where new cells form. A, C, D, B, E.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: cell and tissues",
+  "nta_question_id": "481804117799"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q077",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 77,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "According to Yogbeej, which of the following pranayama practices eliminates Vata doshas?",
+  "options": [
+   "Suryabhedana",
+   "Seetali",
+   "Bhramari",
+   "Bhastrika"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Suryabhedana**\n\nIn the Haṭha texts **sūrya-bhedana** is the vāta-removing prāṇāyāma (Haṭha Pradīpikā 2.50 calls it *vāta-doṣa-ghna*); śītalī cools and acts on pitta, bhrāmarī calms the mind, and bhastrikā acts on all three doṣas.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Kumbhaka types across Hatha texts",
+  "nta_question_id": "481804117786"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q078",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 78,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which asana is known as Baddhakeki?",
+  "options": [
+   "Mayuram Padmakam",
+   "Mayuram Danda",
+   "Mayura Parsvakam",
+   "Sahajamayura"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Mayuram Padmakam**\n\n*Kekī* means peacock and *baddha* bound. The \"bound peacock\" is the peacock pose done with the legs locked in lotus, i.e. **padma-mayūra**.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Asanas in Hatha texts",
+  "nta_question_id": "481804117765"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q079",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 79,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In which of the following texts is it stated that—the union of the individual soul (Jivatma) with the Supreme Soul (Paramatma) is Samadhi?",
+  "options": [
+   "Hatha Yoga Pradipika",
+   "Kathopanishad",
+   "Yoga Darshana",
+   "Samkhya Philosophy"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Hatha Yoga Pradipika**\n\nHaṭha Pradīpikā 4.7: the state of equilibrium, the **union of jīvātman and paramātman** in which all thought has ceased, is called samādhi. Patañjali defines samādhi differently (3.3), and Sāṅkhya has no Paramātman.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Etymology and definitions of Yoga",
+  "nta_question_id": "481804117790"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q080",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 80,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Correct sequence of organelles in human cell from outer to inner.",
+  "items": [
+   "Nucleolus",
+   "Nucleus",
+   "Cell membrane",
+   "Mitochondria"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "C, A, B, D",
+   "C, D, B, A",
+   "C, D, A, B",
+   "A, D, B, C"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) C, D, B, A**\n\nMoving inward: the **cell membrane** (C), the cytoplasm with its **mitochondria** (D), the **nucleus** (B) and, inside it, the **nucleolus** (A).",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: cell and tissues",
+  "nta_question_id": "481804117809"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q081",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 81,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Aparigrahaḥ",
+     "Santoṣa",
+     "Satya",
+     "Swadhyaya"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Anuttamasukhalābhaḥ",
+     "Kriyāphalāśrayatvam",
+     "Janmakathāntāsambodhaḥ",
+     "Iṣṭadevatāsamprayogaḥ"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Match the list of disciplined practices with their respective results:",
+  "options": [
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-III, C-IV, D-II"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-III, B-I, C-II, D-IV**\n\nThe fruits of yama and niyama in Yoga Sūtra 2: **aparigraha** brings knowledge of the how and why of births (2.39, A-III); **santoṣa** brings unexcelled happiness (2.42, B-I); **satya** makes actions bear fruit (2.36, C-II); **svādhyāya** brings union with the chosen deity (2.44, D-IV).",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Yama and niyama and their siddhis",
+  "nta_question_id": "481804117834"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q082",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 82,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Murdhajyotisi",
+     "Purusha",
+     "Visayakshepi",
+     "Yoganganusthana"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Ashuddhikshaya",
+     "Pranayama",
+     "Siddhadarsanam",
+     "The master of Chitta"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-II, C-I, D-IV",
+   "A-III, B-I, C-II, D-IV",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-II, D-I**\n\n- *Mūrdha-jyotiṣi siddha-darśanam* (3.32): saṃyama on the light in the head gives **vision of the siddhas** (A-III).\n- The **puruṣa** is the unchanging **master of the chitta**, so its states are always known (4.18, B-IV).\n- The fourth **prāṇāyāma** \"goes beyond\" the external and internal objects (bāhyābhyantara-viṣayākṣepī, 2.51, C-II).\n- Practice of the limbs of yoga **destroys impurity** (yogāṅgānuṣṭhānād aśuddhi-kṣaye, 2.28, D-I).",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Yoga Sutra: structure and key sutras",
+  "nta_question_id": "481804117845"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q083",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 83,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Order the knowledge obtained from Pratibh –",
+  "items": [
+   "Subtle",
+   "Empirical",
+   "Remote",
+   "Past",
+   "Future"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "D, A, C, B, E",
+   "A, B, C, D, E",
+   "D, E, A, B, C",
+   "C, D, E, A, B"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, B, C, D, E**\n\nVyāsa on Yoga Sūtra 3.36: from prātibha comes knowledge of the **subtle, the hidden, the remote, the past and the future** (sūkṣma-vyavahita-viprakṛṣṭa-atīta-anāgata). The list here translates *vyavahita* (hidden) as \"empirical\", but the order is A, B, C, D, E.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Parinamas and vibhutis (Vibhuti Pada)",
+  "nta_question_id": "481804117812"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q084",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 84,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Who is Devotee according to Bhagavadgita?",
+  "items": [
+   "Jealous",
+   "Free from malice",
+   "Unconditional kindness",
+   "Satisfied",
+   "Arrogant"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "B, C, D Only",
+   "D, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) B, C, D Only**\n\nGītā 12.13–14: the devotee dear to Krishna **hates no being** (adveṣṭā), is **friendly and compassionate** (maitraḥ karuṇa eva ca), free of ego and **ever content** (santuṣṭaḥ satatam). Jealousy and arrogance are the opposite.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117815"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q085",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 85,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which Vitamin deficiency leads to cloudiness of the cornea?",
+  "options": [
+   "Vitamin B12",
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin E"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Vitamin A**\n\n**Vitamin A** deficiency causes xerophthalmia: night blindness, dry conjunctiva (Bitot's spots), then a dry, hazy cornea (xerosis) that can soften and ulcerate (keratomalacia).",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Nutrition: vitamins and deficiencies",
+  "nta_question_id": "481804117784"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q086",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 86,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the Bhagavadgita sloka concept related to food in reverse order.",
+  "items": [
+   "Impure",
+   "Malodorous",
+   "Tasteless",
+   "Stale",
+   "Leftover (defiled)"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, C, D, E, B",
+   "A, E, D, B, C",
+   "C, A, D, E, B",
+   "B, A, D, C, E"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, E, D, B, C**\n\nGītā 17.10 describes tāmasic food as *yātayāmaṃ gatarasaṃ pūti paryuṣitaṃ ca yat, ucchiṣṭam api cāmedhyam*: stale, **tasteless**, **malodorous**, **kept overnight**, **left over** and **impure**. Forward the five run C, B, D, E, A, so in reverse: **A, E, D, B, C**.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117798"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q087",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 87,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In which cranial nerve, Motor neurons are not situated:",
+  "options": [
+   "Cranial nerves III, IV",
+   "Cranial nerves V, VI",
+   "Cranial nerves IV, V",
+   "Cranial nerve II"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Cranial nerve II**\n\nThe **optic nerve (II)** is purely sensory (as are I and VIII). III, IV and VI are motor nerves to the eye muscles, and V is mixed, with motor fibres to the muscles of chewing.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: nervous system",
+  "nta_question_id": "481804117782"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q088",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 88,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "According to Yogasutra arrange in sequence the following sutras:",
+  "items": [
+   "Pratibhadva sarvam",
+   "Tasya vachakah pranavah",
+   "Ritambhara tatra pragya",
+   "Sthirasukhamasanam",
+   "Hanameshan kleshavduktam"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, C, E, D, A",
+   "B, C, D, A, E",
+   "B, C, A, E, D",
+   "B, C, D, E, A"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) B, C, D, A, E**\n\n*Tasya vācakaḥ praṇavaḥ* 1.27 (B); *ṛtambharā tatra prajñā* 1.48 (C); *sthira-sukham āsanam* 2.46 (D); *prātibhād vā sarvam* 3.33 (A); *hānam eṣāṃ kleśavad uktam* 4.28 (E).",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Yoga Sutra: structure and key sutras",
+  "nta_question_id": "481804117807"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q089",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 89,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is the exact reference of Yoga tradition described by Lord Krishna to Arjuna in Shrimadbhagavadgita?",
+  "options": [
+   "Shrimadbhgavadgita 4/1 & 2",
+   "Shrimadbhgavadgita 3/1 & 2",
+   "Shrimadbhgavadgita 2/1 & 2",
+   "Shrimadbhgavadgita 1/1 & 2"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Shrimadbhgavadgita 4/1 & 2**\n\nGītā **4.1–2**: Krishna taught this imperishable yoga to Vivasvān, who passed it to Manu and Manu to Ikṣvāku; handed down this way (paramparā) the royal sages knew it, until it was lost over time.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117791"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q090",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 90,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Name the vitamin that helps in reducing the risk of coronary heart diseases:",
+  "options": [
+   "Vitamin D",
+   "Vitamin B12",
+   "Vitamin B6",
+   "Vitamin A"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Vitamin B6**\n\n**Vitamin B6** (pyridoxine), with folate and B12, keeps blood homocysteine low; raised homocysteine damages the artery lining and is a risk factor for coronary disease. Nutrition texts give B6 as the vitamin for this role.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Nutrition: vitamins and deficiencies",
+  "nta_question_id": "481804117785"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q091",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 91,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "According to Patanjali, the nature of the Purusa is ..... alone",
+  "options": [
+   "Object",
+   "Consciousness",
+   "Matter",
+   "Drishya"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Consciousness**\n\nYoga Sūtra 2.20: *draṣṭā dṛśimātraḥ*, the seer is **pure seeing (consciousness) alone**. Object, matter and dṛśya (the seen) all belong to prakṛti.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Heya, hetu, hana, hanopaya (YS 2.16–2.26)",
+  "nta_question_id": "481804117769"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q092",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 92,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "statements",
+  "question_text": "Ujjai Pranayama with repetition of soham is recommended for people who have:",
+  "items": [
+   "Asthma",
+   "Insomnia",
+   "Hypertension",
+   "Mental Tension",
+   "Spinal spondylitis"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, C, D Only",
+   "B, D, E Only",
+   "C, D, E Only",
+   "B, C, E Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) B, D, E Only**\n\nSlow ujjāyī with the mantra *so'ham* is a calming, deepening practice. Yoga-therapy manuals prescribe it for **insomnia**, **mental tension** and, as a gentle breath awareness that needs no neck movement, for **spondylitis**.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
+  "micro_topic": "Yoga therapy: practice selection for common ailments",
+  "nta_question_id": "481804117828"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q093",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 93,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The most important practice in relieving chronic cough is......",
+  "options": [
+   "Khechari Mudra",
+   "Maha Mudra",
+   "Jnana Mudra",
+   "Yoni Mudra"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Khechari Mudra**\n\nIn khecarī the tongue is turned back into the throat, and the Haṭha texts credit it with freedom from disease. Applied to the throat, it is the mudrā given for chronic cough.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
+  "micro_topic": "Yoga therapy: respiratory disorders",
+  "nta_question_id": "481804117762"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q094",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 94,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Who is the foremost devotee?",
+  "options": [
+   "Distressed",
+   "Inquisitive",
+   "Desire for Material gain",
+   "Intellect"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Intellect**\n\nGītā 7.16–17: four kinds of people worship Krishna: the distressed, the seeker of knowledge, the seeker of wealth and the **wise (jñānī)**. Of these the jñānī, ever united and single-minded, is the best.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Bhagavad Gita",
+  "nta_question_id": "481804117768"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q095",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 95,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following sequences of statements regarding Pandit Shriram Sharma Ji is correct –",
+  "items": [
+   "He was born in Awal Kheda in 1911.",
+   "He founded Akhand Jyoti Deep in 1926.",
+   "He wrote the book \"Hamari Vasiyat aur Virasat\" (Our Will and Heritage).",
+   "The Swami Rama Himalayan Institute was established by him.",
+   "He founded the Akhil Vishwa Gayatri Parivar."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, C, D, E",
+   "A, B, D, E",
+   "B, C, D, E",
+   "A, B, C, E"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C, E**\n\nPt. Shriram Sharma Acharya was born in 1911 at Anwalkheda near Agra (A); lit the ever-burning lamp (akhaṇḍa dīpa) in 1926 (B); wrote the autobiographical *Hamari Vasiyat aur Virasat* (C); and founded the All World Gayatri Pariwar (E). **D is false**: the Himalayan Institute is Swami Rama's.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Modern yoga masters and institutions",
+  "nta_question_id": "481804117811"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q096",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 96,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which Chittabhumi eliminates all klesas of human beings according to Yogadarsana?",
+  "options": [
+   "Mudha",
+   "Niruddha",
+   "Ekagra",
+   "Vikshipta"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Ekagra**\n\nVyāsa on Yoga Sūtra 1.1: yoga in the **one-pointed (ekāgra)** mind reveals the real object, **destroys the kleśas**, loosens karma and leads toward nirodha; this is samprajñāta yoga. Niruddha is the state that follows.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Chitta-bhumis and chitta-vrittis",
+  "nta_question_id": "481804117778"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q097",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 97,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the below mentioned Nadis in sequence according to Sivasamhita:",
+  "items": [
+   "Sankini",
+   "Kuhu",
+   "Saraswati",
+   "Pusha",
+   "Payaswini"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, C, D, E, A",
+   "B, A, D, C, E",
+   "B, C, D, A, E",
+   "A, C, D, B, E"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) B, C, D, A, E**\n\nŚiva Saṃhitā's list of the fourteen chief nāḍīs runs suṣumṇā, iḍā, piṅgalā, gāndhārī, hastijihvā, **kuhū, sarasvatī, pūṣā, śaṅkhinī, payasvinī**, vāruṇī, alambuṣā, viśvodarī, yaśasvinī. B, C, D, A, E.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Shiva Samhita",
+  "nta_question_id": "481804117810"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q098",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 98,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following benefits of Bhastrika were mentioned in Hatharatnavali:",
+  "items": [
+   "Sleshmaharam",
+   "Vataharam",
+   "Chittaharam",
+   "Pittaharam",
+   "Gulmaplehadoshaharam"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "A, B, D Only",
+   "D, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, B, D Only**\n\nLike Haṭha Pradīpikā, Haṭharatnāvalī says bhastrikā removes all three doṣas: it is **śleṣma-hara, vāta-hara and pitta-hara**, and kindles the digestive fire. \"Chittaharam\" is not a benefit it lists.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Hatha Ratnavali",
+  "nta_question_id": "481804117819"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q099",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 99,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is the eighth rasa according to Chandogyopanishad?",
+  "options": [
+   "Jala",
+   "Udgitha",
+   "Sama",
+   "Richa"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Udgitha**\n\nChāndogya 1.1.2–3: earth is the essence of beings, water of earth, plants of water, man of plants, speech of man, ṛk of speech, sāman of ṛk and **udgītha (Om) of sāman**: the eighth and highest essence.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Chandogya Upanishad",
+  "nta_question_id": "481804117766"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q100",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 100,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which of the following options is correct regarding the bones found in the wrist?",
+  "items": [
+   "Maxilla",
+   "Lunate, Hamate",
+   "Trapezium",
+   "Pisiform"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "Only B, C, D",
+   "Only A",
+   "Only A & D",
+   "Only A & C"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Only B, C, D**\n\nThe eight carpals are the scaphoid, **lunate**, triquetrum and **pisiform** (proximal row) and the **trapezium**, trapezoid, capitate and **hamate** (distal row). The **maxilla** is the upper jaw bone.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: skeletal system",
+  "nta_question_id": "481804117814"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q101",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 101,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The fundamental yogic practice for treating migraine is...",
+  "options": [
+   "Kunjal Kriya",
+   "Yoga Nidra",
+   "Bhramari",
+   "Surya Namaskar"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Kunjal Kriya**\n\nYoga-therapy programmes for migraine start with **kuñjal** (voluntary vomiting of saline water), often with neti: attacks are linked with digestive upset and congestion, and kuñjal is held to relieve both. Yoga nidrā and bhrāmarī support it.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
+  "micro_topic": "Yoga therapy: neurological disorders",
+  "nta_question_id": "481804117760"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q102",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 102,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "How will a practitioner achieve success in Hatha Yoga?",
+  "options": [
+   "By maintaining secrecy",
+   "By exhibiting it to all",
+   "While achieving economic progress",
+   "By maintaining a lean body"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) By maintaining secrecy**\n\nHaṭha Pradīpikā 1.11: the yogi who wants success should keep haṭha vidyā **secret**; kept hidden it is potent, revealed it loses its power.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Sadhaka and badhaka tattvas in Hatha Yoga",
+  "nta_question_id": "481804117781"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q103",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 103,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "How many chakras mentioned in Siddhasiddhantapaddhati?",
+  "options": [
+   "Seven",
+   "Six",
+   "Eleven",
+   "Nine"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Nine**\n\nSiddha Siddhānta Paddhati (second upadeśa) describes **nine chakras** (nava-cakra), from the ādhāra up to the ākāśa chakra, unlike the six of later Haṭha texts.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Siddha Siddhanta Paddhati",
+  "nta_question_id": "481804117787"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q104",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 104,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which facts are very appropriate for Yoga tradition?",
+  "items": [
+   "Chaturanga Yoga was mentioned in Hatha Pradipika.",
+   "Saptang Yoga was mentioned in Gheranda Samhita.",
+   "84 Asana is mentioned in Shiva Samhita.",
+   "Ashtakarma is mentioned in Hatharatnavali",
+   "Yoga bija book written by Swami Vivekananda"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, C, E Only",
+   "A, D, E Only",
+   "B, D, E Only",
+   "A, B, C, D Only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C, D Only**\n\nA: Haṭha Pradīpikā 1.56 gives four limbs (āsana, kumbhaka, mudrā, nādānusandhāna). B: Gheraṇḍa Saṃhitā teaches seven-limbed yoga. C: Śiva Saṃhitā says there are 84 āsanas and describes four. D: Haṭharatnāvalī teaches eight cleansing acts (aṣṭakarma). **E is false**: the Yoga Bīja is a Nātha text ascribed to Gorakṣanātha, not Swami Vivekananda.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Schools of yoga and their texts",
+  "nta_question_id": "481804117821"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q105",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 105,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "In which organs do catecholamines cause relaxation of smooth muscles?",
+  "items": [
+   "Esophagus",
+   "Stomach and intestine",
+   "Gallbladder and Uterus",
+   "Arrector pili of skin",
+   "Urinary Bladder"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "B, C, D Only",
+   "A, B, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A, B, E Only**\n\nAdrenaline and noradrenaline **relax** the smooth muscle of the non-sphincter gut wall (**oesophagus, stomach, intestine**), the bronchioles and the **urinary bladder** wall. Physiology texts list the gall bladder, uterus, sphincters and **arrector pili** among the muscles they make *contract*, which rules out C and D.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: endocrine system and stress",
+  "nta_question_id": "481804117817"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q106",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 106,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the tattwa yantras with elements",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Square",
+     "Crescent moon",
+     "Inverted triangle",
+     "Hexagon"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Vayu",
+     "Agni",
+     "Apas",
+     "Prithvi"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-I, B-III, C-II, D-IV",
+   "A-IV, B-II, C-III, D-I",
+   "A-IV, B-III, C-I, D-II"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-II, D-I**\n\nThe element symbols: **square** for earth (pṛthvī, A-IV), **crescent moon** for water (āpas, B-III), **inverted triangle** for fire (agni, C-II), and **hexagon** (six-pointed star) for air (vāyu, D-I).",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Shat-chakras in health and healing",
+  "nta_question_id": "481804117833"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q107",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 107,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "The state of mind where the individual consciousness is oscillating is called?",
+  "options": [
+   "Moodha",
+   "Kshipta",
+   "Vikshipta",
+   "Ekagrata"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Vikshipta**\n\n**Vikṣipta** is the distracted mind that is steady at times and wanders at others. Kṣipta is restless throughout, mūḍha dull and inert, ekāgra one-pointed.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Chitta-bhumis and chitta-vrittis",
+  "nta_question_id": "481804117763"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q108",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 108,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which of the following statements should not be a part of the self-evaluation process by the teacher?",
+  "options": [
+   "He continuously teaches the same activities in the same manner.",
+   "He puts enough time and thought into planning lessons that have purpose and progression.",
+   "He tries to improve upon what he is doing with different procedures and organization.",
+   "He gives more time and attention to the students who are lagging in their skills."
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) He continuously teaches the same activities in the same manner.**\n\nSelf-evaluation is about planning, trying new procedures and helping weaker learners. **Repeating the same activities the same way** is the routine that self-evaluation is meant to break.",
+  "macro_unit": "Yoga Unit 9: Applications of Yoga",
+  "micro_topic": "Yoga classroom and lesson plan",
+  "nta_question_id": "481804117771"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q109",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 109,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which Shatkarma practice creates union between Prana and Apana?",
+  "options": [
+   "Kapalbhati",
+   "Basti",
+   "Nauli",
+   "Trataka"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Nauli**\n\n**Nauli** churns the abdomen, the seat of apāna and the digestive fire. It is credited with drawing apāna up to meet prāṇa at the navel, which is why it is valued as a preparation for kuṇḍalinī practice.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Shatkarma: practice and benefits",
+  "nta_question_id": "481804117794"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q110",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 110,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which facts are related to Patanjal Yogasutra?",
+  "items": [
+   "Ishwara is mentioned in Samadhipada.",
+   "Swadhyaya mentioned in Sadhanpad",
+   "There only four asana mentioned in this text.",
+   "Prakrati and Purusha are the part of this text.",
+   "Pancha Dharana is the part of Vibhutipada"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, D Only",
+   "B, C, D Only",
+   "D, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A, B, D Only**\n\nA: Īśvara is taught in Samādhi Pāda (1.23–29). B: svādhyāya appears in Sādhana Pāda (2.1, 2.32, 2.44). D: puruṣa and prakṛti run through the text. **C is false**: the sūtras name no āsanas at all (2.46 only defines āsana). **E is false**: the five dhāraṇās (one for each element) are taught in Gheraṇḍa Saṃhitā, not in Vibhūti Pāda.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Yoga Sutra: structure and key sutras",
+  "nta_question_id": "481804117822"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q111",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 111,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "First",
+     "Third",
+     "Fifth",
+     "Seventh"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Turyaga",
+     "Shubhechha",
+     "Tanumanasa",
+     "Asansakti"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-III, C-IV, D-I",
+   "A-III, B-II, C-IV, D-I",
+   "A-II, B-III, C-I, D-IV",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-III, C-IV, D-I**\n\nYoga Vāsiṣṭha's seven stages of knowledge: 1 **śubhecchā**, 2 vicāraṇā, 3 **tanumānasā**, 4 sattvāpatti, 5 **asaṃsakti**, 6 padārthābhāvinī, 7 **turyagā**. First II, third III, fifth IV, seventh I.",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Yoga Vasishtha",
+  "nta_question_id": "481804117829"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q112",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 112,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange in order the following required practices to attain the Nirbijasamadhi:",
+  "items": [
+   "Smriti",
+   "Virya",
+   "Prajna",
+   "Shraddha",
+   "Samadhi"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "D, B, A, E, C",
+   "A, B, C, D, E",
+   "B, A, E, C, D",
+   "C, B, A, D, E"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) D, B, A, E, C**\n\nYoga Sūtra 1.20: for others (not born into it) the goal is reached through **śraddhā, vīrya, smṛti, samādhi and prajñā**: faith, energy, mindfulness, absorption and insight. D, B, A, E, C.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Samadhi: types and prajna",
+  "nta_question_id": "481804117808"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q113",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 113,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "What is the correct order of the progressive ratios of Nadi Shodhana Pranayama practice?",
+  "items": [
+   "1:2",
+   "1:2:2",
+   "1:4:2",
+   "1:4:2:3"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "B, D, A, C",
+   "A, C, D, B",
+   "A, C, B, D",
+   "A, B, C, D"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C, D**\n\nEach stage adds one demand. First exhalation is made twice as long as inhalation (1:2). Then inner retention is added (1:2:2), then lengthened (1:4:2). Finally outer retention is added (four parts). A, B, C, D.",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117800"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q114",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 114,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "How many types of Asamprajnata Samadhi practitioners were stated by Maharshi Patanjali?",
+  "options": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) 2**\n\nYoga Sūtra 1.19–20 gives **two**: *bhava-pratyaya* (the bodiless and those merged in prakṛti, who reach it through their state of being) and *upāya-pratyaya* (everyone else, who reach it through faith, energy, mindfulness, samādhi and insight).",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Samadhi: types and prajna",
+  "nta_question_id": "481804117777"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q115",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 115,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "What are the main correct facts about Nadabindupanishada?",
+  "items": [
+   "This Upanishada belongs to the Samveda.",
+   "This Upanishada describes Om as Swan.",
+   "There are 12 Matras of Om",
+   "There is a description of many types of Nada.",
+   "There are 55 mantras in this Upanishada."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "B, C, D only",
+   "A, B, C, D, E only",
+   "C, D, E only",
+   "A, B, D, E only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) B, C, D only**\n\nB: it pictures Om as a bird (haṃsa), with **a** the right wing, **u** the left, **m** the tail and the half-measure the head. C: it names the **twelve mātrās** of Om. D: it describes the many inner sounds heard in nāda practice. **A is false**: it belongs to the Ṛgveda, not the Sāmaveda. E's verse count does not match the usual text either.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Nadabindu Upanishad",
+  "nta_question_id": "481804117827"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q116",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 116,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I Gastric Juices with LIST-II Functions",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Gastric Lipase",
+     "Gastric Amylase",
+     "Gelatinase",
+     "Rennin"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Converts starch into dextrin and maltose",
+     "Curdles milk",
+     "Converts triglycerides of butter into fatty acids and glycerides",
+     "Converts gelatin and collagen of meat into peptides"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-II, D-I",
+   "A-III, B-I, C-IV, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A-III, B-I, C-IV, D-II**\n\nGastric **lipase** splits butter fat into fatty acids and glycerides (A-III); gastric **amylase** turns starch into dextrin and maltose (B-I); **gelatinase** breaks gelatin and collagen into peptides (C-IV); **rennin** curdles milk (D-II).",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: digestive system",
+  "nta_question_id": "481804117841"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q117",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 117,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Eating multiple times and eating too much will reduce the flow of",
+  "options": [
+   "Prana",
+   "Apana",
+   "Udhana",
+   "Vyana"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Prana**\n\nOvereating and eating again and again are among the habits the yoga texts say obstruct **prāṇa**, the vital force as a whole, leaving the body heavy and the mind dull.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Pancha prana and upapranas",
+  "nta_question_id": "481804117795"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q118",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 118,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II according to Dhyanabindu Upanishad regarding AUM",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "8",
+     "4",
+     "3",
+     "5"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Paada",
+     "Anga",
+     "Devata",
+     "Natra (Eyes)"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-I, C-IV, D-III",
+   "A-I, B-II, C-III, D-IV",
+   "A-IV, B-II, C-III, D-I",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-II, B-I, C-IV, D-III**\n\nDhyānabindu: one who does not know Om as **eight-limbed** (aṣṭāṅga), **four-footed** (catuṣpāda), **three-placed** (tristhāna) and having **five deities** (pañcadaivata) is no brāhmaṇa. 8 is aṅga (A-II), 4 pāda (B-I), 5 devatā (D-III); the three goes with the remaining item, rendered here as \"eyes\" (C-IV).",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Dhyanabindu Upanishad",
+  "nta_question_id": "481804117839"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q119",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 119,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the Reference book in LIST-I with the most important recommended asanas in LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Siddhasiddhantapaddhatih",
+     "Hatharatnavali",
+     "Siva Samhita",
+     "Goraksha Sataka"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Siddhasana, Padmasana, Simhasana and Bhadrasana",
+     "Siddhasana, Padmasana, Ugrasana and Swastikasana",
+     "Siddhasana and Padmasana",
+     "Swastikasana, Padmasana, Siddhasana"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-IV, C-I, D-II",
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-I, B-IV, C-II, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-IV, B-I, C-II, D-III**\n\n- **Haṭharatnāvalī**, like Haṭha Pradīpikā, rates siddha, padma, siṃha and bhadra āsana as the four best (B-I).\n- **Śiva Saṃhitā** describes four: siddha, padma, ugra and svastika (C-II).\n- **Gorakṣa Śataka** singles out two, siddha and padma (D-III).\n- That leaves svastika, padma and siddha with **Siddha Siddhānta Paddhati** (A-IV).",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Asanas in Hatha texts",
+  "nta_question_id": "481804117835"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q120",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 120,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What are the length and width of the cloth used in Dhauti, according to Hatharatnavali?",
+  "options": [
+   "18 cubits and four digits",
+   "20 cubits and four digits",
+   "22 cubits and four digits",
+   "24 cubits and four digits"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 20 cubits and four digits**\n\nAll the options agree on the width, four fingers (aṅgulas). Haṭha Pradīpikā (2.24) gives the length as 15 hastas; Haṭharatnāvalī prescribes a longer cloth, **20 hastas**.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Hatha Ratnavali",
+  "nta_question_id": "481804117792"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q121",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 121,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which facts are correct for consciousness-",
+  "items": [
+   "In the Indian thinking God is the its main source.",
+   "All the things in this world are originated through it.",
+   "Brahman is not merely consciousness, but pure, awakened, supreme consciousness.",
+   "Electron Positron are conscious.",
+   "Cytology is the study of consciousness?"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, E, C Only",
+   "A, B, C, D Only",
+   "A, D, E Only",
+   "A, B, E Only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A, B, C, D Only**\n\nE is plainly false (cytology studies cells), and option (2) is the only one without E. A, B and C restate the Upaniṣadic view: consciousness has its source in God, all things arise from it, and Brahman is pure, awakened, supreme consciousness. D (even electrons and positrons are conscious) reflects the view, found in some modern writers on yoga, that consciousness runs through matter.",
+  "macro_unit": "Yoga Unit 9: Applications of Yoga",
+  "micro_topic": "Yogic methods of elevating consciousness",
+  "nta_question_id": "481804117770"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q122",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 122,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I Component with LIST-II Function",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Sebum",
+     "Lysosome",
+     "Interferons",
+     "Golgi apparatus"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Macrophages contain proteolytic enzymes and lipases, which digest the bacteria and other foreign bodies.",
+     "Inhibit multiplication of viruses, parasites and cancer cells",
+     "Prevents loss of heat from the body in cold environment.",
+     "Processing, packaging, labeling and delivery of proteins and lipids"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-II, B-IV, C-I, D-III",
+   "A-IV, B-I, C-II, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-II, B-I, C-IV, D-III"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-III, B-I, C-II, D-IV**\n\n**Sebum** oils the skin and helps prevent heat loss in the cold (A-III); **lysosomes** (plentiful in macrophages) carry the enzymes that digest bacteria (B-I); **interferons** block the multiplication of viruses, parasites and cancer cells (C-II); the **Golgi apparatus** processes, packages, labels and dispatches proteins and lipids (D-IV).",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: cell and tissues",
+  "nta_question_id": "481804117842"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q123",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 123,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II according to Yoga Kundalyupanishad",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "First Obstacle",
+     "Second Obstacle",
+     "Third Obstacle",
+     "Fourth Obstacle"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Laziness",
+     "Insanity",
+     "Doubt",
+     "Disease"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-II, B-IV, C-III, D-I",
+   "A-III, B-IV, C-I, D-II",
+   "A-I, B-II, C-III, D-IV"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-II, D-I**\n\nYoga-kuṇḍalī Upaniṣad lists the obstacles in the order **disease** (vyādhi), **doubt** (saṃśaya), **heedlessness** (pramāda, rendered here as \"insanity\") and **laziness** (ālasya), followed by sleep, worldliness, delusion and others. A-IV, B-III, C-II, D-I.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Yogakundali Upanishad",
+  "nta_question_id": "481804117838"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q124",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 124,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Provided the most conducive foods sequences that a yogi should eat.",
+  "items": [
+   "Good grains",
+   "Milk",
+   "Honey",
+   "Mung dhal"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C, D",
+   "A, B, D, C",
+   "B, C, D, A",
+   "A, D, B, C"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A, B, C, D**\n\nHaṭha Pradīpikā 1.62 lists the foods suited to the yogi in this order: wholesome **grains** (wheat, rice, barley), then **milk**, ghee, sugar, butter and **honey**, then dry ginger, paṭola and other vegetables, and **mung** and similar pulses. A, B, C, D.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Diet in Hatha texts (pathya, apathya, mitahara)",
+  "nta_question_id": "481804117801"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q125",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 125,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which among the following is the best yogic approach to long-standing sinusitis?",
+  "options": [
+   "Bhastrika Pranayama",
+   "Sutra Neti",
+   "Jala Neti",
+   "Bhramari Pranayama"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Jala Neti**\n\n**Jala neti** (nasal rinsing with warm saline) washes mucus and irritants from the nasal passages and sinus openings and is the core daily practice for chronic sinusitis. Sūtra neti is harsher, and the prāṇāyāmas support rather than clear.",
+  "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
+  "micro_topic": "Yoga therapy: respiratory disorders",
+  "nta_question_id": "481804117761"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q126",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 126,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which statements are correct according to Patanjal Yogasutra?",
+  "items": [
+   "There are not five types of vrities.",
+   "Kriyayoga is the part of this text.",
+   "Ashtasiddhis are not part of this text.",
+   "Kaivalya is not the prime objective of this text.",
+   "Yama is the part of ashtangayoga."
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "B, E only",
+   "A, B, C, D only",
+   "B, D, E only",
+   "A, B, C only"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) B, E only**\n\nB (kriyā yoga, 2.1) and E (yama is the first limb, 2.29) are correct. A is false: there *are* five vṛttis (1.5–6). C is false: 3.45 mentions aṇimā and the other siddhis. D is false: kaivalya is the goal the whole fourth pāda leads to.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Yoga Sutra: structure and key sutras",
+  "nta_question_id": "481804117823"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q127",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 127,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Who asked the question \"How the Prana was created?\" in Prasnopanishad?",
+  "options": [
+   "Kausalya Aaswalayana",
+   "Gargya",
+   "Bhargava",
+   "Satyakama"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Kausalya Aaswalayana**\n\nThe third question of the Praśna Upaniṣad, \"whence is this prāṇa born?\", comes from **Kausalya Āśvalāyana**. Bhārgava asks the second, Satyakāma the fifth (on Om) and Gārgya the fourth (on sleep).",
+  "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
+  "micro_topic": "Prashna Upanishad",
+  "nta_question_id": "481804117767"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q128",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 128,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "sequence",
+  "question_text": "Arrange the following Bhutajaya sequence in order according to Yoga Sutra:",
+  "items": [
+   "Arthavatva",
+   "Anvaya",
+   "Sukshma",
+   "Swaroopa",
+   "Sthula"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "E, A, B, C, D",
+   "A, B, D, C, E",
+   "D, C, E, B, A",
+   "E, D, C, B, A"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) E, D, C, B, A**\n\nYoga Sūtra 3.44: saṃyama on the elements' **gross form, essential nature, subtle form, inherence and purposefulness** (sthūla-svarūpa-sūkṣma-anvaya-arthavattva) brings mastery over them. E, D, C, B, A.",
+  "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
+  "micro_topic": "Parinamas and vibhutis (Vibhuti Pada)",
+  "nta_question_id": "481804117806"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q129",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 129,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "According to the Yogatattva Upanishad, by removing which type of defects can the individual soul (Jivatma) be purified?",
+  "items": [
+   "Anger",
+   "Fear",
+   "Lust",
+   "Greediness",
+   "Hunger"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C only",
+   "A, B, C, D only",
+   "B, C, D, E only",
+   "A, B, C, D, E only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, C, D, E only**\n\nYogatattva lists the defects that bind the jīva: desire, **anger, fear**, delusion, **greed**, pride, passion, birth, death, miserliness, grief, sloth, **hunger**, thirst and others, and says the jīva freed of them is pure (kevala). All five given (lust being desire) are in the list.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Yogatattva Upanishad",
+  "nta_question_id": "481804117824"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q130",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 130,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "\"The one great advantage of Bhakti is that it is the easiest, and the most natural way to reach the great divine end in view; its great disadvantage is that in its lower forms it oftentimes degenerates into hideous fanaticism\" - Stated by the Yogi-",
+  "options": [
+   "Shri Shyamacharan Lahiri",
+   "Swami Vivekananda",
+   "Swami Sivananda",
+   "Swami Rama (Himalaya)"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Swami Vivekananda**\n\nThis is from the opening chapter of **Swami Vivekananda's** *Bhakti Yoga*, where he weighs the strengths and dangers of the path of devotion.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Modern yoga masters and institutions",
+  "nta_question_id": "481804117756"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q131",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 131,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In the Yajnavalkya Smriti, it is stated regarding Yoga -",
+  "options": [
+   "Mantrayogena Sampashyeta Sukshma Aatmaatmani Sthitah",
+   "Rajayogena Sampashyeta Sukshma Aatmaatmani Sthitah",
+   "Karmayogena Sampashyeta Sukshma Aatmaatmani Sthitah",
+   "Dhyaanyogena Sampashyeta Sukshma Aatmaatmani Sthitah"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Dhyaanyogena Sampashyeta Sukshma Aatmaatmani Sthitah**\n\nThe smṛtis describe seeing the subtle Self **through dhyāna yoga** (*dhyāna-yogena sampaśyet*), the same phrase Manu uses (6.73). The other options swap in later names of yoga paths that the smṛti does not use.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Yoga in epics and smritis",
+  "nta_question_id": "481804117789"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q132",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 132,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which Nadi is not part of the Yogachudamanyupanishada?",
+  "options": [
+   "Ida",
+   "Pusha",
+   "Yashaswini",
+   "Payashswani"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Payashswani**\n\nYogacūḍāmaṇi names ten principal nāḍīs: iḍā, piṅgalā, suṣumṇā, gāndhārī, hastijihvā, **pūṣā, yaśasvinī**, alambuṣā, kuhū and śaṅkhinī. **Payasvinī** is not among them.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Yogachudamani Upanishad",
+  "nta_question_id": "481804117793"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q133",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 133,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "sequence",
+  "question_text": "Choose the correct sequence while introducing one yoga practice:",
+  "items": [
+   "Verbal Introduction",
+   "Advantages",
+   "Demonstration of the Technique",
+   "Emphasis on Salient Points"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A, B, C, D",
+   "A, D, C, B",
+   "A, B, D, C",
+   "A, C, D, B"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, C, D, B**\n\nIntroduce the practice **verbally** (A), **demonstrate the technique** (C), **stress the salient points** to watch (D), and then state its **advantages** (B).\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 9: Applications of Yoga",
+  "micro_topic": "Methods of teaching yoga",
+  "nta_question_id": "481804117802"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q134",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 134,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is called forgetting Dhyana according to Trishika Brahmana?",
+  "options": [
+   "Samadhi",
+   "Dhyana",
+   "Dharana",
+   "Pranayama"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Samadhi**\n\nTriśikhibrāhmaṇa defines samādhi as **the forgetting of dhyāna itself** (dhyāna-vismṛti): the sense of a meditator meditating drops away.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Trishikhibrahmana Upanishad",
+  "nta_question_id": "481804117776"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q135",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 135,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "In sickness fasting stimulates the body to produce the necessary ........ to fight disease and rebalance the body structure.",
+  "options": [
+   "Antigen",
+   "Pathogen",
+   "Antioxidant",
+   "Antibodies"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Antibodies**\n\nNature-cure writing on fasting says that resting digestion frees the body's energy for defence, so it produces the **antibodies** needed to fight disease. Antigens and pathogens are what the body fights, not what it makes.",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yogic and Ayurvedic diet principles",
+  "nta_question_id": "481804117759"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q136",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 136,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which type of food can be prohibited for a beginner Yogi according to Yogatatvopanishada?",
+  "items": [
+   "Salty",
+   "Oily",
+   "Milk",
+   "Hot",
+   "Green leafy"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C, D, E only",
+   "A, C, E only",
+   "A, B, C, E only",
+   "A, B, D, E only"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, B, D, E only**\n\nYogatattva tells the beginner to give up salty, oily (mustard), sour, hot, dry and pungent food and green leafy vegetables, while **milk and ghee are recommended**. So milk (C) is the one not prohibited: A, B, D, E.",
+  "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
+  "micro_topic": "Yogatattva Upanishad",
+  "nta_question_id": "481804117825"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q137",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 137,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Regarding the Kabirgranthavali, which of the following is not among his texts related to Yoga?",
+  "options": [
+   "Kayapanji",
+   "Moolapanji",
+   "Swarapanji",
+   "Shivswarodaya"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Shivswarodaya**\n\n*Śiva Svarodaya* is a Śaiva tantra on the science of breath, cast as a dialogue between Śiva and Pārvatī; it is not by Kabīr. The *pañjī* works on the body, its root and the breath are the yogic pieces in the Kabīr corpus.",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Yoga in the literature of saints",
+  "nta_question_id": "481804117757"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q138",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 138,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "match",
+  "question_text": "Match the LIST-I with LIST-II",
+  "lists": {
+   "list_i": {
+    "title": "LIST-I",
+    "items": [
+     "Vedanta Sutra",
+     "Tattvartha Sutra",
+     "Samkhya Sutra",
+     "Yoga Sutra"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "LIST-II",
+    "items": [
+     "Purusharthshunyanamgunanam Pratiprasava Kaivalyam",
+     "Atha Trividha-duhkhatyanta-nivrittiratyanta-purushartha",
+     "Athato Brahma-Jinjasa",
+     "Samyaka-jnana Samyaka-Darshana Samyaka-charitraani Moksha-margah"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Choose the correct answer from the options given below:",
+  "options": [
+   "A-III, B-II, C-I, D-IV",
+   "A-II, B-III, C-IV, D-I",
+   "A-I, B-II, C-III, D-IV",
+   "A-III, B-IV, C-II, D-I"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-II, D-I**\n\nEach text by its first (or last) sūtra:\n\n- **Vedānta Sūtra** 1.1.1: *athāto brahma-jijñāsā* (A-III).\n- **Tattvārtha Sūtra** 1.1: right faith, knowledge and conduct are the path to liberation (B-IV).\n- **Sāṅkhya Sūtra** 1.1: the complete end of the threefold suffering is the highest goal (C-II).\n- **Yoga Sūtra** 4.34, its last sūtra: kaivalya is the return of the guṇas, empty of purpose for the puruṣa, to their source (D-I).",
+  "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
+  "micro_topic": "Shad-darshanas: Samkhya, Yoga and Vedanta",
+  "nta_question_id": "481804117836"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q139",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 139,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "statements",
+  "question_text": "Which factors inhibit glucagon secretion in the blood:",
+  "items": [
+   "Gastrin",
+   "Cholecystokinin (CCK)",
+   "Somatostatin",
+   "Insulin",
+   "Ketones"
+  ],
+  "item_style": "letters",
+  "prompt": "Choose the most appropriate answer from the options given below:",
+  "options": [
+   "A, B, C Only",
+   "B, C, D Only",
+   "C, D, E Only",
+   "A, C Only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) C, D, E Only**\n\nGlucagon is held back by **somatostatin** (from the islet delta cells), **insulin** and **ketones** (and free fatty acids). Gastrin and cholecystokinin, released after a protein meal, *stimulate* it.",
+  "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
+  "micro_topic": "Human biology: endocrine system and stress",
+  "nta_question_id": "481804117818"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q140",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 140,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which one is not the quality of nija sakti?",
+  "options": [
+   "Nisargata",
+   "Niranjanata",
+   "Nirutthanata",
+   "Nityata"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Nisargata**\n\nSiddha Siddhānta Paddhati gives nijā śakti five qualities: **nityatā, nirañjanatā, niṣpandatā, nirābhāsatā and nirutthānatā**. *Nisargatā* is not one of them.",
+  "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
+  "micro_topic": "Siddha Siddhanta Paddhati",
+  "nta_question_id": "481804117773"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q141",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 141,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which part of respiratory system gives stability to the body?",
+  "passage": "All three diaphragms (pelvic, respiratory, and vocal) plus ujjayi come together in yoga movements that are coordinated with inhaling and exhaling. In addition to giving more length and texture to the breath, the \"valve\" of ujjayi creates a kind of back-pressure throughout the abdominal and thoracic cavities that can protect the spine during the long, slow flexion and extension movements that occur in vinyasas such as the sun salutations.\n\nIn yogic terms, these actions of the diaphragms (bandhas) create more sthira (stability) in the body, protecting it from injury by redistributing mechanical stress. An additional effect of moving the body through this resistance is the creation of heat in the system, which can be used in many beneficial ways.\n\nBecause the ultimate goal of yoga breath training is to free up the system from habitual, dysfunctional restrictions, the first thing you need to do is free yourself from the idea that there is a single right way to breathe. As useful as the bandhas are when supporting your center of gravity and moving the spine through space, you need to release the forces of sthira in the system when pursuing the relaxation and release of sukha.\n\nIf your practice leads you to more integrated, balanced breathing, it's because it trains your body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life.",
+  "options": [
+   "Bronchi",
+   "Diaphragm",
+   "Inspiratory muscles",
+   "Expiratory muscles"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Diaphragm**\n\nThe passage says the actions of the **diaphragms** (the bandhas) \"create more sthira (stability) in the body\". Of the options, only the diaphragm is named.",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117847"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q142",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 142,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Which yogic practice is very effective in redistributing mechanical stress?",
+  "passage": "All three diaphragms (pelvic, respiratory, and vocal) plus ujjayi come together in yoga movements that are coordinated with inhaling and exhaling. In addition to giving more length and texture to the breath, the \"valve\" of ujjayi creates a kind of back-pressure throughout the abdominal and thoracic cavities that can protect the spine during the long, slow flexion and extension movements that occur in vinyasas such as the sun salutations.\n\nIn yogic terms, these actions of the diaphragms (bandhas) create more sthira (stability) in the body, protecting it from injury by redistributing mechanical stress. An additional effect of moving the body through this resistance is the creation of heat in the system, which can be used in many beneficial ways.\n\nBecause the ultimate goal of yoga breath training is to free up the system from habitual, dysfunctional restrictions, the first thing you need to do is free yourself from the idea that there is a single right way to breathe. As useful as the bandhas are when supporting your center of gravity and moving the spine through space, you need to release the forces of sthira in the system when pursuing the relaxation and release of sukha.\n\nIf your practice leads you to more integrated, balanced breathing, it's because it trains your body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life.",
+  "options": [
+   "Bandhas",
+   "Pranayama",
+   "Mudra",
+   "Shatkarma"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Bandhas**\n\nStated directly: the **bandhas** create stability, \"protecting it from injury by redistributing mechanical stress\".",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117848"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q143",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 143,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "How one can train body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life?",
+  "passage": "All three diaphragms (pelvic, respiratory, and vocal) plus ujjayi come together in yoga movements that are coordinated with inhaling and exhaling. In addition to giving more length and texture to the breath, the \"valve\" of ujjayi creates a kind of back-pressure throughout the abdominal and thoracic cavities that can protect the spine during the long, slow flexion and extension movements that occur in vinyasas such as the sun salutations.\n\nIn yogic terms, these actions of the diaphragms (bandhas) create more sthira (stability) in the body, protecting it from injury by redistributing mechanical stress. An additional effect of moving the body through this resistance is the creation of heat in the system, which can be used in many beneficial ways.\n\nBecause the ultimate goal of yoga breath training is to free up the system from habitual, dysfunctional restrictions, the first thing you need to do is free yourself from the idea that there is a single right way to breathe. As useful as the bandhas are when supporting your center of gravity and moving the spine through space, you need to release the forces of sthira in the system when pursuing the relaxation and release of sukha.\n\nIf your practice leads you to more integrated, balanced breathing, it's because it trains your body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life.",
+  "options": [
+   "Prolonged breathing",
+   "Integrated, balanced breathing",
+   "Slow and deep breathing",
+   "Integrated breathing with awareness"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Integrated, balanced breathing**\n\nThe last paragraph: practice that leads to **more integrated, balanced breathing** trains the body to respond freely to daily demands. Option (4) adds \"awareness\", which the passage does not say.",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117851"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q144",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 144,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The ultimate goal of yoga breathe training?",
+  "passage": "All three diaphragms (pelvic, respiratory, and vocal) plus ujjayi come together in yoga movements that are coordinated with inhaling and exhaling. In addition to giving more length and texture to the breath, the \"valve\" of ujjayi creates a kind of back-pressure throughout the abdominal and thoracic cavities that can protect the spine during the long, slow flexion and extension movements that occur in vinyasas such as the sun salutations.\n\nIn yogic terms, these actions of the diaphragms (bandhas) create more sthira (stability) in the body, protecting it from injury by redistributing mechanical stress. An additional effect of moving the body through this resistance is the creation of heat in the system, which can be used in many beneficial ways.\n\nBecause the ultimate goal of yoga breath training is to free up the system from habitual, dysfunctional restrictions, the first thing you need to do is free yourself from the idea that there is a single right way to breathe. As useful as the bandhas are when supporting your center of gravity and moving the spine through space, you need to release the forces of sthira in the system when pursuing the relaxation and release of sukha.\n\nIf your practice leads you to more integrated, balanced breathing, it's because it trains your body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life.",
+  "options": [
+   "Free up the system from habitual restrictions",
+   "Free up the system from dysfunctional restrictions",
+   "Free yourself from the idea that there is a single right way to breathe",
+   "All the above"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) All the above**\n\nThe passage gives the ultimate goal as freeing the system from \"habitual, dysfunctional restrictions\". Options (1) and (2) each give only half of that, so the intended answer is **all the above**. Strictly, option (3) is the *first step* toward the goal, not the goal itself.\n\n*We could not confirm this answer from the source text; it follows the answer marked on the coaching copy of the sheet. Treat it with some caution until NTA's key is out.*",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117850"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q145",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 145,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Ujjayi creates a kind of back-pressure throughout the which body part?",
+  "passage": "All three diaphragms (pelvic, respiratory, and vocal) plus ujjayi come together in yoga movements that are coordinated with inhaling and exhaling. In addition to giving more length and texture to the breath, the \"valve\" of ujjayi creates a kind of back-pressure throughout the abdominal and thoracic cavities that can protect the spine during the long, slow flexion and extension movements that occur in vinyasas such as the sun salutations.\n\nIn yogic terms, these actions of the diaphragms (bandhas) create more sthira (stability) in the body, protecting it from injury by redistributing mechanical stress. An additional effect of moving the body through this resistance is the creation of heat in the system, which can be used in many beneficial ways.\n\nBecause the ultimate goal of yoga breath training is to free up the system from habitual, dysfunctional restrictions, the first thing you need to do is free yourself from the idea that there is a single right way to breathe. As useful as the bandhas are when supporting your center of gravity and moving the spine through space, you need to release the forces of sthira in the system when pursuing the relaxation and release of sukha.\n\nIf your practice leads you to more integrated, balanced breathing, it's because it trains your body to freely respond to the demands that you place on it in the various positions and activities that make up your daily life.",
+  "options": [
+   "Abdominal and thoracic",
+   "Pelvic",
+   "Urogenital",
+   "Nasal"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Abdominal and thoracic**\n\nThe valve of ujjāyī \"creates a kind of back-pressure throughout the **abdominal and thoracic** cavities\".",
+  "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
+  "micro_topic": "Pranayama: techniques and effects",
+  "nta_question_id": "481804117849"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q146",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 146,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "How Yogic practices help in this computer era?",
+  "passage": "Today, in the 21st century, a spiritual heritage is being reclaimed of which yoga is very much a part. While yoga's central theme remains the highest goal of the spiritual path, yogic practices give direct and tangible benefits to everyone regardless of their spiritual aims. Physical and mental cleansing and strengthening is one of yoga's most important achievements. What makes it so powerful and effective is the fact that it works on the holistic principles of harmony and unification. According to medical scientists, yoga therapy is successful because of the balance created in the nervous and endocrine systems which directly influences all the other systems and organs of the body. For most people in the 20th century, yoga was simply a means of maintaining health and well-being in an increasingly stressful society. Asanas do remove the physical discomfort accumulated during a day at the office sitting in a chair, hunched over a desk. Relaxation techniques help to maximize the effectiveness of ever-diminishing time off. In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices make great personal and even business sense. In the 21st century, beyond the needs of individuals, the underlying principles of yoga provide a real tool to combat social malaise.\n\nAt a time when the world seems to be at a loss, rejecting past values without being able to establish new ones, yoga provides a means for people to find their own way of connecting with their true selves. Through this connection with their real selves, it is possible for people to manifest harmony in the current age, and for compassion to emerge where hitherto there has been none. In this respect, yoga is far from simply being physical exercises. It is an aid to establishing a new perception of what is real, what is necessary, and how to become established in a way of life which embraces both inner and outer realities.\n\nThis way of life is an experience which cannot be understood intellectually and will only become living knowledge through practice and experience. However, the renaissance has begun.",
+  "options": [
+   "Making great personal and even business sense",
+   "Making physically strong",
+   "Making human beings respectful",
+   "Making mentally healthy"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Making great personal and even business sense**\n\n\"In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices **make great personal and even business sense**.\"",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yoga and health: concepts and dimensions",
+  "nta_question_id": "481804117855"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q147",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 147,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Yoga is an aid to establish-",
+  "passage": "Today, in the 21st century, a spiritual heritage is being reclaimed of which yoga is very much a part. While yoga's central theme remains the highest goal of the spiritual path, yogic practices give direct and tangible benefits to everyone regardless of their spiritual aims. Physical and mental cleansing and strengthening is one of yoga's most important achievements. What makes it so powerful and effective is the fact that it works on the holistic principles of harmony and unification. According to medical scientists, yoga therapy is successful because of the balance created in the nervous and endocrine systems which directly influences all the other systems and organs of the body. For most people in the 20th century, yoga was simply a means of maintaining health and well-being in an increasingly stressful society. Asanas do remove the physical discomfort accumulated during a day at the office sitting in a chair, hunched over a desk. Relaxation techniques help to maximize the effectiveness of ever-diminishing time off. In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices make great personal and even business sense. In the 21st century, beyond the needs of individuals, the underlying principles of yoga provide a real tool to combat social malaise.\n\nAt a time when the world seems to be at a loss, rejecting past values without being able to establish new ones, yoga provides a means for people to find their own way of connecting with their true selves. Through this connection with their real selves, it is possible for people to manifest harmony in the current age, and for compassion to emerge where hitherto there has been none. In this respect, yoga is far from simply being physical exercises. It is an aid to establishing a new perception of what is real, what is necessary, and how to become established in a way of life which embraces both inner and outer realities.\n\nThis way of life is an experience which cannot be understood intellectually and will only become living knowledge through practice and experience. However, the renaissance has begun.",
+  "options": [
+   "embraces both outer realities",
+   "Embraces both inner and inner most realities",
+   "Embraces both inner realities",
+   "Embraces both inner and outer realities"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Embraces both inner and outer realities**\n\nYoga is \"an aid to establishing ... a way of life which **embraces both inner and outer realities**\".",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yoga and health: concepts and dimensions",
+  "nta_question_id": "481804117854"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q148",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 148,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "Based on the above passage, yoga therapy successfully creates a balance between which of the following systems?",
+  "passage": "Today, in the 21st century, a spiritual heritage is being reclaimed of which yoga is very much a part. While yoga's central theme remains the highest goal of the spiritual path, yogic practices give direct and tangible benefits to everyone regardless of their spiritual aims. Physical and mental cleansing and strengthening is one of yoga's most important achievements. What makes it so powerful and effective is the fact that it works on the holistic principles of harmony and unification. According to medical scientists, yoga therapy is successful because of the balance created in the nervous and endocrine systems which directly influences all the other systems and organs of the body. For most people in the 20th century, yoga was simply a means of maintaining health and well-being in an increasingly stressful society. Asanas do remove the physical discomfort accumulated during a day at the office sitting in a chair, hunched over a desk. Relaxation techniques help to maximize the effectiveness of ever-diminishing time off. In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices make great personal and even business sense. In the 21st century, beyond the needs of individuals, the underlying principles of yoga provide a real tool to combat social malaise.\n\nAt a time when the world seems to be at a loss, rejecting past values without being able to establish new ones, yoga provides a means for people to find their own way of connecting with their true selves. Through this connection with their real selves, it is possible for people to manifest harmony in the current age, and for compassion to emerge where hitherto there has been none. In this respect, yoga is far from simply being physical exercises. It is an aid to establishing a new perception of what is real, what is necessary, and how to become established in a way of life which embraces both inner and outer realities.\n\nThis way of life is an experience which cannot be understood intellectually and will only become living knowledge through practice and experience. However, the renaissance has begun.",
+  "options": [
+   "Nervous and Endocrine",
+   "Sympatic and Parasympatic",
+   "Lymphatic",
+   "Endocrine and Digestive"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Nervous and Endocrine**\n\n\"Yoga therapy is successful because of the balance created in the **nervous and endocrine** systems.\"",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yoga and health: concepts and dimensions",
+  "nta_question_id": "481804117857"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q149",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 149,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is Yoga meant for people of the 20th century?",
+  "passage": "Today, in the 21st century, a spiritual heritage is being reclaimed of which yoga is very much a part. While yoga's central theme remains the highest goal of the spiritual path, yogic practices give direct and tangible benefits to everyone regardless of their spiritual aims. Physical and mental cleansing and strengthening is one of yoga's most important achievements. What makes it so powerful and effective is the fact that it works on the holistic principles of harmony and unification. According to medical scientists, yoga therapy is successful because of the balance created in the nervous and endocrine systems which directly influences all the other systems and organs of the body. For most people in the 20th century, yoga was simply a means of maintaining health and well-being in an increasingly stressful society. Asanas do remove the physical discomfort accumulated during a day at the office sitting in a chair, hunched over a desk. Relaxation techniques help to maximize the effectiveness of ever-diminishing time off. In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices make great personal and even business sense. In the 21st century, beyond the needs of individuals, the underlying principles of yoga provide a real tool to combat social malaise.\n\nAt a time when the world seems to be at a loss, rejecting past values without being able to establish new ones, yoga provides a means for people to find their own way of connecting with their true selves. Through this connection with their real selves, it is possible for people to manifest harmony in the current age, and for compassion to emerge where hitherto there has been none. In this respect, yoga is far from simply being physical exercises. It is an aid to establishing a new perception of what is real, what is necessary, and how to become established in a way of life which embraces both inner and outer realities.\n\nThis way of life is an experience which cannot be understood intellectually and will only become living knowledge through practice and experience. However, the renaissance has begun.",
+  "options": [
+   "Maintain physical beauty",
+   "Yoga therapy",
+   "Yoga is for self realization",
+   "Maintain health and wellbeing"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Maintain health and wellbeing**\n\n\"For most people in the 20th century, yoga was simply a means of **maintaining health and well-being** in an increasingly stressful society.\"",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yoga and health: concepts and dimensions",
+  "nta_question_id": "481804117856"
+ },
+ {
+  "id": "YOGA-2026DEC-P2-Q150",
+  "subject": "yoga",
+  "exam_year": 2026,
+  "exam_cycle": "December",
+  "paper": "Paper 2",
+  "question_no": 150,
+  "source": {
+   "type": "official",
+   "note": "UGC NET December 2026, held 21 December 2026 (3:00–6:00 PM shift), Yoga (100), Paper 2: Q51–150, English version, transcribed from the page images of a candidate response sheet (questions as numbered on the sheet, NTA question IDs kept). NTA's answer key was not out when this was added. Answers were worked out independently and compared with the answers marked on the coaching copy of the sheet the owner shared: where they agree the answer is marked cross-checked; where the text could not confirm the marked answer, the question is marked unverified and says so."
+  },
+  "answer_source": "cross_checked",
+  "question_type": "mcq",
+  "question_text": "What is one of Yoga's important achievements?",
+  "passage": "Today, in the 21st century, a spiritual heritage is being reclaimed of which yoga is very much a part. While yoga's central theme remains the highest goal of the spiritual path, yogic practices give direct and tangible benefits to everyone regardless of their spiritual aims. Physical and mental cleansing and strengthening is one of yoga's most important achievements. What makes it so powerful and effective is the fact that it works on the holistic principles of harmony and unification. According to medical scientists, yoga therapy is successful because of the balance created in the nervous and endocrine systems which directly influences all the other systems and organs of the body. For most people in the 20th century, yoga was simply a means of maintaining health and well-being in an increasingly stressful society. Asanas do remove the physical discomfort accumulated during a day at the office sitting in a chair, hunched over a desk. Relaxation techniques help to maximize the effectiveness of ever-diminishing time off. In an age of mobile phones, beepers and twenty-four hour shopping, yogic practices make great personal and even business sense. In the 21st century, beyond the needs of individuals, the underlying principles of yoga provide a real tool to combat social malaise.\n\nAt a time when the world seems to be at a loss, rejecting past values without being able to establish new ones, yoga provides a means for people to find their own way of connecting with their true selves. Through this connection with their real selves, it is possible for people to manifest harmony in the current age, and for compassion to emerge where hitherto there has been none. In this respect, yoga is far from simply being physical exercises. It is an aid to establishing a new perception of what is real, what is necessary, and how to become established in a way of life which embraces both inner and outer realities.\n\nThis way of life is an experience which cannot be understood intellectually and will only become living knowledge through practice and experience. However, the renaissance has begun.",
+  "options": [
+   "Physical and mental cleansing and empowering",
+   "Physical and mental cleansing and strengthening",
+   "Physical and Intellectual cleansing and strengthening",
+   "Mental cleansing and strengthening"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Physical and mental cleansing and strengthening**\n\n\"**Physical and mental cleansing and strengthening** is one of yoga's most important achievements.\" The other options change one word.",
+  "macro_unit": "Yoga Unit 7: Yoga and Health",
+  "micro_topic": "Yoga and health: concepts and dimensions",
+  "nta_question_id": "481804117853"
+ }
+]
