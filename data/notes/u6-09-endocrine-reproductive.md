@@ -50,6 +50,8 @@ Syllabus: "Endocrinology" and "Nervous system and glands: endocrine and exocrine
 - Hormones of the **pancreas**: **somatostatin and glucagon** (with insulin). [[PYQ: YOGA-2017JAN-P3-Q34]]
 - **Site of action**: gastrin → stomach; thymosin → T-lymphocytes; **inhibin → anterior pituitary** (lowers FSH); secretin → pancreas. [[PYQ: YOGA-2026JUN-P2-Q134]]
 - **α-cells** of the pancreas secrete **glucagon**. [[PYQ: YOGA-2019DEC-P2-Q092]]
+- Glucagon secretion is **inhibited** by somatostatin, insulin and ketones (and free fatty acids); gastrin and CCK stimulate it. [[PYQ: YOGA-2026DEC-P2-Q139]]
+- **Catecholamines relax** the smooth muscle of the oesophagus, stomach and intestine (the non-sphincter parts), the bronchioles and the urinary bladder wall; physiology texts list sphincters, gall bladder, uterus and arrector pili among the muscles they contract. [[PYQ: YOGA-2026DEC-P2-Q105]]
 - **Pancreas → insulin; thyroid → thyroxine; pituitary → vasopressin; adrenal → corticoids.** [[PYQ: YOGA-2017NOV-P3-Q66]]
 - **Adrenal medulla → epinephrine; pituitary → oxytocin; adrenal cortex → cortisol; ovaries → oestrogen.** [[PYQ: YOGA-2025JUN-P2-Q051]]
 - **Progesterone** is secreted by the **ovary** (corpus luteum; later the placenta). [[PYQ: YOGA-2018JUL-P2-Q24]]

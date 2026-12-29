@@ -1,5 +1,11 @@
 {
  "aitareya-upanishad": {
+  "1.1.2": [
+   [
+    "YOGA-2026DEC-P2-Q058",
+    "source"
+   ]
+  ],
   "1.1.4": [
    [
     "YOGA-2023DEC-P2-Q057",
@@ -45,6 +51,10 @@
    ],
    [
     "YOGA-2018JUL-P2-Q78",
+    "quoted"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q065",
     "quoted"
    ]
   ],
@@ -166,6 +176,12 @@
     "source"
    ]
   ],
+  "4.17": [
+   [
+    "YOGA-2026DEC-P2-Q065",
+    "quoted"
+   ]
+  ],
   "4.34": [
    [
     "YOGA-2025DEC-P2-Q085",
@@ -175,6 +191,12 @@
   "6.4": [
    [
     "YOGA-2025DEC-P2-Q055",
+    "quoted"
+   ]
+  ],
+  "6.5": [
+   [
+    "YOGA-2026DEC-P2-Q056",
     "quoted"
    ]
   ],
@@ -259,6 +281,16 @@
   "12.13": [
    [
     "YOGA-2018DEC-P2-Q67",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q084",
+    "source"
+   ]
+  ],
+  "12.14": [
+   [
+    "YOGA-2026DEC-P2-Q084",
     "source"
    ]
   ],
@@ -354,6 +386,12 @@
     "source"
    ]
   ],
+  "17.7": [
+   [
+    "YOGA-2026DEC-P2-Q054",
+    "source"
+   ]
+  ],
   "17.8": [
    [
     "YOGA-2017NOV-P3-Q46",
@@ -392,6 +430,10 @@
     "source"
    ],
    [
+    "YOGA-2026DEC-P2-Q054",
+    "source"
+   ],
+   [
     "YOGA-2026JUN-P2-Q102",
     "source"
    ]
@@ -410,6 +452,10 @@
     "source"
    ],
    [
+    "YOGA-2026DEC-P2-Q054",
+    "source"
+   ],
+   [
     "YOGA-2026JUN-P2-Q102",
     "source"
    ]
@@ -421,6 +467,14 @@
    ],
    [
     "YOGA-2024SEP-P2-Q117",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q054",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q086",
     "source"
    ],
    [
@@ -513,6 +567,12 @@
   "1.5.4": [
    [
     "YOGA-2026JUN-P2-Q109",
+    "source"
+   ]
+  ],
+  "1.5.5": [
+   [
+    "YOGA-2026DEC-P2-Q051",
     "source"
    ]
   ],
@@ -1412,6 +1472,10 @@
    [
     "YOGA-2017JAN-P3-Q56",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q104",
+    "source"
    ]
   ],
   "1.59": [
@@ -1559,6 +1623,10 @@
    ],
    [
     "YOGA-2022DEC-P2-Q88",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q062",
     "source"
    ]
   ],
@@ -1799,6 +1867,10 @@
    ],
    [
     "YOGA-2021JUN-P2-Q52",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q077",
     "source"
    ]
   ],
@@ -2053,6 +2125,12 @@
   "4.4": [
    [
     "YOGA-2026JUN-P2-Q069",
+    "source"
+   ]
+  ],
+  "4.7": [
+   [
+    "YOGA-2026DEC-P2-Q079",
     "source"
    ]
   ],
@@ -2699,6 +2777,12 @@
     "YOGA-2025JUN-P2-Q080",
     "source"
    ]
+  ],
+  "82": [
+   [
+    "YOGA-2026DEC-P2-Q072",
+    "quoted"
+   ]
   ]
  },
  "prashna-upanishad": {
@@ -2807,6 +2891,10 @@
   "2.14": [
    [
     "YOGA-2018DEC-P2-Q12",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q097",
     "source"
    ]
   ],
@@ -2991,6 +3079,12 @@
     "YOGA-2024DEC-P2-Q059",
     "source"
    ]
+  ],
+  "6.19": [
+   [
+    "YOGA-2026DEC-P2-Q057",
+    "source"
+   ]
   ]
  },
  "taittiriya-upanishad": {
@@ -3128,6 +3222,12 @@
    [
     "YOGA-2025DEC-P2-Q053",
     "source"
+   ]
+  ],
+  "3.64": [
+   [
+    "YOGA-2026DEC-P2-Q131",
+    "quoted"
    ]
   ],
   "3.66": [
@@ -3334,6 +3434,12 @@
     "source"
    ]
   ],
+  "1.19": [
+   [
+    "YOGA-2026DEC-P2-Q114",
+    "source"
+   ]
+  ],
   "1.20": [
    [
     "YOGA-2019DEC-P2-Q116",
@@ -3345,6 +3451,10 @@
    ],
    [
     "YOGA-2022DEC-P2-Q13",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q112",
     "source"
    ]
   ],
@@ -3416,6 +3526,10 @@
    [
     "YOGA-2023DEC-P2-Q116",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q088",
+    "quoted"
    ]
   ],
   "1.28": [
@@ -3778,6 +3892,10 @@
    [
     "YOGA-2017NOV-P3-Q28",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q073",
+    "source"
    ]
   ],
   "2.3": [
@@ -3962,6 +4080,10 @@
    [
     "YOGA-2023JUN-P2-Q38",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q091",
+    "source"
    ]
   ],
   "2.21": [
@@ -4054,6 +4176,10 @@
    [
     "YOGA-2022DEC-P2-Q50",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q055",
+    "source"
    ]
   ],
   "2.31": [
@@ -4132,6 +4258,10 @@
    [
     "YOGA-2024JUN-P2-Q112",
     "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q081",
+    "quoted"
    ]
   ],
   "2.40": [
@@ -4181,6 +4311,10 @@
    ],
    [
     "YOGA-2022DEC-P2-Q80",
+    "quoted"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q081",
     "quoted"
    ]
   ],
@@ -4309,6 +4443,10 @@
    ],
    [
     "YOGA-2018JUL-P2-Q89",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q082",
     "source"
    ]
   ],
@@ -4540,6 +4678,10 @@
    [
     "YOGA-2020JUN-P2-Q071",
     "quoted"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q083",
+    "source"
    ]
   ],
   "3.27": [
@@ -4610,6 +4752,10 @@
     "quoted"
    ],
    [
+    "YOGA-2026DEC-P2-Q088",
+    "quoted"
+   ],
+   [
     "YOGA-2026JUN-P2-Q097",
     "quoted"
    ]
@@ -4661,6 +4807,10 @@
    ],
    [
     "YOGA-2025JUN-P2-Q120",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q083",
     "source"
    ]
   ],
@@ -4731,6 +4881,10 @@
    ],
    [
     "YOGA-2024SEP-P2-Q101",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q128",
     "source"
    ]
   ],
@@ -4833,6 +4987,10 @@
    ],
    [
     "YOGA-2023JUN-P2-Q11",
+    "source"
+   ],
+   [
+    "YOGA-2026DEC-P2-Q066",
     "source"
    ]
   ],
@@ -4993,16 +5151,6 @@
    ],
    [
     "YOGA-2020JUN-P2-Q072",
-    "source"
-   ]
-  ],
-  "4.34": [
-   [
-    "YOGA-2017JAN-P3-Q49",
-    "source"
-   ],
-   [
-    "YOGA-2020JUN-P2-Q051",
     "source"
    ]
   ]

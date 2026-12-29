@@ -147,6 +147,10 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
         if q.subject == "paper1" and q.is_dated:
             by_paper.setdefault((q.session_key, q.paper), []).append(q.question_no)
     assert {k: sorted(v) for k, v in by_paper.items()} == {
+        ("2012-June", "Paper I"): list(range(1, 61)),
+        ("2012-December", "Paper I"): list(range(1, 61)),
+        ("2013-June", "Paper I"): list(range(1, 61)),
+        ("2013-June", "Paper I (re-conducted, 8 Sep 2013)"): list(range(1, 61)),
         ("2013-December", "Paper I"): list(range(1, 61)),
         ("2014-June", "Paper I"): list(range(1, 61)),
         ("2014-December", "Paper I"): list(range(1, 61)),
@@ -172,6 +176,7 @@ def test_shipped_paper_1_sessions_keep_their_numbering():
         ("2025-June", "Paper 1"): list(range(1, 51)),                            # Q8 dropped by NTA, kept
         ("2025-December", "Paper 1"): list(range(1, 51)),
         ("2026-June", "Paper 1"): list(range(1, 51)),
+        ("2026-December", "Paper 1"): list(range(1, 51)),
     }
 
 

@@ -47,7 +47,7 @@ Order asked: **SA node activity → stimulus reaches AV node (atrial contraction
 
 **ECG** (Willem Einthoven, 1903) [[LIKELY]]: **P wave** = atrial depolarisation; **QRS complex** = ventricular depolarisation (atrial repolarisation hidden in it); **T wave** = ventricular repolarisation; PR interval ~0.12–0.2 s (AV conduction).
 
-**Cardiac cycle** [[LIKELY]] — at 75 beats/min it lasts **0.8 s**: atrial systole 0.1 s, ventricular systole 0.3 s, diastole 0.4 s (joint diastole). **Heart sounds**: **S1 "lub"** — closure of the AV (tricuspid, mitral) valves at the start of ventricular systole; **S2 "dub"** — closure of the semilunar valves at the start of diastole.
+**Cardiac cycle** [[LIKELY]] — at 75 beats/min it lasts **0.8 s**: atrial systole 0.1 s, ventricular systole 0.3 s, diastole 0.4 s (joint diastole). [[PYQ: YOGA-2026DEC-P2-Q059]] **Heart sounds**: **S1 "lub"** — closure of the AV (tricuspid, mitral) valves at the start of ventricular systole; **S2 "dub"** — closure of the semilunar valves at the start of diastole.
 
 **Cardiac output** = stroke volume × heart rate ≈ 70 mL × 72/min ≈ **5 L/min**. **Frank–Starling law**: the more the heart is filled (stretched) in diastole, the more forcefully it contracts. Heart rate: normal 60–100/min; bradycardia < 60 (common in trained athletes and long-term yoga practitioners), tachycardia > 100.
 

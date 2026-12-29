@@ -36,6 +36,9 @@ Syllabus: "Cell physiology: structure and function of cell organelles; membrane 
 | **Cytoskeleton** | microfilaments (**actin**), intermediate filaments, **microtubules** (tubulin) | shape, movement, transport; matching asked: cytoskeleton → structural support, membrane → osmosis, mitochondria → ATP, ribosomes → protein [[PYQ: YOGA-2026JUN-P2-Q135]] |
 | Cilia and flagella | 9 + 2 microtubules | movement (cilia sweep mucus in the airways; sperm flagellum) |
 
+- **Matching asked**: mitochondria → energy; lysosome → breakdown of worn-out organelles; peroxisome → oxygen-using oxidations; ribosome → protein synthesis. [[PYQ: YOGA-2026DEC-P2-Q070]] And: sebum → less heat loss in the cold; lysosome → the enzymes macrophages use to digest bacteria; interferons → block the multiplication of viruses, parasites and cancer cells; Golgi → processing, packaging and dispatch of proteins and lipids. [[PYQ: YOGA-2026DEC-P2-Q122]]
+- **Outer to inner**: cell membrane → cytoplasm (with the mitochondria) → nucleus → nucleolus. [[PYQ: YOGA-2026DEC-P2-Q080]]
+
 **Cell division** — **mitosis** (two identical diploid cells, for growth and repair: prophase, metaphase, anaphase, telophase) and **meiosis** (four haploid gametes; crossing over). Human cells: **46 chromosomes** (23 pairs; 22 autosome pairs + XX or XY). DNA double helix: Watson and Crick, 1953. Mitosis divides the nucleus; **cytokinesis** then divides the **cytoplasm**. [[PYQ: YOGA-2025DEC-P2-Q072]]
 
 ## 2. Membrane transport and bioelectric potentials
