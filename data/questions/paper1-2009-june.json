@@ -1,0 +1,1413 @@
+[
+ {
+  "id": "P1-2009JUN-Q01",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 1,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Good evaluation of written material should not be based on:",
+  "options": [
+   "Linguistic expression",
+   "Logical presentation",
+   "Ability to reproduce whatever is read",
+   "Comprehension of subject"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Ability to reproduce whatever is read**\n\nGood evaluation looks at understanding, organisation and expression. Rewarding the **ability to reproduce what was read** rewards rote memory, not learning.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Evaluation systems"
+ },
+ {
+  "id": "P1-2009JUN-Q02",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 2,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Why do teachers use teaching aid?",
+  "options": [
+   "To make teaching funfilled",
+   "To teach within understanding level of students",
+   "For students attention",
+   "To make students attentive"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) To teach within understanding level of students**\n\nAids make abstract ideas concrete, so the lesson comes **within the students' level of understanding**. Interest and attention are by-products.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2009JUN-Q03",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 3,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Attitudes, concepts, skills and knowledge are products of:",
+  "options": [
+   "Learning",
+   "Research",
+   "Heredity",
+   "Explanation"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Learning**\n\nAll four are acquired through experience: they are products of **learning**, not of heredity.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics"
+ },
+ {
+  "id": "P1-2009JUN-Q04",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 4,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which among the following gives more freedom to the learner to interact?",
+  "options": [
+   "Use of film",
+   "Small group discussion",
+   "Lectures by experts",
+   "Viewing countrywide classroom programme on TV"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Small group discussion**\n\nFilms, lectures and TV programmes are one-way. A **small group discussion** lets every learner speak and respond.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Teaching methods and support systems"
+ },
+ {
+  "id": "P1-2009JUN-Q05",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 5,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not a product of learning?",
+  "options": [
+   "Attitudes",
+   "Concepts",
+   "Knowledge",
+   "Maturation"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Maturation**\n\n**Maturation** is growth that unfolds from within, by heredity and age, whether or not there is training. Attitudes, concepts and knowledge are learned.",
+  "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
+  "micro_topic": "Learner characteristics"
+ },
+ {
+  "id": "P1-2009JUN-Q06",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 6,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "How can the objectivity of the research be enhanced?",
+  "options": [
+   "Through its impartiality",
+   "Through its reliability",
+   "Through its validity",
+   "All of these"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) All of these**\n\nResearch is more objective when the researcher is **impartial** and the measures are **reliable** and **valid**: all of these.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2009JUN-Q07",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 7,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Action research is:",
+  "options": [
+   "An applied research",
+   "A research carried out to solve immediate problems",
+   "A longitudinal research",
+   "All the above"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) A research carried out to solve immediate problems**\n\nAction research is carried out by practitioners **to solve an immediate problem** in their own setting. It is applied in spirit, but it is not necessarily longitudinal, so \"all the above\" fails.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research paradigms and types"
+ },
+ {
+  "id": "P1-2009JUN-Q08",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 8,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The basis on which assumptions are formulated:",
+  "options": [
+   "Cultural background of the country",
+   "Universities",
+   "Specific characteristics of the castes",
+   "All of these"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Cultural background of the country**\n\nResearch assumptions rest on what a society takes for granted: its **cultural background**. Universities and caste traits are not a basis for them.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Hypotheses, variables and testing"
+ },
+ {
+  "id": "P1-2009JUN-Q09",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 9,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is classified in the category of the developmental research?",
+  "options": [
+   "Philosophical research",
+   "Action research",
+   "Descriptive research",
+   "All the above"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Descriptive research**\n\nDevelopmental studies (growth and change over time, by longitudinal or cross-sectional methods) are usually classed as a type of **descriptive** research, for example in Best and Kahn.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Research methods and designs"
+ },
+ {
+  "id": "P1-2009JUN-Q10",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 10,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "We use Factorial Analysis:",
+  "options": [
+   "To know the relationship between two variables",
+   "To test the Hypothesis",
+   "To know the difference between two variables",
+   "To know the difference among the many variables"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) To know the difference among the many variables**\n\nFactor analysis studies the interrelations among **many variables** at once and groups them into a few underlying factors. Option (4) is the only one that speaks of many variables. Two-variable relationships call for correlation, and two-variable differences for a t-test.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 2: Research Aptitude",
+  "micro_topic": "Data types, measurement and statistics"
+ },
+ {
+  "id": "P1-2009JUN-Q11",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 11,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In pre-British period, when India was ruled by the independent rulers:",
+  "passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\n\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\n\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, its rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society. Normally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\n\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\n\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\n\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India – of more or less equal strength – is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\n\nWhen the two party system got established in Britain, there were two groups among the rulers (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\n\nThere were members of the British aristocracy (with landed interests and consisting of lords, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+  "options": [
+   "Peace and prosperity prevailed in the society",
+   "People were isolated from political affairs",
+   "Public opinion was inevitable for policy making",
+   "Law was equal for one and all"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) People were isolated from political affairs**\n\nThe passage calls pre-British government \"the **arbitrary rule** of the rajas and nawabs\", the opposite of rule by the people. So the people had no say: they were **cut off from political affairs**.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2009JUN-Q12",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 12,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is the distinguishing feature of the democracy practiced in Britain?",
+  "passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\n\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\n\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, its rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society. Normally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\n\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\n\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\n\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India – of more or less equal strength – is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\n\nWhen the two party system got established in Britain, there were two groups among the rulers (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\n\nThere were members of the British aristocracy (with landed interests and consisting of lords, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+  "options": [
+   "End to the rule of might is right.",
+   "Rule of the people, by the people and for the people.",
+   "It has stood the test of time.",
+   "Cooperation between elected members."
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Rule of the people, by the people and for the people.**\n\n**This question is flawed.** The passage names the essential feature of British democracy as \"conflict instead of cooperation between elected members\", a ruling party against a standing opposition, and no option says that. (4) states the opposite. Of the rest, (2), democracy as rule by the people, is the only one the passage supports (\"in principle, democracy consists of rule by the people\").\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2009JUN-Q13",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 13,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Democracy is practiced where:",
+  "passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\n\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\n\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, its rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society. Normally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\n\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\n\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\n\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India – of more or less equal strength – is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\n\nWhen the two party system got established in Britain, there were two groups among the rulers (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\n\nThere were members of the British aristocracy (with landed interests and consisting of lords, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+  "options": [
+   "Elected members form a uniform opinion regarding policy matter.",
+   "Opposition is more powerful than the ruling combine.",
+   "Representatives of masses.",
+   "None of these."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Representatives of masses.**\n\n\"Where direct rule is not possible, it is rule by persons elected by the people\": by **representatives of the masses**. The passage expects differences of opinion among them, so (1) is wrong.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2009JUN-Q14",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 14,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is true about the British rule in India?",
+  "passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\n\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\n\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, its rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society. Normally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\n\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\n\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\n\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India – of more or less equal strength – is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\n\nWhen the two party system got established in Britain, there were two groups among the rulers (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\n\nThere were members of the British aristocracy (with landed interests and consisting of lords, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+  "options": [
+   "It was behind the modernization of the Indian society.",
+   "India gained economically during that period.",
+   "Various establishments were formed for the purpose of progress.",
+   "None of these."
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Various establishments were formed for the purpose of progress.**\n\nThe passage says British rule \"formed **several progressive institutions**\", which is (3). It only \"helped in starting\" modernisation, so (1) overstates it, and it was \"detrimental to the economic development\", so (2) is false.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2009JUN-Q15",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 15,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Who became the members of the new commercial class during that time?",
+  "passage": "While the British rule in India was detrimental to the economic development of the country, it did help in starting of the process of modernizing Indian society and formed several progressive institutions during that process. One of the most beneficial institutions, which were initiated by the British, was democracy. Nobody can dispute that despite its many shortcomings, democracy was and is far better alternative to the arbitrary rule of the rajas and nawabs, which prevailed in India in the pre-British days.\n\nHowever, one of the harmful traditions of British democracy inherited by India was that of conflict instead of cooperation between elected members. This was its essential feature. The party, which got the support of the majority of elected members, formed the Government while the others constituted a standing opposition. The existence of the opposition to those in power was and is regarded as a hallmark of democracy.\n\nIn principle, democracy consists of rule by the people; but where direct rule is not possible, its rule by persons elected by the people. It is natural that there would be some differences of opinion among the elected members as in the rest of the society. Normally, members of any organizations have differences of opinion between themselves on different issues but they manage to work on the basis of a consensus and they do not normally form a division between some who are in majority and are placed in power, while treating the others as in opposition.\n\nThe members of an organization usually work on consensus. Consensus simply means that after an adequate discussion, members agree that the majority opinion may prevail for the time being. Thus persons who form a majority on one issue and whose opinion is allowed to prevail may not be on the same side if there is a difference on some other issue.\n\nIt was largely by accident that instead of this normal procedure, a two party system came to prevail in Britain and that is now being generally taken as the best method of democratic rule.\n\nMany democratically inclined persons in India regret that such a two party system was not brought about in the country. It appears that to have two parties in India – of more or less equal strength – is a virtual impossibility. Those who regret the absence of a two-party system should take the reasons into consideration.\n\nWhen the two party system got established in Britain, there were two groups among the rulers (consisting of a limited electorate) who had the same economic interests among themselves and who therefore formed two groups within the selected members of Parliament.\n\nThere were members of the British aristocracy (with landed interests and consisting of lords, barons etc) and members of the new commercial class consisting of merchants and artisans. These groups were more or less of equal strength and they were able to establish their separate rule at different times.",
+  "options": [
+   "British Aristocrats",
+   "Lord and barons",
+   "Political Persons",
+   "Merchants and artisans"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Merchants and artisans**\n\n\"The new commercial class consisting of **merchants and artisans**.\" Lords and barons were the landed aristocracy.",
+  "macro_unit": "Paper 1 Unit 3: Comprehension",
+  "micro_topic": "Reading comprehension"
+ },
+ {
+  "id": "P1-2009JUN-Q16",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 16,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following Telephonic Conferencing with a radio link is very popular throughout the world?",
+  "options": [
+   "TPS",
+   "Telepresence",
+   "Video conference",
+   "Video teletext"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Video conference**\n\n**Video-conferencing**, sound and picture carried over telephone and satellite (radio) links, is the conferencing method in use worldwide. Telepresence was then a costly specialist form of it.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2009JUN-Q17",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 17,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which is not 24 hours news channel?",
+  "options": [
+   "NDTV 24x7",
+   "ZEE News",
+   "Aajtak",
+   "Lok Sabha channel"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Lok Sabha channel**\n\nThe **Lok Sabha channel** telecast parliamentary proceedings and public-affairs programmes; it was not a round-the-clock news channel.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2009JUN-Q18",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 18,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The main objective of F.M. station in radio is:",
+  "options": [
+   "Information, Entertainment and Tourism",
+   "Entertainment, Information and Interaction",
+   "Tourism, Interaction and Entertainment",
+   "Entertainment only"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Entertainment, Information and Interaction**\n\nFM radio, with its phone-ins and local content, aims at **entertainment, information and listener interaction**. Tourism is not one of its aims.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2009JUN-Q19",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 19,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In communication chatting in internet is:",
+  "options": [
+   "Verbal communication",
+   "Non verbal communication",
+   "Parallel communication",
+   "Grapevine communication"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Verbal communication**\n\nChat uses words, typed rather than spoken, so it is **verbal** communication. Verbal means in words, not oral.",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Types and channels of communication"
+ },
+ {
+  "id": "P1-2009JUN-Q20",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 20,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match List-I with List-II and select the correct answer using the codes given below:",
+  "lists": {
+   "list_i": {
+    "title": "List-I (Artists)",
+    "items": [
+     "Pandit Jasraj",
+     "Kishan Maharaj",
+     "Ravi Shankar",
+     "Udai Shankar"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List-II (Art)",
+    "items": [
+     "Hindustani vocalist",
+     "Sitar",
+     "Tabla",
+     "Dance"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Codes:",
+  "options": [
+   "A-I, B-II, C-III, D-IV",
+   "A-I, B-III, C-IV, D-II",
+   "A-I, B-III, C-II, D-IV",
+   "A-III, B-II, C-I, D-IV"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A-I, B-III, C-II, D-IV**\n\nPandit Jasraj: **Hindustani vocalist** (i). Kishan Maharaj: **tabla** (iii). Ravi Shankar: **sitar** (ii). Uday Shankar: **dance** (iv).",
+  "macro_unit": "Paper 1 Unit 4: Communication",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2009JUN-Q21",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 21,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Insert the missing number in the following:\n\n3, 8, 18, 23, 33, ?, 48",
+  "options": [
+   "37",
+   "40",
+   "38",
+   "45"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 38**\n\nAdd 5 and 10 in turn: 3, 8, 18, 23, 33, **38**, 48.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2009JUN-Q22",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 22,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In a certain code, CLOCK is written as KCOLC. How would STEPS be written in that code?",
+  "options": [
+   "SPEST",
+   "SPSET",
+   "SPETS",
+   "SEPTS"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) SPETS**\n\nThe code writes the word backwards. STEPS reversed is **SPETS**.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Coding–decoding"
+ },
+ {
+  "id": "P1-2009JUN-Q23",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 23,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The letters in the first set have a certain relationship. On the basis of this relationship mark the right choice for the second set:\n\nBDFH : OMKI :: GHIK : ?",
+  "options": [
+   "FHJL",
+   "RPNL",
+   "LNPR",
+   "LJHF"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) RPNL**\n\nIn BDFH : OMKI, the second set starts seven letters after the last letter of the first (H + 7 = O) and then steps back two at a time (O, M, K, I). For GHIK: K + 7 = R, then R, P, N, L: **RPNL**. (GHIK is not evenly spaced like BDFH, so other rules give answers not on offer.)\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2009JUN-Q24",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 24,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What was the day of the week on 1st January 2001?",
+  "options": [
+   "Friday",
+   "Tuesday",
+   "Sunday",
+   "Wednesday"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Sunday**\n\n**No option is right.** 1 January 2000 was a Saturday, and 2000 was a leap year (divisible by 400), so 366 days later 1 January 2001 fell on a **Monday**. Treating 2000 as an ordinary century year (365 days) gives Sunday, which seems to be the slip behind the options, so (3) is shown as the intended answer.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Arithmetic: equations, ratios and averages"
+ },
+ {
+  "id": "P1-2009JUN-Q25",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 25,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Find out the wrong number in the sequence.\n\n52, 51, 48, 43, 34, 27, 16",
+  "options": [
+   "27",
+   "34",
+   "43",
+   "48"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 34**\n\nThe differences should be the odd numbers 1, 3, 5, 7, 9, 11: 52, 51, 48, 43, 36, 27, 16. **34** should be 36.",
+  "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
+  "micro_topic": "Number and letter series"
+ },
+ {
+  "id": "P1-2009JUN-Q26",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 26,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In a deductive argument conclusion is:",
+  "options": [
+   "Summing up of the premises",
+   "Not necessarily based on premises",
+   "Entailed by the premises",
+   "Additional to the premises"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Entailed by the premises**\n\nIn a valid deductive argument the conclusion is **entailed** by the premises: it cannot be false if they are true.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2009JUN-Q27",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 27,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "No man are mortal is contradictory of:",
+  "options": [
+   "Some man are mortal",
+   "Some man are not mortal",
+   "All men are mortal",
+   "No mortal is man"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Some man are mortal**\n\nThe E proposition \"No men are mortal\" has the I proposition \"**Some men are mortal**\" as its contradictory. \"All men are mortal\" is its contrary.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Square of opposition"
+ },
+ {
+  "id": "P1-2009JUN-Q28",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 28,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "A deductive argument is valid if:",
+  "options": [
+   "premises are false and conclusion true",
+   "premises are false and conclusion is also false",
+   "premises are true and conclusion is false",
+   "premises are true and conclusion is true"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) premises are true and conclusion is true**\n\nA valid argument can never have true premises with a false conclusion, which rules out (3). Of the rest, true premises with a true conclusion is the case of a valid argument the options intend. Strictly, validity is a matter of form: arguments with false premises, as in (1) and (2), can be valid too.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2009JUN-Q29",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 29,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Structure of logical argument is based on:",
+  "options": [
+   "Formal validity",
+   "Material truth",
+   "Linguistic expression",
+   "Aptness of examples"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Formal validity**\n\nLogic studies the **form** of arguments: whether the conclusion follows from the premises (formal validity), not whether the premises are true.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Deductive and inductive arguments"
+ },
+ {
+  "id": "P1-2009JUN-Q30",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 30,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Two ladies and two men are playing bridge and seated at North, East, South and West of a table. No lady is facing East. Persons sitting opposite to each other are not of the same sex. One man is facing South. Which direction are the ladies facing to?",
+  "options": [
+   "East and West",
+   "North and West",
+   "South and East",
+   "None of these"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) North and West**\n\nPlayers face the centre: the North seat faces south, East faces west, South faces north and West faces east. The man facing south sits North, so his opposite (South seat, facing **north**) is a lady. No lady faces east, so West is a man and East is a lady, facing **west**. The ladies face **North and West**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Directions and distances"
+ },
+ {
+  "id": "P1-2009JUN-Q31",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 31,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If you want to select Hindi and English knowing teachers, which of the following is to be selected?",
+  "passage": "Questions 31 and 32 are based on the following Venn diagram in which there are three intersecting circles representing Hindi knowing persons, English knowing persons and persons who are working as teachers. Different regions so obtained in the figure are marked as a, b, c, d, e, f and g.\n\n*The diagram, in words:* the Hindi circle is at top left, the teachers' circle at top right and the English circle below them. **g** is Hindi only; **f** is teachers only; **e** is English only; **a** is Hindi and teachers but not English; **b** is Hindi and English but not teachers; **d** is teachers and English but not Hindi; **c**, in the centre, is in all three.",
+  "options": [
+   "g",
+   "b",
+   "c",
+   "e"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) c**\n\nIn all three circles: the centre, region **c**.",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Venn diagrams"
+ },
+ {
+  "id": "P1-2009JUN-Q32",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 32,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "If you want to select persons, who do not know English and are not teachers, which of the region is to be selected?",
+  "passage": "Questions 31 and 32 are based on the following Venn diagram in which there are three intersecting circles representing Hindi knowing persons, English knowing persons and persons who are working as teachers. Different regions so obtained in the figure are marked as a, b, c, d, e, f and g.\n\n*The diagram, in words:* the Hindi circle is at top left, the teachers' circle at top right and the English circle below them. **g** is Hindi only; **f** is teachers only; **e** is English only; **a** is Hindi and teachers but not English; **b** is Hindi and English but not teachers; **d** is teachers and English but not Hindi; **c**, in the centre, is in all three.",
+  "options": [
+   "e",
+   "g",
+   "b",
+   "a"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) g**\n\nOutside the English and teachers' circles but inside the Hindi circle: region **g** (Hindi only).",
+  "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
+  "micro_topic": "Venn diagrams"
+ },
+ {
+  "id": "P1-2009JUN-Q33",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 33,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year the quantity of engineering goods exports was maximum?",
+  "passage": "Study the following graph carefully and answer questions 33 to 35.",
+  "table": {
+   "title": "Export of engineering goods (bar chart in the booklet)",
+   "columns": [
+    "Year",
+    "Quantity (lakh tonnes)",
+    "Value (crore of rupees)"
+   ],
+   "rows": [
+    [
+     "2003",
+     "15",
+     "25"
+    ],
+    [
+     "2004",
+     "25",
+     "15"
+    ],
+    [
+     "2005",
+     "25",
+     "50"
+    ],
+    [
+     "2006",
+     "50",
+     "50"
+    ],
+    [
+     "2007",
+     "35",
+     "25"
+    ]
+   ]
+  },
+  "options": [
+   "2005",
+   "2006",
+   "2004",
+   "2007"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 2006**\n\nThe quantity peaks at 50 lakh tonnes in **2006**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2009JUN-Q34",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 34,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year the value of engineering goods decreased by 50 percent compared to the previous year?",
+  "passage": "Study the following graph carefully and answer questions 33 to 35.",
+  "table": {
+   "title": "Export of engineering goods (bar chart in the booklet)",
+   "columns": [
+    "Year",
+    "Quantity (lakh tonnes)",
+    "Value (crore of rupees)"
+   ],
+   "rows": [
+    [
+     "2003",
+     "15",
+     "25"
+    ],
+    [
+     "2004",
+     "25",
+     "15"
+    ],
+    [
+     "2005",
+     "25",
+     "50"
+    ],
+    [
+     "2006",
+     "50",
+     "50"
+    ],
+    [
+     "2007",
+     "35",
+     "25"
+    ]
+   ]
+  },
+  "options": [
+   "2004",
+   "2007",
+   "2005",
+   "2006"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 2007**\n\nValue fell from 50 to 25 crore in **2007**, a 50% drop. The fall in 2004 (25 to 15) was 40%.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2009JUN-Q35",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 35,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "In which year the quantity of exports was 100 percent higher than the quantity of previous year?",
+  "passage": "Study the following graph carefully and answer questions 33 to 35.",
+  "table": {
+   "title": "Export of engineering goods (bar chart in the booklet)",
+   "columns": [
+    "Year",
+    "Quantity (lakh tonnes)",
+    "Value (crore of rupees)"
+   ],
+   "rows": [
+    [
+     "2003",
+     "15",
+     "25"
+    ],
+    [
+     "2004",
+     "25",
+     "15"
+    ],
+    [
+     "2005",
+     "25",
+     "50"
+    ],
+    [
+     "2006",
+     "50",
+     "50"
+    ],
+    [
+     "2007",
+     "35",
+     "25"
+    ]
+   ]
+  },
+  "options": [
+   "2004",
+   "2005",
+   "2006",
+   "2007"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) 2006**\n\nQuantity doubled from 25 to 50 lakh tonnes in **2006**.",
+  "macro_unit": "Paper 1 Unit 7: Data Interpretation",
+  "micro_topic": "Data interpretation: tables"
+ },
+ {
+  "id": "P1-2009JUN-Q36",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 36,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What do you need to put your web pages on the www?",
+  "options": [
+   "a connection to internet",
+   "a web browser",
+   "a web server",
+   "all of the above"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) a web server**\n\nTo publish pages they must sit on a **web server** (a host) connected to the internet. A browser is what readers use to view them, not what is needed to put them up, so \"all of the above\" is too broad.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Internet, e-mail and cyber security"
+ },
+ {
+  "id": "P1-2009JUN-Q37",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 37,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which was the first company to launch mobile phone services in India?",
+  "options": [
+   "Essar",
+   "BPL",
+   "Hutchison",
+   "Airtel"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) BPL**\n\nIndia's very first mobile call (31 July 1995, Kolkata) was on **Modi Telstra**'s network, which is not offered. Of the companies listed, **BPL Mobile**, which began in Mumbai in 1995, is usually named as the earliest; Airtel, Hutchison and Essar followed in late 1995.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "Communication technology and new media"
+ },
+ {
+  "id": "P1-2009JUN-Q38",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 38,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Chandrayan I was launched on 22nd October, 2008 in India from:",
+  "options": [
+   "Bangalore",
+   "Sri Harikota",
+   "Chennai",
+   "Ahmedabad"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) Sri Harikota**\n\nChandrayaan-1 was launched on a PSLV from the Satish Dhawan Space Centre, **Sriharikota** (Andhra Pradesh).",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2009JUN-Q39",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 39,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "What is blog?",
+  "options": [
+   "Online music",
+   "Intranet",
+   "A personal or corporate website in the form of an online journal",
+   "A personal or corporate Google search"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) A personal or corporate website in the form of an online journal**\n\nA blog (web log) is a website kept as an **online journal**, with dated posts, by a person or an organisation.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2009JUN-Q40",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 40,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which is not online Indian Matrimonial website?",
+  "options": [
+   "www.jeevansathi.com",
+   "www.bharatmatrimony.com",
+   "www.shaadi.com",
+   "www.u.k.singlemuslim.com"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) www.u.k.singlemuslim.com**\n\nJeevansathi, BharatMatrimony and Shaadi.com are Indian matrimonial sites. The **.uk singlemuslim** site is British.",
+  "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
+  "micro_topic": "ICT terms, abbreviations and applications"
+ },
+ {
+  "id": "P1-2009JUN-Q41",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 41,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Environmental impact assessment is an objective analysis of the probable changes in:",
+  "options": [
+   "physical characteristics of the environment",
+   "biophysical characteristics of the environment",
+   "socio-economic characteristics of the environment",
+   "all the above"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) all the above**\n\nAn EIA looks at a project's likely effects on the physical, biological and **socio-economic** environment: **all the above**.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Sustainable development and global goals"
+ },
+ {
+  "id": "P1-2009JUN-Q42",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 42,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Bog is a wetland that receives water from:",
+  "options": [
+   "nearby water bodies",
+   "melting",
+   "rain fall only",
+   "sea only"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) rain fall only**\n\nA bog is fed by **rain alone** (ombrotrophic), which is why it is acidic and poor in nutrients. Fens, by contrast, also get ground or surface water.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2009JUN-Q43",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 43,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following region is in the very high risk zone of earthquakes?",
+  "options": [
+   "Central Indian Highland",
+   "Coastal region",
+   "Himalayan region",
+   "Indian desert"
+  ],
+  "correct_answer": 3,
+  "detailed_explanation": "**Answer: (3) Himalayan region**\n\nThe **Himalaya** and the north-east lie in seismic zone V, the highest-risk zone, where the Indian plate pushes against the Eurasian.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management"
+ },
+ {
+  "id": "P1-2009JUN-Q44",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 44,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "match",
+  "question_text": "Match List-I with List-II and select the correct answer using the codes given below:",
+  "lists": {
+   "list_i": {
+    "title": "List-I (Institutes)",
+    "items": [
+     "Central Arid Zone Institute",
+     "Space Application Centre",
+     "Indian Institute of Public Administration",
+     "Headquarters of Indian Science Congress"
+    ],
+    "style": "letters"
+   },
+   "list_ii": {
+    "title": "List-II (Cities)",
+    "items": [
+     "Kolkata",
+     "New Delhi",
+     "Ahmedabad",
+     "Jodhpur"
+    ],
+    "style": "roman"
+   }
+  },
+  "prompt": "Codes:",
+  "options": [
+   "A-IV, B-III, C-II, D-I",
+   "A-IV, B-II, C-I, D-III",
+   "A-III, B-I, C-II, D-IV",
+   "A-I, B-II, C-IV, D-III"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-II, D-I**\n\nCentral Arid Zone Research Institute: **Jodhpur** (iv). Space Applications Centre: **Ahmedabad** (iii). Indian Institute of Public Administration: **New Delhi** (ii). Indian Science Congress Association headquarters: **Kolkata** (i).",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural resources and conservation"
+ },
+ {
+  "id": "P1-2009JUN-Q45",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 45,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Indian coastal areas experienced Tsunami disaster in the year:",
+  "options": [
+   "2005",
+   "2004",
+   "2006",
+   "2007"
+  ],
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) 2004**\n\nThe Indian Ocean tsunami of 26 December **2004** struck Tamil Nadu, Andhra Pradesh, Kerala, Puducherry and the Andaman and Nicobar Islands.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Natural hazards and disaster management"
+ },
+ {
+  "id": "P1-2009JUN-Q46",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 46,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "The Kothari Commission's report was entitled on:",
+  "options": [
+   "Education and National Development",
+   "Learning to be adventure",
+   "Diversification of Education",
+   "Education and socialization in democracy"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Education and National Development**\n\nThe Education Commission (1964–66), chaired by D. S. Kothari, titled its report ***Education and National Development***.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Institutions, commissions and policies in education"
+ },
+ {
+  "id": "P1-2009JUN-Q47",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 47,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which of the following is not a Dual-mode University?",
+  "options": [
+   "Delhi University",
+   "Bangalore University",
+   "Madras University",
+   "Indira Gandhi National Open University"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Indira Gandhi National Open University**\n\nDual-mode universities teach both on campus and by distance. **IGNOU** is a single-mode open university that teaches only at a distance.",
+  "macro_unit": "Paper 1 Unit 10: Higher Education System",
+  "micro_topic": "Online, distance and ICT-based education"
+ },
+ {
+  "id": "P1-2009JUN-Q48",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 48,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which part of the Constitution of India is known as Code of Administrators?",
+  "options": [
+   "Part I",
+   "Part II",
+   "Part III",
+   "Part IV"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Part IV**\n\n**Part IV**, the Directive Principles of State Policy, guides those who govern in making laws and policy, hence a code for administrators. Part III holds the Fundamental Rights; Parts I and II deal with the Union's territory and citizenship.\n\nNo CBSE key was available for this question; treat the answer with some caution.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2009JUN-Q49",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 49,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which article of the constitution provides safeguards to Naga Customary and their social practices against any act of Parliament?",
+  "options": [
+   "Article 371 A",
+   "Article 371 B",
+   "Article 371 C",
+   "Article 263"
+  ],
+  "correct_answer": 1,
+  "detailed_explanation": "**Answer: (1) Article 371 A**\n\n**Article 371A**: no Act of Parliament on Naga religious or social practices, customary law and procedure, or land ownership applies to Nagaland unless its Assembly so resolves.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ },
+ {
+  "id": "P1-2009JUN-Q50",
+  "subject": "paper1",
+  "exam_year": 2009,
+  "exam_cycle": "June",
+  "paper": "Paper I",
+  "question_no": 50,
+  "source": {
+   "type": "official",
+   "note": "UGC NET (CBSE) June 2009, Paper I: 50 questions. Transcribed from the official question booklet (J-00-09, the master copy) on UGC's NET archive (ugcnetonline.in), English version, question numbers as printed; the booklet's options (A)–(D) are numbered (1)–(4) here. The Venn diagram of Q31–32 is described in words and the bar chart of Q33–35 is given as a table. The booklet also prints an alternative Q31–35 (a reading passage) for visually handicapped candidates; those are not included. The CBSE answer key could not be reached, so every answer is worked out independently and marked unverified."
+  },
+  "answer_source": "unverified",
+  "question_type": "mcq",
+  "question_text": "Which one of the following is not the tool of good governance?",
+  "options": [
+   "Right to information",
+   "Citizens Charter",
+   "Social Auditing",
+   "Judicial Activism"
+  ],
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Judicial Activism**\n\nRTI, citizens' charters and social audits are administrative tools for transparency and accountability. **Judicial activism** is the courts' own approach to their role, not a governance tool.",
+  "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
+  "micro_topic": "Polity, governance and constitutional bodies"
+ }
+]
