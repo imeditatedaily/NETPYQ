@@ -78,7 +78,7 @@ Extra: pregnancy (+350 kcal in the 2nd and 3rd trimesters), lactation (+600 in t
 |---|---|---|
 | Underweight | < 18.5 | < 18.5 |
 | Normal | 18.5–24.9 | 18.5–22.9 |
-| Overweight | 25–29.9 | 23–24.9 |
+| Overweight | 25–29.9 [[PYQ: YOGA-2026JUN-P2-Q075]] | 23–24.9 |
 | Obese | ≥ 30 (I: 30–34.9, II: 35–39.9, III: ≥ 40) | ≥ 25 |
 
 So BMI **22 and 24** denote **non-obese** (24 is normal by WHO, overweight but not obese by the Indian cut-offs); 26, 28 and 32 are obese by the Indian cut-offs. [[PYQ: YOGA-2023JUN-P2-Q88]]

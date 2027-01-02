@@ -64,6 +64,7 @@ Syllabus: "Micronutrients: fat-soluble and water-soluble vitamins, minerals, ant
 | **C** | **ascorbic acid** | **collagen** formation, antioxidant, **iron absorption**, wound healing, immunity | **amla, guava**, citrus, tomato, green leafy vegetables, sprouts | **scurvy**: bleeding, spongy gums, **subcutaneous / perifollicular bleeding**, poor wound healing, bone pain |
 
 **B-vitamin matching asked:**
+- In order of number: thiamine (B1), riboflavin (B2), niacin (B3), pyridoxine (B6), cobalamin (B12). [[PYQ: YOGA-2026JUN-P2-Q103]]
 - **B1 → beriberi; B2 → angular stomatitis; B12 → megaloblastic anaemia; B3 → pellagra.** [[PYQ: YOGA-2018JUL-P2-X05]]
 - **Thiamine → beriberi; niacin → pellagra; biotin → dermatitis; cyanocobalamin → pernicious anaemia.** [[PYQ: YOGA-2024SEP-P2-Q113]]
 - **Niacin → diarrhoea, dementia and dermatitis; ascorbic acid → subcutaneous bleeding; magnesium → tetany; thiamine → polyneuritis.** [[PYQ: YOGA-2024DEC-P2-Q132]]

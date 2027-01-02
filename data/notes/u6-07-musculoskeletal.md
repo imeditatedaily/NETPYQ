@@ -14,7 +14,7 @@ Syllabus: "Musculoskeletal system: bones, joints and muscles; neuromuscular junc
 
 ## 1. The skeleton: 206 bones
 
-**Functions of bone**: support, protection (skull–brain, ribs–heart and lungs), movement (levers for muscles), **blood-cell formation** (red marrow), mineral store (99% of the body's calcium, phosphate), fat store (yellow marrow).
+**Functions of bone**: support, protection (skull–brain, ribs–heart and lungs), movement (levers for muscles); bones and joints alone do not move the body: **muscles** pull the bones across the joints [[PYQ: YOGA-2025DEC-P2-Q098]], **blood-cell formation** (red marrow), mineral store (99% of the body's calcium, phosphate), fat store (yellow marrow).
 
 **Bone tissue** — compact (dense; **Haversian systems / osteons**) and spongy (cancellous; trabeculae with red marrow). Cells: **osteoblasts** (build), **osteocytes** (maintain), **osteoclasts** (resorb). A long bone has a **diaphysis** (shaft), **epiphyses** (ends), and the **epiphyseal plate** (growth plate) between them; covered by **periosteum**.
 
@@ -52,7 +52,7 @@ A newborn has about **270–300** bones; many fuse. Largest bone: **femur**; sma
 | **Sacral** | **5** fused → 1 sacrum | |
 | **Coccygeal** | **4** fused → 1 coccyx | |
 
-[[PYQ: YOGA-2019DEC-P2-Q088, YOGA-2022DEC-P2-Q72]] From top to bottom: **cervical → thoracic → lumbar → sacral**. [[PYQ: YOGA-2018JUL-P2-Q76]]
+[[PYQ: YOGA-2019DEC-P2-Q088, YOGA-2022DEC-P2-Q72]] From top to bottom: **cervical → thoracic → lumbar → sacral**. [[PYQ: YOGA-2018JUL-P2-Q76, YOGA-2025DEC-P2-Q112]] The **coccygeal** part comes last.
 
 **Spinal curves**: cervical and lumbar **lordosis** (secondary, concave backwards), thoracic and sacral **kyphosis** (primary). Abnormal: exaggerated kyphosis (hunchback), lordosis (sway back), **scoliosis** (lateral curve). [[LIKELY]] **Intervertebral discs**: outer annulus fibrosus, inner nucleus pulposus (slipped disc = herniated nucleus pulposus).
 
@@ -98,7 +98,7 @@ A newborn has about **270–300** bones; many fuse. Largest bone: **femur**; sma
 
 | Type | Movement | Examples |
 |---|---|---|
-| **Plane / gliding** | sliding | intercarpal, intertarsal, facet joints of vertebrae |
+| **Plane / gliding** | sliding | intercarpal, intertarsal, facet joints of vertebrae; most joints of the ribs with the **sternum** [[PYQ: YOGA-2025DEC-P2-Q121]] |
 | **Hinge** | flexion–extension (one axis) | **elbow** (humero-ulnar), knee, ankle, finger joints |
 | **Pivot** | rotation (one axis) | **atlanto-axial** (head turning "no"), **proximal radio-ulnar** at the **elbow** (pronation–supination) |
 | **Condyloid / ellipsoid** | two axes | **wrist** (radio-carpal), knuckles (MCP) |
@@ -116,7 +116,7 @@ The **pivot joint** asked about was the **elbow** (proximal radio-ulnar joint); 
 | **Abduction** | moving away from the midline | leg out to the side |
 | **Adduction** | moving towards the midline | bringing it back |
 | Rotation (medial/lateral) | turning on the long axis | twists, head rotation |
-| Circumduction | circular movement (cone) | shoulder circles |
+| Circumduction | circular movement (cone) | shoulder circles; the neck, which also flexes and rotates [[PYQ: YOGA-2026JUN-P2-Q121]] |
 | Pronation / supination | palm down / palm up | — |
 | Dorsiflexion / plantarflexion | toes up / toes down | ankle movements |
 | **Inversion / eversion** | sole inward / outward | — |
@@ -146,7 +146,7 @@ The **pivot joint** asked about was the **elbow** (proximal radio-ulnar joint); 
 | Muscle | Where / action |
 |---|---|
 | **Deltoid** | **shoulder**; abducts the arm [[PYQ: YOGA-2022DEC-P2-Q21]] |
-| Trapezius | upper back; elevates/retracts the scapula |
+| Trapezius | upper back; elevates/retracts the scapula; with levator scapulae and supraspinatus it belongs to the shoulder, while **gluteus minimus** is a hip muscle [[PYQ: YOGA-2025DEC-P2-Q073]] |
 | Pectoralis major | chest; adducts the arm |
 | Latissimus dorsi | back; extends and adducts the arm |
 | Biceps brachii / triceps brachii | front / back of upper arm; flex / extend the elbow |

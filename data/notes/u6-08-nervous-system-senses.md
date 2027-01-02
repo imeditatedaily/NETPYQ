@@ -17,7 +17,7 @@ Syllabus: "Nervous system and glands: neuron, divisions of the nervous system, s
 **Neuron** (तंत्रिका कोशिका) — the structural and functional unit of the nervous system (~86 billion in the brain).
 - **Cell body (soma)** with nucleus and **Nissl bodies** (rough ER).
 - **Dendrites** — short, branched processes that **receive** signals and carry impulses **towards the cell body**. [[PYQ: YOGA-2018DEC-P2-Q24, YOGA-2024SEP-P2-Q104]]
-- **Axon** — single long process carrying impulses **away from the cell body** to the axon terminals; begins at the **axon hillock**.
+- **Axon** — single long process carrying impulses **away from the cell body** to the axon terminals; begins at the **axon hillock**. **Path of an impulse in a multipolar neuron**: dendritic branches → dendrite → (cell body) → initial segment of the axon → axon → synaptic terminals. [[PYQ: YOGA-2025DEC-P2-Q109]]
 - **Myelin sheath** — insulating fat layer: made by **Schwann cells** in the PNS and **oligodendrocytes** in the CNS; gaps = **nodes of Ranvier**, where the impulse jumps (**saltatory conduction**: up to ~120 m/s). Multiple sclerosis destroys CNS myelin.
 
 **Types of neuron**: by function — **sensory (afferent)**, **motor (efferent)**, **interneurons** (association, ~90%); by shape — unipolar/pseudounipolar (sensory ganglia), bipolar (retina, olfactory), multipolar (motor neurons).
@@ -95,7 +95,9 @@ Matching asked: **cerebrum** → controls emotions, hearing and vision; **cerebe
 | XI | Accessory | motor | sternocleidomastoid, trapezius |
 | XII | Hypoglossal | motor | tongue movement |
 
-The **fourth cranial nerve is the trochlear**. [[PYQ: YOGA-2019DEC-P2-Q087]] Nerves I, II and VIII are **purely sensory**, with no motor neurons: so the optic nerve (II) is the answer when asked which carries no motor fibres. [[PYQ: YOGA-2026DEC-P2-Q087]]
+The **fourth cranial nerve is the trochlear**. [[PYQ: YOGA-2019DEC-P2-Q087]] Nerves I, II and VIII are **purely sensory**, with no motor neurons: so the optic nerve (II) is the answer when asked which carries no motor fibres. [[PYQ: YOGA-2026DEC-P2-Q087]] Order asked: olfactory (I) → optic (II) → trochlear (IV) → trigeminal (V) → facial (VII). [[PYQ: YOGA-2026JUN-P2-Q100]]
+
+**Cerebrum from front to back**: frontal lobe → **central sulcus** → parietal lobe → **parieto-occipital sulcus** → occipital lobe. [[PYQ: YOGA-2026JUN-P2-Q101]]
 
 **Meninges, CSF and blood–brain barrier** [[LIKELY]]:
 - **Meninges** (outside → in): **dura mater**, **arachnoid mater**, **pia mater**; CSF flows in the **subarachnoid space**.

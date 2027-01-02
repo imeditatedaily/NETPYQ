@@ -45,7 +45,7 @@ Total length ~9 m (in the cadaver). Wall layers (from inside): **mucosa**, **sub
 
 [[PYQ: YOGA-2019DEC-P2-Q085]]
 
-**Liver** — the **largest gland** in the body (~1.5 kg; right upper abdomen). [[PYQ: YOGA-2017JAN-P2-Q11]] (The skin is the largest organ overall.) Functions: makes **bile** (500–1,000 mL/day; **bile salts emulsify fats**; bile has no digestive enzymes) stored and concentrated in the **gall bladder**; stores **glycogen**, vitamins A, D, B12, iron; **gluconeogenesis**; makes **plasma proteins** (albumin, clotting factors, fibrinogen); **detoxification** (drugs, alcohol, ammonia → **urea**); breaks down old RBCs' haem → **bilirubin**; heat production. Lobules with hepatocytes; Kupffer cells (macrophages).
+**Liver** — the **largest gland** in the body (~1.5 kg; right upper abdomen). [[PYQ: YOGA-2017JAN-P2-Q11]] (The skin is the largest organ overall.) Blood reaches it by the **hepatic artery** and the **portal vein**; the hepatic veins carry it away. [[PYQ: YOGA-2026JUN-P2-Q118]] Functions: makes **bile** (500–1,000 mL/day; **bile salts emulsify fats**; bile has no digestive enzymes) stored and concentrated in the **gall bladder**; stores **glycogen**, vitamins A, D, B12, iron; **gluconeogenesis**; makes **plasma proteins** (albumin, clotting factors, fibrinogen); **detoxification** (drugs, alcohol, ammonia → **urea**); breaks down old RBCs' haem → **bilirubin**; heat production. Lobules with hepatocytes; Kupffer cells (macrophages).
 
 **Jaundice** (icterus; पीलिया) — **yellowish discoloration of skin, sclera and mucous membranes** because of an **increased level of serum bilirubin** (normal 0.3–1.2 mg/dL; visible above ~2–3 mg/dL). [[PYQ: YOGA-2017NOV-P3-Q44]] Types: **pre-hepatic** (haemolytic: too much RBC breakdown), **hepatic** (hepatitis, cirrhosis), **post-hepatic** (obstructive: gallstones, tumour blocking the bile duct; pale stools, dark urine). [[LIKELY]]
 
@@ -60,14 +60,14 @@ Minor gastric enzymes, as matched in a question: **gastric lipase** splits butte
 
 **Intestinal juice** (succus entericus): brush-border enzymes — maltase, sucrase, **lactase** (its lack = lactose intolerance), peptidases, enterokinase.
 
-**End products of digestion**: carbohydrates → **monosaccharides** (glucose, fructose, galactose); proteins → **amino acids**; fats → **fatty acids and monoglycerides** (absorbed into lacteals as chylomicrons → lymph). Special absorption sites: **iron and calcium** in the duodenum; **vitamin B12 and bile salts** in the terminal ileum; water mostly in the small intestine, the rest in the colon.
+**End products of digestion**: carbohydrates → **monosaccharides** (glucose, fructose, galactose); proteins → **amino acids**; fats → **fatty acids and monoglycerides** (absorbed into lacteals as chylomicrons → lymph) [[PYQ: YOGA-2025DEC-P2-Q074]]. Special absorption sites: **iron and calcium** in the duodenum; **vitamin B12 and bile salts** in the terminal ileum; water mostly in the small intestine, the rest in the colon.
 
 **GI hormones** [[LIKELY]]:
 
 | Hormone | From | Action |
 |---|---|---|
 | **Gastrin** | G cells, stomach (antrum) | ↑ HCl and gastric motility |
-| **Secretin** — the **first hormone discovered** (Bayliss and Starling, 1902) | S cells, duodenum (acid stimulus) | ↑ **bicarbonate-rich** pancreatic juice; ↓ gastric acid |
+| **Secretin** — the **first hormone discovered** (Bayliss and Starling, 1902) | S cells, duodenum (acid stimulus) | ↑ **bicarbonate-rich** pancreatic juice [[PYQ: YOGA-2026JUN-P2-Q074]]; ↓ gastric acid |
 | **Cholecystokinin (CCK)** | I cells, duodenum (fat, protein) | **gall bladder contraction**, ↑ pancreatic enzymes, satiety |
 | GIP (glucose-dependent insulinotropic peptide) | K cells, duodenum | ↑ insulin; ↓ gastric activity |
 | **Motilin** | duodenum | migrating motor complex |
@@ -97,7 +97,7 @@ Minor gastric enzymes, as matched in a question: **gastric lipase** splits butte
 
 **Nephron** — the structural and functional unit of the kidney; ~1 million in each kidney. Cortical nephrons (~85%, short loops) and juxtamedullary nephrons (long loops into the medulla: concentrate urine).
 
-**Parts in order**: **glomerulus** (capillary tuft) inside **Bowman's capsule** (together: renal corpuscle / Malpighian body) → **proximal convoluted tubule (PCT)** → **loop of Henle** (descending and ascending limbs) → **distal convoluted tubule (DCT)** → **collecting duct**. [[PYQ: YOGA-2019DEC-P2-Q131]]
+**Parts in order**: **glomerulus** (capillary tuft) inside **Bowman's capsule** (together: renal corpuscle / Malpighian body) → **proximal convoluted tubule (PCT)** → **loop of Henle** (descending and ascending limbs) → **distal convoluted tubule (DCT)** → **collecting duct**. [[PYQ: YOGA-2019DEC-P2-Q131, YOGA-2025DEC-P2-Q110]]
 
 **Blood flow**: renal artery → … → **afferent arteriole** → glomerulus → **efferent arteriole** (narrower, keeps glomerular pressure high) → peritubular capillaries and **vasa recta** → renal vein. Combining blood and filtrate: **afferent arteriole → efferent arteriole → PCT → loop of Henle → collecting duct**. [[PYQ: YOGA-2024JUN-P2-Q122]]
 
