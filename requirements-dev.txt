@@ -1,2 +1,4 @@
 -r requirements.txt
 pytest==9.1.1
+# Reads NTA PDFs in scripts/ingest_nta_paper.py when poppler (pdftotext) is not installed.
+pypdf==7.4.2

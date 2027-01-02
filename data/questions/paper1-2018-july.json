@@ -218,7 +218,7 @@
   "options": [
    "A-ii, B-iv, C-iii, D-i",
    "A-v, B-iv, C-iii, D-ii",
-   "A-iii, B-ii, C-iii, D-iv",
+   "A-i, B-ii, C-iii, D-iv",
    "A-ii, B-iii, C-iv, D-v"
   ],
   "correct_answer": 1,
@@ -701,10 +701,10 @@
    "ZKU",
    "ZCA",
    "ZKW",
-   "ZKU"
+   "KZU"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) ZKW.**\n\nEach position moves by a rising step (counting past Z back to A):\n\n- **1st:** A, D, H, M, S → +3, +4, +5, +6 → +7 = **Z**\n- **2nd:** B, G, M, T, B → +5 … +8 → +9 = **K**\n- **3rd:** D, K, S, B, L → +7 … +10 → +11 = **W**\n\n(The book prints options (a) and (d) both as ZKU.) This extends the November 2017 series by one term.",
+  "detailed_explanation": "**Answer: (3) ZKW.**\n\nEach position moves by a rising step (counting past Z back to A):\n\n- **1st:** A, D, H, M, S → +3, +4, +5, +6 → +7 = **Z**\n- **2nd:** B, G, M, T, B → +5 … +8 → +9 = **K**\n- **3rd:** D, K, S, B, L → +7 … +10 → +11 = **W**\n\n(The book misprints option (4) as a second ZKU; the official booklet has KZU.) This extends the November 2017 series by one term.",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Number and letter series",
   "source_ids": [
