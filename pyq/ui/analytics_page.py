@@ -1,4 +1,4 @@
-"""Performance Analytics: the live score, strengths vs weaknesses, and the revision plan."""
+"""My Progress: the live score, strengths vs weaknesses, and the revision plan."""
 
 import altair as alt
 import pandas as pd
@@ -118,9 +118,25 @@ def _history(df: pd.DataFrame) -> None:
     st.altair_chart(chart, width="stretch")
 
 
+def _review(bank) -> None:
+    if n := len(state.mistakes(bank)):
+        with st.container(key="home-card-review", horizontal=True, vertical_alignment="center"):
+            st.markdown(f"**{n} question{'' if n == 1 else 's'} to try again**  \nQuestions you got wrong wait here "
+                        "until you get them right.")
+            st.button(f"Review mistakes ({n})", type="primary", icon=":material/replay:", key="progress-review",
+                      on_click=state.go, args=("review",))
+
+
+def _clear() -> None:
+    with st.popover("Clear my progress", icon=":material/delete:", type="tertiary"):
+        st.write("Delete every answer saved to your account? This cannot be undone.")
+        st.button("Yes, clear everything", type="primary", on_click=state.reset_session)
+
+
 def render() -> None:
     bank = state.get_bank()
-    st.title("Performance Analytics", anchor=False)
+    st.title("My Progress", anchor=False)
+    _review(bank)
     _real_time_score(bank)
 
     df = an.log_frame(state.log())
@@ -134,3 +150,4 @@ def render() -> None:
     _history(df)
     with st.expander(f"Attempt log ({len(df)} answers)"):
         st.dataframe(df, hide_index=True)
+    _clear()

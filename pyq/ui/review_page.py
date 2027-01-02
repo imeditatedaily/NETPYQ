@@ -42,7 +42,7 @@ def _done(loop) -> None:
     })
     with st.container(horizontal=True):
         st.button("Close the loop", type="primary", icon=":material/done_all:", on_click=state.close_loop)
-        st.button("Performance analytics", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
+        st.button("My progress", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
 
 
 def render() -> None:

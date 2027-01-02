@@ -173,7 +173,8 @@ def test_free_user_practises_samples_and_is_offered_plans():
     at = as_user()
     assert at.metric[3].value == "1 of 204"                # 4 samples + December 2018 (100) + July 2018 (100)
     assert any("free plan" in m.value for m in at.markdown)
-    assert "Source Library" not in str(at.get("navigation"))
+    at.session_state["goto"] = "study"
+    assert not any("Source Library" in b.label for b in at.run().button)
 
 
 def test_locked_subject_shows_the_paywall():
@@ -264,3 +265,22 @@ def test_signed_out_visitors_never_see_trends_or_the_knowledge_base():
     html = landing.LOCKED_TEASER + landing.PREVIEW
     assert "Sign in" in html and "%" not in landing.LOCKED_TEASER   # no real trend numbers before sign-in
     assert "lp-bars" not in landing.PREVIEW and "Trend insight" not in landing.PREVIEW
+
+
+def test_home_shows_free_papers_open_and_the_rest_locked():
+    at = as_user()
+    at.session_state["goto"] = "home"
+    at = at.run()
+    assert not at.exception, [e.message for e in at.exception]
+    keys = {b.key for b in at.button}
+    assert "home-exam-2018-December-yoga" in keys and "home-lock-2025-June-yoga" in keys
+    assert not any(k.startswith("home-full-") for k in keys if k)
+    assert any(h.value == "Free for you" for h in at.subheader)
+
+
+def test_home_opens_only_the_subscribed_subject():
+    at = as_user({"yoga"})
+    at.session_state["goto"] = "home"
+    keys = {b.key for b in at.run().button}
+    assert "home-exam-2025-June-yoga" in keys and "home-lock-2025-June-paper1" in keys
+    assert "home-full-2025-June" not in keys

@@ -2,11 +2,13 @@
 
 A Streamlit app for UGC NET practice (the General Paper, Paper 1, and Paper 2 for Yoga and IKS), built for Python 3.14 and Streamlit Community Cloud.
 
+Four tabs run across the top: **Home** (practise by unit, past papers by year, anything unfinished), **Study** (Study Notes, Knowledge Base, Sanskrit Texts, PYQ Trends, Question of the day, Question Bank), **My Progress** (analytics and mistakes to review) and **Plans**. Every other page opens from inside one of them; policies are in the footer.
+
 | Page | What it does |
 |---|---|
 | **Practice** | Syllabus-mapped questions with the macro unit and micro-topic above each one. On submit: the correct answer, a detailed explanation, a highlighted **Trend Insight** box and links to study sources. Take the same quiz as many times as you like. |
 | **Review Mistakes** | Only the questions whose latest answer was wrong. Each round asks them once; anything missed comes back next round, reshuffled, until a round is **100%** correct. |
-| **Performance Analytics** | Real-time score and accuracy for the current attempt and the whole session; accuracy by syllabus unit and micro-topic, colour-coded (🟢 ≥75%, 🟠 50–74%, 🔴 <50%); and a **Topics to Revise** list of every micro-topic below 75%, each with a *Practise* button. |
+| **My Progress** | Real-time score and accuracy for the current attempt and the whole session; accuracy by syllabus unit and micro-topic, colour-coded (🟢 ≥75%, 🟠 50–74%, 🔴 <50%); and a **Topics to Revise** list of every micro-topic below 75%, each with a *Practise* button. |
 | **Question Bank** | Coverage by unit and exam session, plus the data check. |
 | **Source Library** | Study texts mapped to syllabus units: your PDFs (readable in the app) and recommended public-domain translations still to add. |
 
@@ -158,6 +160,7 @@ pyq/
   tracker.py              attempt log, practice runs, the review loop
   analytics.py            accuracy tables, revision list, frequency counts (pandas)
   library.py              the Source Library catalog
+  papers.py               the Home page's list of exams, and the full Paper 1 + Paper 2 mock
   knowledge.py            the knowledge base: key facts per topic, and how each topic is asked
   texts.py                the Sanskrit texts line by line, the search over them, and the lines asked in papers
   notes.py                the Study Notes: chapter notes in Markdown

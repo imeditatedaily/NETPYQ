@@ -56,7 +56,7 @@ def render() -> None:
     st.caption(f"{day:%A, %d %B %Y} · UGC NET {subject.display} · from the {q.session_label} paper. "
                "A new real question every day.")
 
-    if not st.session_state.get("user"):     # signed in, the toggle is in the sidebar
+    if not st.session_state.get("user"):     # signed in, the toggle is in the top bar
         question_view.language_toggle()
     with st.container(border=True):
         q = question_view.localize(q)

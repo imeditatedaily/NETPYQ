@@ -31,6 +31,8 @@ PALETTE_CSS = """
 </style>
 """
 
+FULL = "full"            # the "subject" of a test that covers Paper 1 and Paper 2 together
+
 SWATCH = {mock.NOT_VISITED: "⬜", mock.NOT_ANSWERED: "🟧", mock.ANSWERED: "🟩", mock.MARKED: "🟪",
           mock.ANSWERED_MARKED: "🟪✓"}
 
@@ -45,9 +47,17 @@ def _choice_key(test: MockTest, qid: str) -> str:
 
 # --- callbacks ---------------------------------------------------------------------------
 
-def _start(subject: str, choices: dict) -> None:
-    ss = st.session_state
-    choice = choices[ss.mock_paper]
+def _name(subject: str) -> str:
+    return "Full test" if subject == FULL else SUBJECTS[subject].display
+
+
+def begin(subject: str, choice: mock.PaperChoice) -> None:
+    """Callback: start this timed test and open it. An unfinished test with answers is never thrown away."""
+    ss, test = st.session_state, _test()
+    state.go("mock")
+    if test is not None and not test.submitted and test.answers and not test.expired(time.time()):
+        state.notice("Submit this unfinished test first, then start the new one.", ":material/timer:")
+        return
     done = [a.run for a in state.log() if a.mode == "mock"]
     ss.mocks_started = max([ss.get("mocks_started", 0), *done]) + 1
     ss.mock = MockTest.start(ss.mocks_started, choice, subject, time.time())
@@ -110,7 +120,7 @@ def _setup() -> None:
         picked = choices[ss.mock_paper]
         st.markdown(f"**{len(picked.question_ids)} questions · {picked.minutes} minutes · "
                     f"{len(picked.question_ids) * mock.MARKS_PER_QUESTION} marks**")
-        st.button("Start the test", type="primary", icon=":material/timer:", on_click=_start, args=(subject, choices))
+        st.button("Start the test", type="primary", icon=":material/timer:", on_click=begin, args=(subject, picked))
     with right.container(border=True):
         st.markdown("**Instructions (NTA pattern)**")
         st.markdown(
@@ -158,7 +168,7 @@ def _palette(test: MockTest) -> None:
 def _in_progress(test: MockTest) -> None:
     bank = state.get_bank()
     head, timer = st.columns([3, 1], vertical_alignment="center")
-    head.subheader(f"{SUBJECTS[test.subject].display} · {test.title}", anchor=False)
+    head.subheader(f"{_name(test.subject)} · {test.title}", anchor=False)
     with timer:
         _timer()
 
@@ -196,7 +206,7 @@ def _result(test: MockTest) -> None:
     bank, library = state.get_bank(), state.get_library()
     r = mock.score(test, bank.by_id)
     st.title("Mock test result", anchor=False)
-    st.caption(f"{SUBJECTS[test.subject].display} · {test.title}")
+    st.caption(f"{_name(test.subject)} · {test.title}")
     c1, c2, c3, c4, c5 = st.columns(5)
     c1.metric("Score", f"{r.marks} / {r.max_marks}")
     c2.metric("Correct", r.correct)
@@ -210,7 +220,7 @@ def _result(test: MockTest) -> None:
     with st.container(horizontal=True):
         st.button("Take another test", type="primary", icon=":material/timer:", on_click=_close)
         st.button("Review mistakes", icon=":material/replay:", on_click=state.go, args=("review",))
-        st.button("Performance analytics", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
+        st.button("My progress", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
 
     rows = []
     for qid in test.question_ids:
@@ -248,11 +258,11 @@ def _history() -> None:
     if not log:
         return
     df = pd.DataFrame([a.to_dict() for a in log])
-    hist = df.groupby("run").agg(Date=("at", "first"), Subject=("subject", "first"), Attempted=("is_correct", "size"),
+    hist = df.groupby("run").agg(Date=("at", "first"), Subject=("subject", lambda s: s.iloc[0] if s.nunique() == 1 else FULL), Attempted=("is_correct", "size"),
                                  Correct=("is_correct", "sum")).reset_index()
     hist["Marks"] = hist["Correct"] * mock.MARKS_PER_QUESTION
     hist["Date"] = hist["Date"].str[:16].str.replace("T", " ")
-    hist["Subject"] = hist["Subject"].map(lambda s: SUBJECTS[s].short if s in SUBJECTS else s)
+    hist["Subject"] = hist["Subject"].map(lambda s: SUBJECTS[s].short if s in SUBJECTS else "Full test")
     st.subheader("Your past mock tests", anchor=False)
     st.dataframe(hist.rename(columns={"run": "Test"}).sort_values("Test", ascending=False), hide_index=True)
 

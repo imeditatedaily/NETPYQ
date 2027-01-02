@@ -1,4 +1,4 @@
-"""Sidebar: filters that scope every page, and the session's attempt log."""
+"""Sidebar: the question filters, shown only on the pages they apply to."""
 
 import streamlit as st
 
@@ -6,6 +6,8 @@ from ..bank import Bank
 from ..filters import ALL, apply, session_choices, topic_choices, type_choices, unit_choices
 from ..syllabus import SUBJECTS
 from . import state
+
+PAGES = ("practice", "bank", "library")      # the pages these filters apply to
 
 
 def _select(label: str, choices: dict[str, str], key: str, **kwargs) -> str:
@@ -16,22 +18,9 @@ def _select(label: str, choices: dict[str, str], key: str, **kwargs) -> str:
     return st.selectbox(label, list(choices), format_func=choices.__getitem__, key=key, **kwargs)
 
 
-def _account() -> None:
-    from . import account
-    ss = st.session_state
-    with st.container(horizontal=True, vertical_alignment="center"):
-        st.markdown(f":material/account_circle: **{ss.get('user', '')}**" + (" · :blue-badge[admin]" if ss.get("is_admin") else ""))
-        if not account.dev_mode():
-            st.button("Log out", icon=":material/logout:", on_click=st.logout, type="tertiary")
-
-
 def render(bank: Bank) -> None:
     questions = bank.questions
     with st.sidebar:
-        _account()
-        st.divider()
-        from .question_view import language_toggle
-        language_toggle()
         st.header("Filters", anchor=False)
         subject = st.segmented_control(
             "Subject", [ALL, *SUBJECTS], key="f_subject", required=True,
@@ -46,17 +35,3 @@ def render(bank: Bank) -> None:
         st.toggle("Shuffle questions", key="shuffle", help="Applies when a new attempt starts.")
         matched = len(apply(questions, state.current_filters()))
         st.caption(f"**{matched}** of {len(questions)} questions match")
-
-        st.divider()
-        st.header("Your progress", anchor=False)
-        log = state.log()
-        correct = sum(a.is_correct for a in log)
-        c1, c2 = st.columns(2)
-        c1.metric("Answers logged", len(log))
-        c2.metric("Accuracy", f"{correct / len(log):.0%}" if log else "—")
-        st.caption(f"{len(state.mistakes(bank))} question(s) waiting in Review Mistakes.")
-
-        with st.popover("Clear my progress", icon=":material/delete:", width="stretch"):
-            st.write("Delete every answer saved to your account? This cannot be undone.")
-            st.button("Yes, clear everything", type="primary", on_click=state.reset_session)
-        st.caption("Every answer is saved to your account, so your progress is here after a refresh or on another device.")

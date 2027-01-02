@@ -119,7 +119,8 @@ def gate() -> str:
             from . import daily_page, legal
             home = st.Page(_login_screen, title="Home", icon=":material/home:", default=True)
             today = st.Page(daily_page.render, title="Question of the day", icon=":material/today:", url_path="daily")
-            st.navigation([home, today, *legal.st_pages()], position="top").run()
+            pricing, *policies = legal.st_pages()
+            st.navigation({"": [home, today, pricing], "Policies": policies}, position="top").run()
             st.stop()
         email = str(st.user.email).strip().lower()
     _start_user_session(email)

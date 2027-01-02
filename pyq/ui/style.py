@@ -10,12 +10,6 @@ CSS = """
   --cream: #f5f0e4; --card: #fbf8f0; --line: #ddd4bf; --ink: #161b15; --muted: #5c6258;
 }
 
-/* A coloured band across the top of every page. */
-.stMainBlockContainer::before {
-  content: ""; display: block; height: .45rem; border-radius: 999px; margin: -0.6rem 0 1.4rem;
-  background: linear-gradient(90deg, var(--g) 0%, var(--g2) 40%, var(--lime) 75%, var(--amber) 100%);
-}
-
 /* Page titles: serif, green, with a lime underline. */
 h1 { color: var(--g) !important; }
 .stMainBlockContainer h1::after {
@@ -155,21 +149,56 @@ h2, h3 { color: var(--g2) !important; }
 /* Home dashboard cards. */
 [class*="st-key-home-card-"] { border-radius: 1.1rem; padding: 1.1rem 1.2rem; background: var(--card); border: 1px solid var(--line);
   box-shadow: 0 6px 18px -12px rgba(29, 68, 51, .3); height: 100%; }
-.st-key-home-card-continue { background: linear-gradient(135deg, var(--g), var(--g2)); border: 0; }
-.st-key-home-card-continue p, .st-key-home-card-continue h3, .st-key-home-card-continue h4 { color: var(--cream) !important; }
-.st-key-home-card-continue button { background: var(--lime) !important; color: var(--ink) !important; border: 0 !important; }
-.st-key-home-card-continue button p { color: var(--ink) !important; }
-[class*="st-key-home-subject-"] { border-radius: 1rem; padding: 1rem 1.1rem; border: 2px solid var(--line); background: #fff; }
-[class*="st-key-home-subject-"][class*="-open"] { border-color: var(--g2); background: linear-gradient(135deg, #f1f7dd, #fff); }
+[class*="st-key-home-card-"] h4 { color: var(--g) !important; padding: 0; }
+.st-key-home-card-continue, .st-key-home-card-review { background: linear-gradient(135deg, #f1f7dd, #fff); border-color: var(--g2); height: auto; }
+.st-key-home-card-units-bar { height: auto; }
+.st-key-home-hero { background: linear-gradient(135deg, var(--g), var(--g2)); border-radius: 1.1rem; padding: 1.6rem 1.8rem; gap: .4rem; }
+.st-key-home-hero h1, .st-key-home-hero p { color: var(--cream) !important; }
+.st-key-home-hero h1 { font-size: clamp(1.7rem, 4vw, 2.5rem) !important; padding-top: 0; }
+.hero-stats { display: flex; flex-wrap: wrap; gap: .6rem 2rem; color: var(--cream); margin-top: .4rem; }
+.hero-stats b { display: block; font-size: 1.6rem; line-height: 1.2; color: var(--lime); }
+.hero-stats span { font-size: .88rem; }
+
+/* The unit list: wide, left-aligned rows. */
+.st-key-unit-list button { justify-content: flex-start; text-align: left; min-height: 3.6rem; padding: .6rem 1rem; }
+.st-key-unit-list button > div { justify-content: flex-start; text-align: left; }
+.st-key-unit-list button p { text-align: left; white-space: normal; }
+
+/* The top bar: four tabs, language and account. */
+.stMainBlockContainer { padding-top: 3.2rem; }
+.st-key-topbar { border-bottom: 1px solid var(--line); padding-bottom: .5rem; }
+[class*="st-key-tab-"] a { border-radius: 999px; padding: .4rem .95rem; background: transparent; }
+[class*="st-key-tab-"] a > :has([data-testid="stIconMaterial"]) { display: none; }
+[class*="st-key-tab-"] a p { font-weight: 600; color: var(--g); white-space: nowrap; }
+[class*="st-key-tab-"][class*="-on"] a { background: var(--g); }
+[class*="st-key-tab-"][class*="-on"] a p { color: var(--lime); }
+@media (max-width: 640px) {
+  .st-key-topbar-tabs { gap: .15rem; }
+  [class*="st-key-tab-"] a { padding: .4rem .7rem; }
+  .stMainBlockContainer h1 { font-size: 1.9rem; }
+  .st-key-site-footer { row-gap: 0; }
+}
+.st-key-site-footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: .6rem; }
+.st-key-site-footer button p { font-size: .82rem; color: var(--muted); }
 </style>
 """
 
-FOCUS = """
+NO_SIDEBAR = """
 <style>
 [data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"], [data-testid="stExpandSidebarButton"] { display: none !important; }
+</style>
+"""
+
+FOCUS = NO_SIDEBAR + """
+<style>
 .stMainBlockContainer { max-width: 860px; margin: 0 auto; }
 </style>
 """
+
+
+def hide_sidebar() -> None:
+    """For pages without filters: Streamlit leaves an empty sidebar behind after a page that had one."""
+    st.html(NO_SIDEBAR)
 
 
 def focus_mode() -> None:

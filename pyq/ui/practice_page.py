@@ -30,7 +30,7 @@ def _finished(run, score, bank) -> None:
                       on_click=state.restart_same_quiz, args=(bank,))
             st.button(f"Review mistakes ({n_mistakes})", icon=":material/replay:", disabled=not n_mistakes,
                       on_click=state.go, args=("review",))
-            st.button("Performance analytics", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
+            st.button("My progress", icon=":material/monitoring:", on_click=state.go, args=("analytics",))
 
 
 def render() -> None:
