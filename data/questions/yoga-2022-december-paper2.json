@@ -319,7 +319,7 @@
    "Shraddha",
    "Vairagya",
    "Samadhi",
-   "Smmriti"
+   "Smriti"
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2) Vairāgya.** YS 1.20 gives the five means for upāya-pratyaya samādhi: śraddhā, vīrya, smṛti, samādhi, prajñā."
@@ -1945,10 +1945,10 @@
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Schools of yoga and their texts",
   "question_type": "match",
-  "question_text": "Match List I with List II [A JNididhyasan TL Matha [ Bo |AtmaNivedan | [Hathasiddhi | C. [Alpadwar [ Tl. inana Sadhana",
+  "question_text": "Match List I with List II",
   "options": [
    "A-III, B-IV, C-I, D-II",
-   "A-I, B-II, C-II, D-IV",
+   "A-I, B-II, C-III, D-IV",
    "A-II, B-I, C-III, D-IV",
    "A-IV, B-III, C-II, D-I"
   ],
@@ -2037,12 +2037,12 @@
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Yama and niyama and their siddhis",
   "question_type": "match",
-  "question_text": "Match List I with List I LIST hittaka Antarmukhi Bhav [| B. |Chittaka NischaliBhav [I [Dhyana c \"T am Chinmatra Swaroopha” this thought r",
+  "question_text": "Match List I with List II",
   "options": [
    "A-I, B-II, C-IV, D-III",
    "A-II, B-III, C-IV, D-I",
    "A-I, B-IV, C-II, D-III",
-   "A-IIl, B-IV, C-I, D-II"
+   "A-III, B-IV, C-I, D-II"
   ],
   "correct_answer": 3,
   "detailed_explanation": "**Answer: (3) A-I, B-IV, C-II, D-III** (no official key). Turning the mind inward is pratyāhāra; holding it still is dhāraṇā; the steady thought 'I am pure consciousness' is dhyāna; constant devotion to the supreme principle is the niyama of Īśvara-praṇidhāna.",
@@ -2083,12 +2083,12 @@
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Yoga Sutra: structure and key sutras",
   "question_type": "match",
-  "question_text": "Match List I with List IL LisT Il T. [Raivalya Pada shanpratiyogi Parinamaprant nigrahyahkramah| II |Vibhutipada <urmanadyam Sthairyam Til, [Sadhanpada 'itarthampratinasht amapyanastam tadanya x a ate cece IV. |Samadhipada",
+  "question_text": "Match List I with List II",
   "options": [
    "A-IV, B-I, C-II, D-III",
    "A-I, B-II, C-III, D-IV",
    "A-II, B-III, C-IV, D-I",
-   "A-III, B-IV, C-L., D-II"
+   "A-III, B-IV, C-I, D-II"
   ],
   "correct_answer": 1,
   "detailed_explanation": "**Answer: (1) A-IV, B-I, C-II, D-III.** *ṛtambharā tatra prajñā* 1.48; *kṣaṇa-pratiyogī pariṇāmāparānta-nirgrāhyaḥ kramaḥ* 4.33; *kūrma-nāḍyāṃ sthairyam* 3.31; *kṛtārthaṃ prati naṣṭam apy anaṣṭaṃ tad anya-sādhāraṇatvāt* 2.22.",
@@ -2313,10 +2313,10 @@
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Kumbhaka types across Hatha texts",
   "question_type": "match",
-  "question_text": "Match List I with List II LISTI LIST Pranayama Effects 'A. [Surya Bhedana [1 Pitta hara",
+  "question_text": "Match List I with List II",
   "options": [
    "A-III, B-II, C-IV, D-I",
-   "A-IV, B-II, C-II, D-I",
+   "A-IV, B-II, C-III, D-I",
    "A-I, B-III, C-II, D-IV",
    "A-IV, B-III, C-I, D-II"
   ],
@@ -2324,7 +2324,7 @@
   "detailed_explanation": "**Answer: (4) A-IV, B-III, C-I, D-II.** Sūryabhedana removes vāta, ujjāyī kapha, śītalī pitta, and bhastrikā all three doṣas.",
   "lists": {
    "list_i": {
-    "title": "List I",
+    "title": "List I (Pranayama)",
     "items": [
      "Surya Bhedana",
      "Ujjayee",
@@ -2333,7 +2333,7 @@
     ]
    },
    "list_ii": {
-    "title": "List II",
+    "title": "List II (Effects)",
     "items": [
      "Pitta hara",
      "Tridosha hara",
@@ -2407,7 +2407,7 @@
   "question_type": "sequence",
   "question_text": "Arya eight fold paths of Buddhist proper sequence of Philosophy is:-",
   "options": [
-   "A;D,B, ELC",
+   "A, D, B, E, C",
    "C, B, A, E, D",
    "B, C, D, A, E",
    "D, B, C, E, A"

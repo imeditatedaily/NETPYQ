@@ -749,7 +749,7 @@
    "A-III, B-IV, C-II, D-I",
    "A-III, B-I, C-IV, D-II",
    "A-IV, B-I, C-II, D-III",
-   "A-IV, B-I, C-IIL, D-II"
+   "A-IV, B-I, C-III, D-II"
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2) A-III, B-I, C-IV, D-II.** Kolb: converger — abstract conceptualisation + active experimentation; diverger — concrete experience + reflective observation; assimilator — abstract conceptualisation + reflective observation; accommodator — concrete experience + active experimentation.",
@@ -793,7 +793,7 @@
   "question_text": "Match List I with List II",
   "options": [
    "A-III, B-IV, C-II, D-I",
-   "A-II, B-IV, C-IIl, D-I",
+   "A-II, B-IV, C-III, D-I",
    "A-III, B-II, C-IV, D-I",
    "A-III, B-I, C-II, D-IV"
   ],
