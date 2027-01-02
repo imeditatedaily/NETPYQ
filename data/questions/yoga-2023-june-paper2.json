@@ -8,9 +8,9 @@
   "question_no": 1,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "mcq",
@@ -22,7 +22,8 @@
    "Trataka"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Trāṭaka.** HP 2.32: trāṭaka should be kept carefully secret, like a box of gold (*yatnatas trāṭakaṃ gopyaṃ yathā hāṭaka-peṭakam*)."
+  "detailed_explanation": "**Answer: (4) Trāṭaka.** HP 2.32: trāṭaka should be kept carefully secret, like a box of gold (*yatnatas trāṭakaṃ gopyaṃ yathā hāṭaka-peṭakam*).",
+  "nta_question_id": "100034"
  },
  {
   "id": "YOGA-2023JUN-P2-Q02",
@@ -33,9 +34,9 @@
   "question_no": 2,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
   "micro_topic": "Mudras and bandhas: practice and benefits",
   "question_type": "match",
@@ -68,7 +69,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100077"
  },
  {
   "id": "YOGA-2023JUN-P2-Q03",
@@ -79,9 +81,9 @@
   "question_no": 3,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Yoga Vasishtha",
   "question_type": "sequence",
@@ -101,7 +103,8 @@
    "Sattavapatti",
    "Tanumansa"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100083"
  },
  {
   "id": "YOGA-2023JUN-P2-Q04",
@@ -112,9 +115,9 @@
   "question_no": 4,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Yoga in epics and smritis",
   "question_type": "statements",
@@ -134,7 +137,8 @@
    "Snatak Dharma Prakaran",
    "Grahshanti Prakaran"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100041"
  },
  {
   "id": "YOGA-2023JUN-P2-Q05",
@@ -145,9 +149,9 @@
   "question_no": 5,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Yoga therapy: respiratory disorders",
   "question_type": "mcq",
@@ -159,7 +163,8 @@
    "Asana"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Dhauti** — vamana/vastra dhauti clears mucus from the upper digestive tract, which helps allergic rhinitis."
+  "detailed_explanation": "**Answer: (1) Dhauti** — vamana/vastra dhauti clears mucus from the upper digestive tract, which helps allergic rhinitis.",
+  "nta_question_id": "100033"
  },
  {
   "id": "YOGA-2023JUN-P2-Q06",
@@ -170,9 +175,9 @@
   "question_no": 6,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Chitta-bhumis and chitta-vrittis",
   "question_type": "mcq",
@@ -184,7 +189,8 @@
    "Vikshipta"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Kṣipta** — the restless mind running after sense objects in all directions."
+  "detailed_explanation": "**Answer: (2) Kṣipta** — the restless mind running after sense objects in all directions.",
+  "nta_question_id": "100029"
  },
  {
   "id": "YOGA-2023JUN-P2-Q07",
@@ -195,9 +201,9 @@
   "question_no": 7,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "mcq",
@@ -209,7 +215,8 @@
    "Soul (Atma)"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Soul (Ātmā).** Gītā 3.42: the senses are higher than the body, the mind higher than the senses, the intellect higher than the mind, and higher than the intellect is He."
+  "detailed_explanation": "**Answer: (4) Soul (Ātmā).** Gītā 3.42: the senses are higher than the body, the mind higher than the senses, the intellect higher than the mind, and higher than the intellect is He.",
+  "nta_question_id": "100007"
  },
  {
   "id": "YOGA-2023JUN-P2-Q08",
@@ -220,9 +227,9 @@
   "question_no": 8,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Yoga Vasishtha",
   "question_type": "mcq",
@@ -234,7 +241,8 @@
    "Amanya (Non acceptable)"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2)** (no official key). Yoga Vāsiṣṭha says tattva-jñāna, mano-nāśa and vāsanā-kṣaya must be practised together; each alone is very hard to achieve."
+  "detailed_explanation": "**Answer: (2)**. Yoga Vāsiṣṭha says tattva-jñāna, mano-nāśa and vāsanā-kṣaya must be practised together; each alone is very hard to achieve.",
+  "nta_question_id": "100008"
  },
  {
   "id": "YOGA-2023JUN-P2-Q09",
@@ -245,9 +253,9 @@
   "question_no": 9,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "mcq",
@@ -259,7 +267,8 @@
    "Tandradinam"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2).** HP 2.21: one with excess fat or phlegm (*medaḥ-śleṣmādhikaḥ*) should first practise the six karmas."
+  "detailed_explanation": "**Answer: (2).** HP 2.21: one with excess fat or phlegm (*medaḥ-śleṣmādhikaḥ*) should first practise the six karmas.",
+  "nta_question_id": "100021"
  },
  {
   "id": "YOGA-2023JUN-P2-Q10",
@@ -270,9 +279,9 @@
   "question_no": 10,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Parinamas and vibhutis (Vibhuti Pada)",
   "question_type": "mcq",
@@ -284,7 +293,8 @@
    "Moordha sthan"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Udāna.** YS 3.39: by mastery of udāna one does not touch water, mud or thorns, and rises (*utkrānti*)."
+  "detailed_explanation": "**Answer: (3) Udāna.** YS 3.39: by mastery of udāna one does not touch water, mud or thorns, and rises (*utkrānti*).",
+  "nta_question_id": "100014"
  },
  {
   "id": "YOGA-2023JUN-P2-Q11",
@@ -295,9 +305,9 @@
   "question_no": 11,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Kaivalya Pada: dharmamegha and kaivalya",
   "question_type": "statements",
@@ -317,7 +327,8 @@
    "Aushadhija (printed 'Ashtadhyaya')",
    "Vaarija"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100050"
  },
  {
   "id": "YOGA-2023JUN-P2-Q12",
@@ -328,9 +339,9 @@
   "question_no": 12,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Parinamas and vibhutis (Vibhuti Pada)",
   "question_type": "statements",
@@ -350,7 +361,8 @@
    "Vedan",
    "Aparantjnanam"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100049"
  },
  {
   "id": "YOGA-2023JUN-P2-Q13",
@@ -361,9 +373,9 @@
   "question_no": 13,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Parinamas and vibhutis (Vibhuti Pada)",
   "question_type": "mcq",
@@ -375,7 +387,8 @@
    "Sadhan Panchak"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Bahiraṅga yoga.** Samādhi is antaraṅga (3.7), part of saṃyama (3.4) and of the five means of 1.20; the first five limbs are the outer (bahiraṅga) ones."
+  "detailed_explanation": "**Answer: (3) Bahiraṅga yoga.** Samādhi is antaraṅga (3.7), part of saṃyama (3.4) and of the five means of 1.20; the first five limbs are the outer (bahiraṅga) ones.",
+  "nta_question_id": "100013"
  },
  {
   "id": "YOGA-2023JUN-P2-Q14",
@@ -386,9 +399,9 @@
   "question_no": 14,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Yoga Sutra: structure and key sutras",
   "question_type": "statements",
@@ -408,7 +421,8 @@
    "Compassion coupled with devoted action to relieve pain and suffering",
    "Feeling of disdain or contempt for the person who has fallen into vice."
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100058"
  },
  {
   "id": "YOGA-2023JUN-P2-Q15",
@@ -419,9 +433,9 @@
   "question_no": 15,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Shad-darshanas: Samkhya, Yoga and Vedanta",
   "question_type": "mcq",
@@ -433,7 +447,8 @@
    "18"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) 9.** Sāṃkhya Kārikā 9 gives five reasons for satkāryavāda: *asad-akaraṇād upādāna-grahaṇāt sarva-sambhavābhāvāt, śaktasya śakya-karaṇāt kāraṇa-bhāvāc ca sat-kāryam*."
+  "detailed_explanation": "**Answer: (2) 9.** Sāṃkhya Kārikā 9 gives five reasons for satkāryavāda: *asad-akaraṇād upādāna-grahaṇāt sarva-sambhavābhāvāt, śaktasya śakya-karaṇāt kāraṇa-bhāvāc ca sat-kāryam*.",
+  "nta_question_id": "100004"
  },
  {
   "id": "YOGA-2023JUN-P2-Q16",
@@ -444,9 +459,9 @@
   "question_no": 16,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Contemporary yogic practices",
   "question_type": "match",
@@ -479,7 +494,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100074"
  },
  {
   "id": "YOGA-2023JUN-P2-Q17",
@@ -490,9 +506,9 @@
   "question_no": 17,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Pranayama in Hatha Pradipika",
   "question_type": "statements",
@@ -512,7 +528,8 @@
    "Hunger and thirst (Bhukh-Pyas)",
    "Lethargy (Tandra)"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100052"
  },
  {
   "id": "YOGA-2023JUN-P2-Q18",
@@ -523,9 +540,9 @@
   "question_no": 18,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Yogakundali Upanishad",
   "question_type": "mcq",
@@ -537,7 +554,8 @@
    "Shitali"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Chandrabhedi.** Yogakuṇḍalī's four sahita kumbhakas are sūrya, ujjāyī, śītalī and bhastrikā."
+  "detailed_explanation": "**Answer: (3) Chandrabhedi.** Yogakuṇḍalī's four sahita kumbhakas are sūrya, ujjāyī, śītalī and bhastrikā.",
+  "nta_question_id": "100012"
  },
  {
   "id": "YOGA-2023JUN-P2-Q19",
@@ -548,9 +566,9 @@
   "question_no": 19,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Kaivalya Pada: dharmamegha and kaivalya",
   "question_type": "mcq",
@@ -562,7 +580,8 @@
    "Lust"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Saṃskāras.** YS 4.28: *hānam eṣāṃ kleśavad uktam* — the removal of these (residual saṃskāras) is as described for the kleśas."
+  "detailed_explanation": "**Answer: (1) Saṃskāras.** YS 4.28: *hānam eṣāṃ kleśavad uktam* — the removal of these (residual saṃskāras) is as described for the kleśas.",
+  "nta_question_id": "100016"
  },
  {
   "id": "YOGA-2023JUN-P2-Q20",
@@ -573,9 +592,9 @@
   "question_no": 20,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Yoga Vasishtha",
   "question_type": "mcq",
@@ -587,7 +606,8 @@
    "Wrong digestion and irregular breathing"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2)** (no official key). Yoga Vāsiṣṭha links disturbed prāṇa to faulty digestion — kujīrṇatva, atijīrṇatva and ajīrṇatva (indigestion) with poor breathing."
+  "detailed_explanation": "**Answer: (2)**. Yoga Vāsiṣṭha links disturbed prāṇa to faulty digestion — kujīrṇatva, atijīrṇatva and ajīrṇatva (indigestion) with poor breathing.",
+  "nta_question_id": "100026"
  },
  {
   "id": "YOGA-2023JUN-P2-Q21",
@@ -598,9 +618,9 @@
   "question_no": 21,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Yogatattva Upanishad",
   "question_type": "sequence",
@@ -619,7 +639,8 @@
    "Aarambh",
    "Ghat"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100080"
  },
  {
   "id": "YOGA-2023JUN-P2-Q22",
@@ -630,9 +651,9 @@
   "question_no": 22,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 7: Yoga and Health",
   "micro_topic": "Pancha prana and upapranas",
   "question_type": "mcq",
@@ -644,7 +665,8 @@
    "Control the movements of eyelids to prevent the eyes from foreign matter."
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1).** Kṛkala (kṛkara) causes sneezing and coughing, stopping substances from going up the nose and down the throat. (2) is devadatta, (3) dhanañjaya, (4) kūrma."
+  "detailed_explanation": "**Answer: (1).** Kṛkala (kṛkara) causes sneezing and coughing, stopping substances from going up the nose and down the throat. (2) is devadatta, (3) dhanañjaya, (4) kūrma.",
+  "nta_question_id": "100028"
  },
  {
   "id": "YOGA-2023JUN-P2-Q23",
@@ -655,9 +677,9 @@
   "question_no": 23,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Chitta-bhumis and chitta-vrittis",
   "question_type": "mcq",
@@ -669,7 +691,8 @@
    "Optional (Vikalpa)"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Vikalpa.** YS 1.9: *śabda-jñānānupātī vastu-śūnyo vikalpaḥ* — knowledge from words with no real object."
+  "detailed_explanation": "**Answer: (4) Vikalpa.** YS 1.9: *śabda-jñānānupātī vastu-śūnyo vikalpaḥ* — knowledge from words with no real object.",
+  "nta_question_id": "100017"
  },
  {
   "id": "YOGA-2023JUN-P2-Q24",
@@ -680,9 +703,9 @@
   "question_no": 24,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Human biology: skeletal system",
   "question_type": "mcq",
@@ -694,7 +717,8 @@
    "Elbow Joint"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Elbow joint.** The proximal radio-ulnar joint at the elbow is a pivot joint (as is the atlanto-axial joint); the shoulder and hip are ball-and-socket, the wrist condyloid."
+  "detailed_explanation": "**Answer: (4) Elbow joint.** The proximal radio-ulnar joint at the elbow is a pivot joint (as is the atlanto-axial joint); the shoulder and hip are ball-and-socket, the wrist condyloid.",
+  "nta_question_id": "100025"
  },
  {
   "id": "YOGA-2023JUN-P2-Q25",
@@ -705,9 +729,9 @@
   "question_no": 25,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Taittiriya Upanishad",
   "question_type": "sequence",
@@ -727,7 +751,8 @@
    "Agni",
    "Dama"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100079"
  },
  {
   "id": "YOGA-2023JUN-P2-Q26",
@@ -738,9 +763,9 @@
   "question_no": 26,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Shvetashvatara Upanishad",
   "question_type": "assertion_reason",
@@ -755,7 +780,8 @@
   "detailed_explanation": "**Answer: (1).** Śvetāśvatara 2.12: for one who has gained a body made of the fire of yoga there is no disease, old age or death.",
   "assertion": "That sadhak remains immune from ailments, aging and untimely demise.",
   "reason": "The Sadhak attains a body having with the fires of Yoga (Yoga agni).",
-  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "nta_question_id": "100090"
  },
  {
   "id": "YOGA-2023JUN-P2-Q27",
@@ -766,9 +792,9 @@
   "question_no": 27,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Hatha Ratnavali",
   "question_type": "mcq",
@@ -780,7 +806,8 @@
    "Adhara Shodhana"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Cakrī karma** (Haṭharatnāvalī): insert the finger into the anus and rotate it until the sphincter relaxes."
+  "detailed_explanation": "**Answer: (3) Cakrī karma** (Haṭharatnāvalī): insert the finger into the anus and rotate it until the sphincter relaxes.",
+  "nta_question_id": "100039"
  },
  {
   "id": "YOGA-2023JUN-P2-Q28",
@@ -791,9 +818,9 @@
   "question_no": 28,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Trishikhibrahmana Upanishad",
   "question_type": "mcq",
@@ -805,7 +832,8 @@
    "to place prana tattva in Nashikagra"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1)** (no official key). In Triśikhibrāhmaṇa, jñāna yoga is described as holding the prāṇa in the crown of the head (mūrdhā)."
+  "detailed_explanation": "**Answer: (1)**. In Triśikhibrāhmaṇa, jñāna yoga is described as holding the prāṇa in the crown of the head (mūrdhā).",
+  "nta_question_id": "100010"
  },
  {
   "id": "YOGA-2023JUN-P2-Q29",
@@ -816,9 +844,9 @@
   "question_no": 29,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Yogatattva Upanishad",
   "question_type": "mcq",
@@ -830,7 +858,8 @@
    "Swalpnidra"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Swalpa nidrā.** Signs of progress in Yogatattva include little sleep, little excreta and freedom from greed; greed of the tongue is an obstacle."
+  "detailed_explanation": "**Answer: (4) Swalpa nidrā.** Signs of progress in Yogatattva include little sleep, little excreta and freedom from greed; greed of the tongue is an obstacle.",
+  "nta_question_id": "100011"
  },
  {
   "id": "YOGA-2023JUN-P2-Q30",
@@ -841,9 +870,9 @@
   "question_no": 30,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Chandogya Upanishad",
   "question_type": "statements",
@@ -863,7 +892,8 @@
    "Vyan is mind.",
    "It is Vyan that is called vani."
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100045"
  },
  {
   "id": "YOGA-2023JUN-P2-Q31",
@@ -874,9 +904,9 @@
   "question_no": 31,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Yama and niyama and their siddhis",
   "question_type": "sequence",
@@ -896,7 +926,8 @@
    "Kriyaphalashryatwam.",
    "Vairtyagah"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100081"
  },
  {
   "id": "YOGA-2023JUN-P2-Q32",
@@ -907,9 +938,9 @@
   "question_no": 32,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Hatha Ratnavali",
   "question_type": "mcq",
@@ -921,7 +952,8 @@
    "Urdhva and Adho Nauli"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Bhari and Eknatar [antarā] Nauli** (no official key). Haṭharatnāvalī 1.33: *bhāri syād bāhya-rūpeṇa … antas tu sā* — Śrīnivāsa names **two kinds of nauli**, **bhāri** (external, the usual nauli of the Gauḍa tradition, 1.34) and **antarā** (internal, 1.36, rotating the belly by the left and right sides). The option's \"Eknatar\" is a garbled \"antarā\". The left–middle–right (vāma, madhya, dakṣiṇa) nauli is the modern way of teaching it, not the Haṭharatnāvalī's division."
+  "detailed_explanation": "**Answer: (3) Bhari and Eknatar [antarā] Nauli**. Haṭharatnāvalī 1.33: *bhāri syād bāhya-rūpeṇa … antas tu sā* — Śrīnivāsa names **two kinds of nauli**, **bhāri** (external, the usual nauli of the Gauḍa tradition, 1.34) and **antarā** (internal, 1.36, rotating the belly by the left and right sides). The option's \"Eknatar\" is a garbled \"antarā\". The left–middle–right (vāma, madhya, dakṣiṇa) nauli is the modern way of teaching it, not the Haṭharatnāvalī's division.",
+  "nta_question_id": "100037"
  },
  {
   "id": "YOGA-2023JUN-P2-Q33",
@@ -932,9 +964,9 @@
   "question_no": 33,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Diet in Hatha texts (pathya, apathya, mitahara)",
   "question_type": "statements",
@@ -954,7 +986,8 @@
    "Sumadhuram",
    "Pushtam"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100082"
  },
  {
   "id": "YOGA-2023JUN-P2-Q34",
@@ -965,9 +998,9 @@
   "question_no": 34,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "statements",
@@ -987,7 +1020,8 @@
    "Comfort arising out of lethargy",
    "Atma buddhi prasadjam"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100046"
  },
  {
   "id": "YOGA-2023JUN-P2-Q35",
@@ -998,9 +1032,9 @@
   "question_no": 35,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Nath tradition and Gorakshanath",
   "question_type": "mcq",
@@ -1012,7 +1046,8 @@
    "Swatmaram yogi"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Guru Gorakṣanātha.**"
+  "detailed_explanation": "**Answer: (3) Guru Gorakṣanātha.**",
+  "nta_question_id": "100018"
  },
  {
   "id": "YOGA-2023JUN-P2-Q36",
@@ -1023,9 +1058,9 @@
   "question_no": 36,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Psychology: personality theories",
   "question_type": "statements",
@@ -1045,7 +1080,8 @@
    "Samvedana and Sahaj bodha",
    "Ahamkar aur Idma (Ego and Id)"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100055"
  },
  {
   "id": "YOGA-2023JUN-P2-Q37",
@@ -1056,9 +1092,9 @@
   "question_no": 37,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "match",
@@ -1091,7 +1127,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100069"
  },
  {
   "id": "YOGA-2023JUN-P2-Q38",
@@ -1102,9 +1139,9 @@
   "question_no": 38,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Heya, hetu, hana, hanopaya (YS 2.16–2.26)",
   "question_type": "statements",
@@ -1124,7 +1161,8 @@
    "Shuddha",
    "Avishesha"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100042"
  },
  {
   "id": "YOGA-2023JUN-P2-Q39",
@@ -1135,9 +1173,9 @@
   "question_no": 39,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Trishikhibrahmana Upanishad",
   "question_type": "mcq",
@@ -1149,7 +1187,8 @@
    "Pranayama"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Dhāraṇā.** Triśikhibrāhmaṇa defines dhāraṇā as the steadiness of the mind (*cittasya niścalībhāvaḥ*)."
+  "detailed_explanation": "**Answer: (2) Dhāraṇā.** Triśikhibrāhmaṇa defines dhāraṇā as the steadiness of the mind (*cittasya niścalībhāvaḥ*).",
+  "nta_question_id": "100030"
  },
  {
   "id": "YOGA-2023JUN-P2-Q40",
@@ -1160,9 +1199,9 @@
   "question_no": 40,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Human biology: digestive system",
   "question_type": "sequence",
@@ -1182,7 +1221,8 @@
    "Defecation",
    "Absorption"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100085"
  },
  {
   "id": "YOGA-2023JUN-P2-Q41",
@@ -1193,9 +1233,9 @@
   "question_no": 41,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Human biology: skeletal system",
   "question_type": "mcq",
@@ -1207,7 +1247,8 @@
    "Rotation"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Flexion** — bending the hip and knee towards the chest."
+  "detailed_explanation": "**Answer: (1) Flexion** — bending the hip and knee towards the chest.",
+  "nta_question_id": "100024"
  },
  {
   "id": "YOGA-2023JUN-P2-Q42",
@@ -1218,9 +1259,9 @@
   "question_no": 42,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Nutrition: nutrients and their functions",
   "question_type": "statements",
@@ -1232,7 +1273,7 @@
    "D and E only"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) A and E only** (no official key). Copper enzymes make melanin (skin and hair colour) and take part in oxidation reactions, including of fatty acids and vitamin C.",
+  "detailed_explanation": "**Answer: (2) A and E only**. Copper enzymes make melanin (skin and hair colour) and take part in oxidation reactions, including of fatty acids and vitamin C.",
   "items": [
    "Provide natural colour of skin and hair",
    "Help in growing long hair and new hair",
@@ -1240,7 +1281,8 @@
    "Oxygenation of blood cells and tissues",
    "Oxygenation of Fatty Acid and Vitamin C"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100054"
  },
  {
   "id": "YOGA-2023JUN-P2-Q43",
@@ -1251,9 +1293,9 @@
   "question_no": 43,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Methods of teaching yoga",
   "question_type": "statements",
@@ -1273,7 +1315,8 @@
    "Facilites",
    "Physical appearence of Teacher."
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100063"
  },
  {
   "id": "YOGA-2023JUN-P2-Q44",
@@ -1284,9 +1327,9 @@
   "question_no": 44,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Yoga Sutra: structure and key sutras",
   "question_type": "match",
@@ -1319,7 +1362,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100070"
  },
  {
   "id": "YOGA-2023JUN-P2-Q45",
@@ -1330,9 +1374,9 @@
   "question_no": 45,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "mcq",
@@ -1344,7 +1388,14 @@
    "25-30 Hands"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) 19–25 hands** (no official key). Gheraṇḍa Saṃhitā 1.40 gives the cloth for vāso-dhauti in these very numbers: *ekonaviṃśatiḥ hastaḥ pañcaviṃśati vai tathā | caturaṅgula-vistāraṃ sūkṣma-vastraṃ śanair graset* — a fine cloth **four fingers wide** and **19 to 25 hastas** long, swallowed slowly and drawn out again. The Haṭha Pradīpikā's cloth is shorter, **15 hastas** (2.24), which is where the 15–20 option comes from."
+  "accepted_answers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "detailed_explanation": "**Answer: (3) 19–25 hands**\n\n**NTA dropped this question**, so every option scores, as it did in the exam.\n\nGheraṇḍa Saṃhitā 1.40 gives the cloth for vāso-dhauti in these very numbers: *ekonaviṃśatiḥ hastaḥ pañcaviṃśati vai tathā | caturaṅgula-vistāraṃ sūkṣma-vastraṃ śanair graset* — a fine cloth **four fingers wide** and **19 to 25 hastas** long, swallowed slowly and drawn out again. The Haṭha Pradīpikā's cloth is shorter, **15 hastas** (2.24), which is where the 15–20 option comes from.",
+  "nta_question_id": "100031"
  },
  {
   "id": "YOGA-2023JUN-P2-Q46",
@@ -1355,9 +1406,9 @@
   "question_no": 46,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Vasishtha Samhita",
   "question_type": "match",
@@ -1390,7 +1441,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100072"
  },
  {
   "id": "YOGA-2023JUN-P2-Q47",
@@ -1401,9 +1453,9 @@
   "question_no": 47,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shiva Samhita",
   "question_type": "statements",
@@ -1423,7 +1475,8 @@
    "Samarpan Yoga",
    "Laya Yoga"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100051"
  },
  {
   "id": "YOGA-2023JUN-P2-Q48",
@@ -1434,9 +1487,9 @@
   "question_no": 48,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Pranayama in Hatha Pradipika",
   "question_type": "mcq",
@@ -1448,7 +1501,8 @@
    "Seetkari"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Śītalī** — inhaling through the tongue rolled into a tube."
+  "detailed_explanation": "**Answer: (3) Śītalī** — inhaling through the tongue rolled into a tube.",
+  "nta_question_id": "100035"
  },
  {
   "id": "YOGA-2023JUN-P2-Q49",
@@ -1459,9 +1513,9 @@
   "question_no": 49,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Samadhi: types and prajna",
   "question_type": "statements",
@@ -1481,7 +1535,8 @@
    "Karma Samskara",
    "Abhyasa"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100056"
  },
  {
   "id": "YOGA-2023JUN-P2-Q50",
@@ -1492,9 +1547,9 @@
   "question_no": 50,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "mcq",
@@ -1506,7 +1561,8 @@
    "Moolasodhana"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Hṛd-dhauti.** Vastra (vāsa) dhauti, a hṛd-dhauti in Gheraṇḍa, cures gulma, spleen disorders, fever and skin disease (HP 2.25; GS 1.40)."
+  "detailed_explanation": "**Answer: (3) Hṛd-dhauti.** Vastra (vāsa) dhauti, a hṛd-dhauti in Gheraṇḍa, cures gulma, spleen disorders, fever and skin disease (HP 2.25; GS 1.40).",
+  "nta_question_id": "100032"
  },
  {
   "id": "YOGA-2023JUN-P2-Q51",
@@ -1517,9 +1573,9 @@
   "question_no": 51,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Shad-darshanas: Samkhya, Yoga and Vedanta",
   "question_type": "sequence",
@@ -1539,7 +1595,8 @@
    "Potential of viscous attraction",
    "Heat, light and radiation"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100084"
  },
  {
   "id": "YOGA-2023JUN-P2-Q52",
@@ -1550,9 +1607,9 @@
   "question_no": 52,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "mcq",
@@ -1564,7 +1621,8 @@
    "Jnana Karma Sanyas Yoga"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Jñāna-karma-saṃnyāsa yoga.**"
+  "detailed_explanation": "**Answer: (4) Jñāna-karma-saṃnyāsa yoga.**",
+  "nta_question_id": "100001"
  },
  {
   "id": "YOGA-2023JUN-P2-Q53",
@@ -1575,9 +1633,9 @@
   "question_no": 53,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Shvetashvatara Upanishad",
   "question_type": "statements",
@@ -1597,7 +1655,8 @@
    "Pradhankshetrajnapatih",
    "Guni"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100048"
  },
  {
   "id": "YOGA-2023JUN-P2-Q54",
@@ -1608,9 +1667,9 @@
   "question_no": 54,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Shad-darshanas: Samkhya, Yoga and Vedanta",
   "question_type": "mcq",
@@ -1622,7 +1681,8 @@
    "Mimansa"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Mīmāṃsā** — apūrva is the unseen potency produced by a Vedic rite that later yields its fruit."
+  "detailed_explanation": "**Answer: (4) Mīmāṃsā** — apūrva is the unseen potency produced by a Vedic rite that later yields its fruit.",
+  "nta_question_id": "100002"
  },
  {
   "id": "YOGA-2023JUN-P2-Q55",
@@ -1633,9 +1693,9 @@
   "question_no": 55,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Kaivalya Pada: dharmamegha and kaivalya",
   "question_type": "mcq",
@@ -1647,7 +1707,8 @@
    "Sufferings"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3)**, given as 'Lust' in English and वासना in Hindi. YS 4.11: vāsanās are held together by cause, fruit, substratum and support, and vanish when these vanish."
+  "detailed_explanation": "**Answer: (3)**, given as 'Lust' in English and वासना in Hindi. YS 4.11: vāsanās are held together by cause, fruit, substratum and support, and vanish when these vanish.",
+  "nta_question_id": "100015"
  },
  {
   "id": "YOGA-2023JUN-P2-Q56",
@@ -1658,9 +1719,9 @@
   "question_no": 56,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Scientific study of meditation",
   "question_type": "match",
@@ -1693,7 +1754,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100073"
  },
  {
   "id": "YOGA-2023JUN-P2-Q57",
@@ -1704,9 +1766,9 @@
   "question_no": 57,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Asanas in Hatha texts",
   "question_type": "statements",
@@ -1726,7 +1788,8 @@
    "Simhasana",
    "Vakrasana"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100066"
  },
  {
   "id": "YOGA-2023JUN-P2-Q58",
@@ -1737,9 +1800,9 @@
   "question_no": 58,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 7: Yoga and Health",
   "micro_topic": "Shat-chakras in health and healing",
   "question_type": "statements",
@@ -1751,7 +1814,7 @@
    "B and D only"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) B and D only** (no official key). Maṇipūra, the fire centre, stands for dynamism and indomitable will and endurance.",
+  "detailed_explanation": "**Answer: (4) B and D only**. Maṇipūra, the fire centre, stands for dynamism and indomitable will and endurance.",
   "items": [
    "Gateway for liberation",
    "Dynamism",
@@ -1759,7 +1822,8 @@
    "Indomitable endurance",
    "Vibration of etheric element"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100065"
  },
  {
   "id": "YOGA-2023JUN-P2-Q59",
@@ -1770,9 +1834,9 @@
   "question_no": 59,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Psychology: memory and cognition",
   "question_type": "mcq",
@@ -1784,7 +1848,8 @@
    "संवेदी स्मृति"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) अघोषणात्मक (non-declarative) स्मृति.** Implicit memory works without conscious recall (skills, priming); explicit memory is declarative."
+  "detailed_explanation": "**Answer: (1) अघोषणात्मक (non-declarative) स्मृति.** Implicit memory works without conscious recall (skills, priming); explicit memory is declarative.",
+  "nta_question_id": "100022"
  },
  {
   "id": "YOGA-2023JUN-P2-Q60",
@@ -1795,9 +1860,9 @@
   "question_no": 60,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Yoga classroom and lesson plan",
   "question_type": "sequence",
@@ -1808,8 +1873,8 @@
    "B, A, E, C, D",
    "A, E, B, C, D"
   ],
-  "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) B, A, E, C, D** (no official key). In Gharote's model lesson the advantages and salient points of a practice are explained, then do's and don'ts, followed by individual and then group practice.",
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) A, E, B, C, D**\n\nNTA's final key gives the order **salient points, do's and don'ts, advantages, individual practice, group practice**. The teacher first explains the practice: its key points, then the precautions, then its advantages. The class then practises, first one by one and then together.\n\nOption (3) has the same two halves but starts with the advantages.",
   "items": [
    "Salient points.",
    "Advantages",
@@ -1817,7 +1882,8 @@
    "Group practice",
    "Do's and Don'ts"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100086"
  },
  {
   "id": "YOGA-2023JUN-P2-Q61",
@@ -1828,9 +1894,9 @@
   "question_no": 61,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Shad-darshanas: Samkhya, Yoga and Vedanta",
   "question_type": "sequence",
@@ -1850,7 +1916,8 @@
    "Prakriti",
    "Panch Tanmatras"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100078"
  },
  {
   "id": "YOGA-2023JUN-P2-Q62",
@@ -1861,9 +1928,9 @@
   "question_no": 62,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Methods of teaching yoga",
   "question_type": "statements",
@@ -1883,7 +1950,8 @@
    "Stimulate Learning",
    "Adjust himself through the action"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100062"
  },
  {
   "id": "YOGA-2023JUN-P2-Q63",
@@ -1894,9 +1962,9 @@
   "question_no": 63,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Pranayama in the Yoga Sutra",
   "question_type": "assertion_reason",
@@ -1911,7 +1979,8 @@
   "detailed_explanation": "**Answer: (2).** HP 2.16: properly done prāṇāyāma removes all diseases; YS 2.49 defines prāṇāyāma as breaking the flow of inhalation and exhalation. Both hold, but the definition does not explain the therapeutic claim.",
   "assertion": "The practice of Pranayama is the remedy of all sorts of ailments.",
   "reason": "To split the duration of speed of Inhale and Exhale is called Pranayama.",
-  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:"
+  "prompt": "In the light of the above statements, choose the most appropriate answer from the options given below:",
+  "nta_question_id": "100089"
  },
  {
   "id": "YOGA-2023JUN-P2-Q64",
@@ -1922,9 +1991,9 @@
   "question_no": 64,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Contemporary yogic practices",
   "question_type": "mcq",
@@ -1936,7 +2005,8 @@
    "Samkhya Karika"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Māṇḍūkya Kārikā** (no official key). S-VYASA's cyclic meditation is built on Gauḍapāda's verse (3.44): awaken the mind when it sinks, calm it when it is distracted."
+  "detailed_explanation": "**Answer: (2) Māṇḍūkya Kārikā**. S-VYASA's cyclic meditation is built on Gauḍapāda's verse (3.44): awaken the mind when it sinks, calm it when it is distracted.",
+  "nta_question_id": "100040"
  },
  {
   "id": "YOGA-2023JUN-P2-Q65",
@@ -1947,9 +2017,9 @@
   "question_no": 65,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Yogakundali Upanishad",
   "question_type": "match",
@@ -1961,7 +2031,7 @@
    "A-III, B-IV, C-I, D-II"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-I, D-II** (no official key). After disease come doubt about the practice (2nd), carelessness (3rd), sloth (4th) and sleep (5th).",
+  "detailed_explanation": "**Answer: (4) A-III, B-IV, C-I, D-II**. After disease come doubt about the practice (2nd), carelessness (3rd), sloth (4th) and sleep (5th).",
   "lists": {
    "list_i": {
     "title": "List I",
@@ -1982,7 +2052,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100071"
  },
  {
   "id": "YOGA-2023JUN-P2-Q66",
@@ -1993,9 +2064,9 @@
   "question_no": 66,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Methods of teaching yoga",
   "question_type": "mcq",
@@ -2006,8 +2077,9 @@
    "Response to Instruction method",
    "Demonstraion method"
   ],
-  "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Directed-practice method** (no official key): non-competitive practice under the teacher's direction, stressing correct skill and form."
+  "correct_answer": 4,
+  "detailed_explanation": "**Answer: (4) Demonstraion method**\n\nNTA's final key gives the **demonstration method**: the teacher shows the practice, so attention goes to **skill and correct form**, with no competition.\n\nOption (1), the directed-practice method, is the tempting choice, because there too the class works under the teacher's direction.",
+  "nta_question_id": "100036"
  },
  {
   "id": "YOGA-2023JUN-P2-Q67",
@@ -2018,9 +2090,9 @@
   "question_no": 67,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Yoga Vasishtha",
   "question_type": "mcq",
@@ -2032,7 +2104,8 @@
    "Statement I is false and Statement II is true"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1).** Yoga Vāsiṣṭha: the tree of mind has two seeds, prāṇa-spandana and vāsanā; when either perishes, both perish, and the mind with them."
+  "detailed_explanation": "**Answer: (1).** Yoga Vāsiṣṭha: the tree of mind has two seeds, prāṇa-spandana and vāsanā; when either perishes, both perish, and the mind with them.",
+  "nta_question_id": "100088"
  },
  {
   "id": "YOGA-2023JUN-P2-Q68",
@@ -2043,9 +2116,9 @@
   "question_no": 68,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 10: Practical Yoga: Shatkarma, Asana, Pranayama, Mudra, Bandha, Dhyana",
   "micro_topic": "Asanas: classification and effects",
   "question_type": "match",
@@ -2078,7 +2151,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100076"
  },
  {
   "id": "YOGA-2023JUN-P2-Q69",
@@ -2089,9 +2163,9 @@
   "question_no": 69,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Yoga in Jainism and Buddhism",
   "question_type": "statements",
@@ -2111,7 +2185,8 @@
    "Sheela",
    "Samadhi"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100043"
  },
  {
   "id": "YOGA-2023JUN-P2-Q70",
@@ -2122,9 +2197,9 @@
   "question_no": 70,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "statements",
@@ -2144,7 +2219,8 @@
    "Showing reverence",
    "Offering services for Gurus"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100064"
  },
  {
   "id": "YOGA-2023JUN-P2-Q71",
@@ -2155,9 +2231,9 @@
   "question_no": 71,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Yoga therapy: practice selection for common ailments",
   "question_type": "statements",
@@ -2169,7 +2245,7 @@
    "D and E only"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) B and C only** (no official key). Practices that raise the legs above the heart, like sarvāṅgāsana and śalabhāsana, help venous return in varicose veins; long standing or kneeling postures are avoided.",
+  "detailed_explanation": "**Answer: (2) B and C only**. Practices that raise the legs above the heart, like sarvāṅgāsana and śalabhāsana, help venous return in varicose veins; long standing or kneeling postures are avoided.",
   "items": [
    "Tadasana",
    "Sarvangasana",
@@ -2177,7 +2253,8 @@
    "Gomukhasana",
    "Veerasana"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100059"
  },
  {
   "id": "YOGA-2023JUN-P2-Q72",
@@ -2188,9 +2265,9 @@
   "question_no": 72,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Yogachudamani Upanishad",
   "question_type": "mcq",
@@ -2202,7 +2279,8 @@
    "Anahat chakra is abode of Prana"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4).** Yogacūḍāmaṇi: prāṇa is called 'sva', its seat is svādhiṣṭhāna, which is also called meḍhra. Calling anāhata the seat of prāṇa is the false statement."
+  "detailed_explanation": "**Answer: (4).** Yogacūḍāmaṇi: prāṇa is called 'sva', its seat is svādhiṣṭhāna, which is also called meḍhra. Calling anāhata the seat of prāṇa is the false statement.",
+  "nta_question_id": "100009"
  },
  {
   "id": "YOGA-2023JUN-P2-Q73",
@@ -2213,9 +2291,9 @@
   "question_no": 73,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "match",
@@ -2227,7 +2305,7 @@
    "A-III, B-II, C-IV, D-I"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-I, D-II** (no official key). Mūlaśodhana relieves constipation; daṇḍa dhauti clears the gullet; vamana removes phlegm and bile; vastra dhauti cures an enlarged spleen and gulma.",
+  "detailed_explanation": "**Answer: (1) A-IV, B-III, C-I, D-II**. Mūlaśodhana relieves constipation; daṇḍa dhauti clears the gullet; vamana removes phlegm and bile; vastra dhauti cures an enlarged spleen and gulma.",
   "lists": {
    "list_i": {
     "title": "List I",
@@ -2248,7 +2326,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100075"
  },
  {
   "id": "YOGA-2023JUN-P2-Q74",
@@ -2259,9 +2338,9 @@
   "question_no": 74,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "mcq",
@@ -2273,7 +2352,8 @@
    "Prasad"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Pramāthana.** Gītā 2.60: the turbulent senses (*indriyāṇi pramāthīni*) forcibly carry away the mind."
+  "detailed_explanation": "**Answer: (3) Pramāthana.** Gītā 2.60: the turbulent senses (*indriyāṇi pramāthīni*) forcibly carry away the mind.",
+  "nta_question_id": "100006"
  },
  {
   "id": "YOGA-2023JUN-P2-Q75",
@@ -2284,9 +2364,9 @@
   "question_no": 75,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Psychology: sensation, perception and attention",
   "question_type": "mcq",
@@ -2298,7 +2378,8 @@
    "Dysexecutive Syndrome"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Prosopagnosia** (face blindness)."
+  "detailed_explanation": "**Answer: (3) Prosopagnosia** (face blindness).",
+  "nta_question_id": "100023"
  },
  {
   "id": "YOGA-2023JUN-P2-Q76",
@@ -2309,9 +2390,9 @@
   "question_no": 76,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 9: Applications of Yoga",
   "micro_topic": "Contemporary yogic practices",
   "question_type": "mcq",
@@ -2323,7 +2404,8 @@
    "Smaran Shakti Vikasaka"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Medhā-śakti vikāsaka** — in Dhīrendra Brahmacārī's sūkṣma vyāyāma the chin rests in the notch, attention on the back of the neck, with forceful breathing."
+  "detailed_explanation": "**Answer: (3) Medhā-śakti vikāsaka** — in Dhīrendra Brahmacārī's sūkṣma vyāyāma the chin rests in the notch, attention on the back of the neck, with forceful breathing.",
+  "nta_question_id": "100038"
  },
  {
   "id": "YOGA-2023JUN-P2-Q77",
@@ -2334,9 +2416,9 @@
   "question_no": 77,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Etymology and definitions of Yoga",
   "question_type": "match",
@@ -2369,7 +2451,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100068"
  },
  {
   "id": "YOGA-2023JUN-P2-Q78",
@@ -2380,9 +2463,9 @@
   "question_no": 78,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Nutrition: energy and metabolism",
   "question_type": "statements",
@@ -2402,7 +2485,8 @@
    "ATP",
    "H2O"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100053"
  },
  {
   "id": "YOGA-2023JUN-P2-Q79",
@@ -2413,9 +2497,9 @@
   "question_no": 79,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Narada Bhakti Sutra",
   "question_type": "mcq",
@@ -2427,7 +2511,8 @@
    "Six"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Two.** Sūtra 2: *sā tv asmin parama-prema-rūpā* — bhakti is supreme love for Him."
+  "detailed_explanation": "**Answer: (2) Two.** Sūtra 2: *sā tv asmin parama-prema-rūpā* — bhakti is supreme love for Him.",
+  "nta_question_id": "100003"
  },
  {
   "id": "YOGA-2023JUN-P2-Q80",
@@ -2438,9 +2523,9 @@
   "question_no": 80,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Pranayama in Hatha Pradipika",
   "question_type": "sequence",
@@ -2451,8 +2536,8 @@
    "C, E, A, D, B",
    "E, B, D, A, C"
   ],
-  "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) C, E, A, D, B.** Lie in śavāsana, inhale and expand the ribcage, let the shoulders and collarbones rise, exhale relaxing the upper chest, then release the lower neck.",
+  "correct_answer": 2,
+  "detailed_explanation": "**Answer: (2) C, E, A, B, D**\n\nNTA's final key gives: lie in śavāsana (**C**), inhale and expand the ribcage (**E**), let the shoulders and collarbones rise a little (**A**), exhale slowly, releasing the lower neck first (**B**), and then relax the upper chest and ribcage (**D**).\n\nThe breath goes out from the top downwards: what rose last is released first. Option (3) reverses these last two steps.",
   "items": [
    "Shoulder and collar bone move up slightly",
    "Exhale slowly and release the lower neck",
@@ -2460,7 +2545,8 @@
    "Exhale and relax upper chest and ribcage",
    "Inhale, expand the ribcage"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100087"
  },
  {
   "id": "YOGA-2023JUN-P2-Q81",
@@ -2471,9 +2557,9 @@
   "question_no": 81,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Psychology: memory and cognition",
   "question_type": "statements",
@@ -2493,7 +2579,8 @@
    "Deduction",
    "Telepathy"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100057"
  },
  {
   "id": "YOGA-2023JUN-P2-Q82",
@@ -2504,9 +2591,9 @@
   "question_no": 82,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shatkarma in Hatha Pradipika and Gheranda Samhita",
   "question_type": "sequence",
@@ -2518,7 +2605,7 @@
    "D and E only"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) C and D only** (no official key). Gheraṇḍa says neti destroys kapha disorders and gives divine sight, and links it with khecarī siddhi.",
+  "detailed_explanation": "**Answer: (3) C and D only**. Gheraṇḍa says neti destroys kapha disorders and gives divine sight, and links it with khecarī siddhi.",
   "items": [
    "Vatasara",
    "Varisara",
@@ -2526,7 +2613,8 @@
    "Khechari",
    "Danda dhauti"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100060"
  },
  {
   "id": "YOGA-2023JUN-P2-Q83",
@@ -2537,9 +2625,9 @@
   "question_no": 83,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Vasishtha Samhita",
   "question_type": "statements",
@@ -2559,7 +2647,8 @@
    "Sahit",
    "Murchchha"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100067"
  },
  {
   "id": "YOGA-2023JUN-P2-Q84",
@@ -2570,9 +2659,9 @@
   "question_no": 84,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 3: Yoga Texts II: Yoga Upanishads",
   "micro_topic": "Shvetashvatara Upanishad",
   "question_type": "statements",
@@ -2592,7 +2681,8 @@
    "Sarvabhuteshu Agudhah",
    "Karmaadyakashah"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100047"
  },
  {
   "id": "YOGA-2023JUN-P2-Q85",
@@ -2603,9 +2693,9 @@
   "question_no": 85,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 7: Yoga and Health",
   "micro_topic": "Yogic and Ayurvedic diet principles",
   "question_type": "mcq",
@@ -2617,7 +2707,8 @@
    "Pitta and kapha Combined"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Kapha** — made of earth and water, it holds the body together (cohesion)."
+  "detailed_explanation": "**Answer: (3) Kapha** — made of earth and water, it holds the body together (cohesion).",
+  "nta_question_id": "100027"
  },
  {
   "id": "YOGA-2023JUN-P2-Q86",
@@ -2628,9 +2719,9 @@
   "question_no": 86,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 5: Hatha Yoga Texts",
   "micro_topic": "Shiva Samhita",
   "question_type": "mcq",
@@ -2642,7 +2733,8 @@
    "Atma and Prana"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Bindu and Raja.** Śiva Saṃhitā identifies bindu with Śiva and rajas with Śakti."
+  "detailed_explanation": "**Answer: (3) Bindu and Raja.** Śiva Saṃhitā identifies bindu with Śiva and rajas with Śakti.",
+  "nta_question_id": "100020"
  },
  {
   "id": "YOGA-2023JUN-P2-Q87",
@@ -2653,9 +2745,9 @@
   "question_no": 87,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Bhagavad Gita",
   "question_type": "statements",
@@ -2675,7 +2767,8 @@
    "Sukheshu Anudwignamanah",
    "Dukheshu Anudwignamanah"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100044"
  },
  {
   "id": "YOGA-2023JUN-P2-Q88",
@@ -2686,9 +2779,9 @@
   "question_no": 88,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 6: Allied Sciences: Psychology, Human Biology, Diet and Nutrition",
   "micro_topic": "Nutrition: energy and metabolism",
   "question_type": "statements",
@@ -2708,7 +2801,8 @@
    "28",
    "32"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "100061"
  },
  {
   "id": "YOGA-2023JUN-P2-Q89",
@@ -2719,9 +2813,9 @@
   "question_no": 89,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 2: Yoga Texts I: Principal Upanishads, Bhagavad Gita and Yoga Vasishtha",
   "micro_topic": "Katha Upanishad",
   "question_type": "mcq",
@@ -2733,7 +2827,8 @@
    "Prashnopanishad"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Kaṭha.** Kaṭha 1.1.27: *na vittena tarpaṇīyo manuṣyaḥ* — man is not satisfied by wealth (Naciketas to Yama)."
+  "detailed_explanation": "**Answer: (2) Kaṭha.** Kaṭha 1.1.27: *na vittena tarpaṇīyo manuṣyaḥ* — man is not satisfied by wealth (Naciketas to Yama).",
+  "nta_question_id": "100005"
  },
  {
   "id": "YOGA-2023JUN-P2-Q90",
@@ -2744,9 +2839,9 @@
   "question_no": 90,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 1: Fundamentals of Yoga",
   "micro_topic": "Nath tradition and Gorakshanath",
   "question_type": "mcq",
@@ -2758,7 +2853,8 @@
    "Hatha Yoga Pradipika"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Siddha Siddhānta Paddhati**, whose first chapter is *piṇḍotpatti* (origin of the body)."
+  "detailed_explanation": "**Answer: (2) Siddha Siddhānta Paddhati**, whose first chapter is *piṇḍotpatti* (origin of the body).",
+  "nta_question_id": "100019"
  },
  {
   "id": "YOGA-2023JUN-P2-Q91",
@@ -2769,9 +2865,9 @@
   "question_no": 91,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Ishvara and Ishvara-pranidhana",
   "question_type": "mcq",
@@ -2784,7 +2880,8 @@
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2).** Īśvara is the puruṣa wholly untouched (सर्वथा रहित) by kleśa, karma, vipāka and āśaya (YS 1.24).",
-  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara."
+  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara.",
+  "nta_question_id": "100092"
  },
  {
   "id": "YOGA-2023JUN-P2-Q92",
@@ -2795,9 +2892,9 @@
   "question_no": 92,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Ishvara and Ishvara-pranidhana",
   "question_type": "mcq",
@@ -2810,7 +2907,8 @@
   ],
   "correct_answer": 1,
   "detailed_explanation": "**Answer: (1) Niratiśaya.**",
-  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara."
+  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara.",
+  "nta_question_id": "100093"
  },
  {
   "id": "YOGA-2023JUN-P2-Q93",
@@ -2821,9 +2919,9 @@
   "question_no": 93,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Ishvara and Ishvara-pranidhana",
   "question_type": "mcq",
@@ -2836,7 +2934,8 @@
   ],
   "correct_answer": 4,
   "detailed_explanation": "**Answer: (4)** — japa together with dwelling on its meaning (YS 1.28).",
-  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara."
+  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara.",
+  "nta_question_id": "100095"
  },
  {
   "id": "YOGA-2023JUN-P2-Q94",
@@ -2847,9 +2946,9 @@
   "question_no": 94,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Ishvara and Ishvara-pranidhana",
   "question_type": "mcq",
@@ -2862,7 +2961,8 @@
   ],
   "correct_answer": 3,
   "detailed_explanation": "**Answer: (3) Puruṣa-viśeṣa.**",
-  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara."
+  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara.",
+  "nta_question_id": "100091"
  },
  {
   "id": "YOGA-2023JUN-P2-Q95",
@@ -2873,9 +2973,9 @@
   "question_no": 95,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 4: Patanjala Yoga Sutra",
   "micro_topic": "Ishvara and Ishvara-pranidhana",
   "question_type": "mcq",
@@ -2888,7 +2988,8 @@
   ],
   "correct_answer": 3,
   "detailed_explanation": "**Answer: (3) Praṇava.**",
-  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara."
+  "passage": "Human beings from among themselves, have accorded recognition of Divine entities of lord Shri Rama, Shri Krishna, Mahavira and have hailed them as Bhagwan, Ishwara or the supreme entity. Now the question arises as to what unique feature had they been endowed with that prompted us to hold them as Ishwara. Responding to this question Patanjali aptly remarks and says that only such person from among the whole mankind that is immune from and stays quite unaffected with klesha karma Vipak and Ashay qualifies for being called Unique Individual (Purusha vishesha) Ishwara. Ishwara is omniscient and omnipresent. Patanjali calls the omniscience of Ishwara Niratishaya. He is the Guru of everyone including the Gurus of earlier times. His best and first name is 'Pranav'. One ought to devote oneself to Japa with meaning and spirit herewith (God). Thus by following above practices, an individual soul can get the virtues of Supreme (God) or Ishwara.",
+  "nta_question_id": "100094"
  },
  {
   "id": "YOGA-2023JUN-P2-Q96",
@@ -2899,9 +3000,9 @@
   "question_no": 96,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Evidence-based integrated yoga therapy",
   "question_type": "mcq",
@@ -2914,7 +3015,8 @@
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2) Complementary and alternative medicine.**",
-  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease."
+  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease.",
+  "nta_question_id": "100097"
  },
  {
   "id": "YOGA-2023JUN-P2-Q97",
@@ -2925,9 +3027,9 @@
   "question_no": 97,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Evidence-based integrated yoga therapy",
   "question_type": "mcq",
@@ -2940,7 +3042,8 @@
   ],
   "correct_answer": 1,
   "detailed_explanation": "**Answer: (1).** The trials strengthen the evidence and recommendation for yoga.",
-  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease."
+  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease.",
+  "nta_question_id": "100100"
  },
  {
   "id": "YOGA-2023JUN-P2-Q98",
@@ -2951,9 +3054,9 @@
   "question_no": 98,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Evidence-based integrated yoga therapy",
   "question_type": "mcq",
@@ -2966,7 +3069,8 @@
   ],
   "correct_answer": 4,
   "detailed_explanation": "**Answer: (4) Depression** — the passage names stress, anxiety and depression as psychosocial risk factors; hypertension and insulin resistance are biological.",
-  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease."
+  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease.",
+  "nta_question_id": "100098"
  },
  {
   "id": "YOGA-2023JUN-P2-Q99",
@@ -2977,9 +3081,9 @@
   "question_no": 99,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Evidence-based integrated yoga therapy",
   "question_type": "mcq",
@@ -2992,7 +3096,8 @@
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2) Six.**",
-  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease."
+  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease.",
+  "nta_question_id": "100099"
  },
  {
   "id": "YOGA-2023JUN-P2-Q100",
@@ -3003,9 +3108,9 @@
   "question_no": 100,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. No NTA answer key was available, so answers are worked out from the source texts and are marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, Yoga (100), Paper 2, held 21 June 2023 (15:00–18:00 shift). Transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder, circulated by Vivek Anand Yoga Academy); question numbers are as printed (Part B, 1–100) and the English version is used. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q45, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Yoga Unit 8: Therapeutic Yoga",
   "micro_topic": "Evidence-based integrated yoga therapy",
   "question_type": "mcq",
@@ -3018,6 +3123,7 @@
   ],
   "correct_answer": 3,
   "detailed_explanation": "**Answer: (3) Mind-body practices.**",
-  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease."
+  "passage": "Yoga is the combination of mind-body practices which includes Yoga postures, breathing techniques, relaxation and meditation practices. It is traditionally rooted in Indian philosophy and spiritual practice, and currently adapted for use in complimentary and alternative medicine in the globe. Scientific evidences suggest that Yoga can improve physical health, calm the mind and provide relaxation. It has been demonstrated that Yoga has the potential to improve psychological health and reduce cardiovascular disease risk factors such as stress, anxiety and depression. Moreover, positive effects of Yoga have also found for biological risk factors such as hypertension, hyper lipidimea and insulin resistance. There are six randomized controlled trials done in India which strengthen the evidence and recommendation of Yoga as an ancillary intervention for heart disease.",
+  "nta_question_id": "100096"
  }
 ]

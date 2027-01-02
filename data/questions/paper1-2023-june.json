@@ -8,9 +8,9 @@
   "question_no": 1,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 7: Data Interpretation",
   "micro_topic": "Data interpretation: tables",
   "question_type": "mcq",
@@ -77,7 +77,8 @@
      "5:8"
     ]
    ]
-  }
+  },
+  "nta_question_id": "2154"
  },
  {
   "id": "P1-2023JUN-Q02",
@@ -88,9 +89,9 @@
   "question_no": 2,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 7: Data Interpretation",
   "micro_topic": "Data interpretation: tables",
   "question_type": "mcq",
@@ -157,7 +158,8 @@
      "5:8"
     ]
    ]
-  }
+  },
+  "nta_question_id": "2152"
  },
  {
   "id": "P1-2023JUN-Q03",
@@ -168,9 +170,9 @@
   "question_no": 3,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 7: Data Interpretation",
   "micro_topic": "Data interpretation: tables",
   "question_type": "mcq",
@@ -237,7 +239,8 @@
      "5:8"
     ]
    ]
-  }
+  },
+  "nta_question_id": "2155"
  },
  {
   "id": "P1-2023JUN-Q04",
@@ -248,9 +251,9 @@
   "question_no": 4,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 7: Data Interpretation",
   "micro_topic": "Data interpretation: tables",
   "question_type": "mcq",
@@ -317,7 +320,8 @@
      "5:8"
     ]
    ]
-  }
+  },
+  "nta_question_id": "2151"
  },
  {
   "id": "P1-2023JUN-Q05",
@@ -328,9 +332,9 @@
   "question_no": 5,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 7: Data Interpretation",
   "micro_topic": "Data interpretation: tables",
   "question_type": "mcq",
@@ -397,7 +401,8 @@
      "5:8"
     ]
    ]
-  }
+  },
+  "nta_question_id": "2153"
  },
  {
   "id": "P1-2023JUN-Q06",
@@ -408,9 +413,9 @@
   "question_no": 6,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
   "micro_topic": "Analogy and types of argument",
   "question_type": "mcq",
@@ -422,7 +427,8 @@
    "Ad hominem"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Ad hominem** (tu quoque) — the argument is rejected because the arguer did the same thing, not on its merits."
+  "detailed_explanation": "**Answer: (4) Ad hominem** (tu quoque) — the argument is rejected because the arguer did the same thing, not on its merits.",
+  "nta_question_id": "2176"
  },
  {
   "id": "P1-2023JUN-Q07",
@@ -433,9 +439,9 @@
   "question_no": 7,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
   "micro_topic": "Pollution: sources and effects",
   "question_type": "mcq",
@@ -447,7 +453,8 @@
    "15-fold increase in sound intensity"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) 1000-fold.** Every 10 dB is a tenfold rise in intensity, so 30 dB = 10³."
+  "detailed_explanation": "**Answer: (3) 1000-fold.** Every 10 dB is a tenfold rise in intensity, so 30 dB = 10³.",
+  "nta_question_id": "2187"
  },
  {
   "id": "P1-2023JUN-Q08",
@@ -458,9 +465,9 @@
   "question_no": 8,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
   "micro_topic": "Internet, e-mail and cyber security",
   "question_type": "statements",
@@ -478,7 +485,8 @@
    "The speed of data transmission is not critical.",
    "Using high bandwidth applications (for example, sending music files from a mobile phone to a headset)."
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2183"
  },
  {
   "id": "P1-2023JUN-Q09",
@@ -489,9 +497,9 @@
   "question_no": 9,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
   "micro_topic": "Climate change and international agreements",
   "question_type": "mcq",
@@ -503,7 +511,8 @@
    "Fossil fuel combustion"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Fossil fuel combustion**, the largest source of CO₂."
+  "detailed_explanation": "**Answer: (4) Fossil fuel combustion**, the largest source of CO₂.",
+  "nta_question_id": "2186"
  },
  {
   "id": "P1-2023JUN-Q10",
@@ -514,9 +523,9 @@
   "question_no": 10,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 4: Communication",
   "micro_topic": "Communication technology and new media",
   "question_type": "mcq",
@@ -528,7 +537,8 @@
    "नैतिक क्षेत्र में"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) सार्वजनिक क्षेत्र में** — mass media operate mostly in the public sphere."
+  "detailed_explanation": "**Answer: (3) सार्वजनिक क्षेत्र में** — mass media operate mostly in the public sphere.",
+  "nta_question_id": "2167"
  },
  {
   "id": "P1-2023JUN-Q11",
@@ -539,9 +549,9 @@
   "question_no": 11,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Online, distance and ICT-based education",
   "question_type": "mcq",
@@ -553,7 +563,8 @@
    "Web Resources"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Self-assessment.** SWAYAM's four quadrants: e-tutorial, e-content, discussion forum/web resources, and assessment."
+  "detailed_explanation": "**Answer: (2) Self-assessment.** SWAYAM's four quadrants: e-tutorial, e-content, discussion forum/web resources, and assessment.",
+  "nta_question_id": "2156"
  },
  {
   "id": "P1-2023JUN-Q12",
@@ -564,9 +575,9 @@
   "question_no": 12,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
   "micro_topic": "Analogy and types of argument",
   "question_type": "mcq",
@@ -578,7 +589,8 @@
    "Statement I is incorrect but Statement II is correct."
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1).** In Nyāya the hetu must be present in the pakṣa (minor term) and absent from every vipakṣa, where the sādhya is absent."
+  "detailed_explanation": "**Answer: (1).** In Nyāya the hetu must be present in the pakṣa (minor term) and absent from every vipakṣa, where the sādhya is absent.",
+  "nta_question_id": "2180"
  },
  {
   "id": "P1-2023JUN-Q13",
@@ -589,9 +601,9 @@
   "question_no": 13,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 4: Communication",
   "micro_topic": "Nature and characteristics of communication",
   "question_type": "mcq",
@@ -603,7 +615,14 @@
    "Hidden secrets"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Reality** — a metonym stands for something by a real association with it."
+  "accepted_answers": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "detailed_explanation": "**Answer: (1) Reality**\n\n**NTA dropped this question**, so every option scores, as it did in the exam.\n\nA metonym stands for something by a real association with it.",
+  "nta_question_id": "2166"
  },
  {
   "id": "P1-2023JUN-Q14",
@@ -614,9 +633,9 @@
   "question_no": 14,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 2: Research Aptitude",
   "micro_topic": "Research ethics",
   "question_type": "mcq",
@@ -628,7 +647,8 @@
    "Historical issues"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Ethical issues** — covert observation lacks informed consent."
+  "detailed_explanation": "**Answer: (2) Ethical issues** — covert observation lacks informed consent.",
+  "nta_question_id": "2162"
  },
  {
   "id": "P1-2023JUN-Q15",
@@ -639,9 +659,9 @@
   "question_no": 15,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 2: Research Aptitude",
   "micro_topic": "Research methods and designs",
   "question_type": "mcq",
@@ -653,7 +673,8 @@
    "Accidental selection"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Random selection.**"
+  "detailed_explanation": "**Answer: (3) Random selection.**",
+  "nta_question_id": "2161"
  },
  {
   "id": "P1-2023JUN-Q16",
@@ -664,9 +685,9 @@
   "question_no": 16,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Arithmetic: equations, ratios and averages",
   "question_type": "mcq",
@@ -678,7 +699,8 @@
    "32%"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) 31.6%.** 0.80 × 0.90 × 0.95 = 0.684, so the single discount is 31.6%."
+  "detailed_explanation": "**Answer: (2) 31.6%.** 0.80 × 0.90 × 0.95 = 0.684, so the single discount is 31.6%.",
+  "nta_question_id": "2174"
  },
  {
   "id": "P1-2023JUN-Q17",
@@ -689,9 +711,9 @@
   "question_no": 17,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
   "micro_topic": "Computer hardware, memory and software",
   "question_type": "mcq",
@@ -703,7 +725,8 @@
    "As the number of transistors increases, computer processing power will be reduced by half every two years."
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2).** Moore's law: transistor density, and so processing power, doubles roughly every 18 months to two years."
+  "detailed_explanation": "**Answer: (2).** Moore's law: transistor density, and so processing power, doubles roughly every 18 months to two years.",
+  "nta_question_id": "2181"
  },
  {
   "id": "P1-2023JUN-Q18",
@@ -714,9 +737,9 @@
   "question_no": 18,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Arithmetic: equations, ratios and averages",
   "question_type": "mcq",
@@ -728,7 +751,8 @@
    "40"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) 37.** 16x + 85 = 17(x + 3) → x = 34; new average 37."
+  "detailed_explanation": "**Answer: (2) 37.** 16x + 85 = 17(x + 3) → x = 34; new average 37.",
+  "nta_question_id": "2173"
  },
  {
   "id": "P1-2023JUN-Q19",
@@ -739,9 +763,9 @@
   "question_no": 19,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Online, distance and ICT-based education",
   "question_type": "mcq",
@@ -753,7 +777,8 @@
    "Screen-castomatic"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) Padlet** — a shared online board where a group adds material together."
+  "detailed_explanation": "**Answer: (1) Padlet** — a shared online board where a group adds material together.",
+  "nta_question_id": "2160"
  },
  {
   "id": "P1-2023JUN-Q20",
@@ -764,9 +789,9 @@
   "question_no": 20,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Institutions, commissions and policies in education",
   "question_type": "mcq",
@@ -778,7 +803,8 @@
    "Aligarh"
   ],
   "correct_answer": 4,
-  "detailed_explanation": "**Answer: (4) Aligarh.** Jamia Millia Islamia was founded at Aligarh in 1920 and moved to Delhi in 1925."
+  "detailed_explanation": "**Answer: (4) Aligarh.** Jamia Millia Islamia was founded at Aligarh in 1920 and moved to Delhi in 1925.",
+  "nta_question_id": "2192"
  },
  {
   "id": "P1-2023JUN-Q21",
@@ -789,9 +815,9 @@
   "question_no": 21,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
   "micro_topic": "Learner characteristics",
   "question_type": "mcq",
@@ -803,7 +829,8 @@
    "Statement I is incorrect but Statement II is correct"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3).** Explicit memories can be organised in propositional networks; implicit memories, though outside awareness, do influence thought and behaviour."
+  "detailed_explanation": "**Answer: (3).** Explicit memories can be organised in propositional networks; implicit memories, though outside awareness, do influence thought and behaviour.",
+  "nta_question_id": "2158"
  },
  {
   "id": "P1-2023JUN-Q22",
@@ -814,9 +841,9 @@
   "question_no": 22,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
   "micro_topic": "Energy sources and national targets",
   "question_type": "mcq",
@@ -828,7 +855,8 @@
    "Enhancing the quantity of moderator"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2)** — enrichment raises the proportion of fissile U-235."
+  "detailed_explanation": "**Answer: (2)** — enrichment raises the proportion of fissile U-235.",
+  "nta_question_id": "2189"
  },
  {
   "id": "P1-2023JUN-Q23",
@@ -839,9 +867,9 @@
   "question_no": 23,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 2: Research Aptitude",
   "micro_topic": "Research paradigms and types",
   "question_type": "statements",
@@ -861,7 +889,8 @@
    "Exclusion of statistical analysis",
    "Less importance to standardisation"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2164"
  },
  {
   "id": "P1-2023JUN-Q24",
@@ -872,9 +901,9 @@
   "question_no": 24,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
   "micro_topic": "Pollution: sources and effects",
   "question_type": "mcq",
@@ -886,7 +915,8 @@
    "Microgram m³"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) NTU** (nephelometric turbidity units)."
+  "detailed_explanation": "**Answer: (3) NTU** (nephelometric turbidity units).",
+  "nta_question_id": "2188"
  },
  {
   "id": "P1-2023JUN-Q25",
@@ -897,9 +927,9 @@
   "question_no": 25,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
   "micro_topic": "ICT terms, abbreviations and applications",
   "question_type": "mcq",
@@ -911,7 +941,8 @@
    "Statement I is false but Statement II is true."
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1).** .mp4 and .gif hold moving images; .rar and .zip are compressed archives."
+  "detailed_explanation": "**Answer: (1).** .mp4 and .gif hold moving images; .rar and .zip are compressed archives.",
+  "nta_question_id": "2185"
  },
  {
   "id": "P1-2023JUN-Q26",
@@ -922,9 +953,9 @@
   "question_no": 26,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Institutions, commissions and policies in education",
   "question_type": "statements",
@@ -944,7 +975,8 @@
    "Ritual",
    "Astrology"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2193"
  },
  {
   "id": "P1-2023JUN-Q27",
@@ -955,9 +987,9 @@
   "question_no": 27,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 9: People, Development and Environment",
   "micro_topic": "Energy sources and national targets",
   "question_type": "mcq",
@@ -969,7 +1001,8 @@
    "2018"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) 2015** — launched by India and France at COP21 in Paris."
+  "detailed_explanation": "**Answer: (1) 2015** — launched by India and France at COP21 in Paris.",
+  "nta_question_id": "2190"
  },
  {
   "id": "P1-2023JUN-Q28",
@@ -980,9 +1013,9 @@
   "question_no": 28,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 4: Communication",
   "micro_topic": "Nature and characteristics of communication",
   "question_type": "mcq",
@@ -994,7 +1027,8 @@
    "Statement I is false but Statement II is true"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1)** (no official key). Mediated cultural transmission passes traditions, language and values across generations, and shapes individuals largely unconsciously."
+  "detailed_explanation": "**Answer: (1)**. Mediated cultural transmission passes traditions, language and values across generations, and shapes individuals largely unconsciously.",
+  "nta_question_id": "2169"
  },
  {
   "id": "P1-2023JUN-Q29",
@@ -1005,9 +1039,9 @@
   "question_no": 29,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 2: Research Aptitude",
   "micro_topic": "Research ethics",
   "question_type": "mcq",
@@ -1019,7 +1053,8 @@
    "Statement I is false but Statement II is true."
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3).** Access is a key issue in ethnography, and overt and covert ethnography differ precisely in access and participation."
+  "detailed_explanation": "**Answer: (3).** Access is a key issue in ethnography, and overt and covert ethnography differ precisely in access and participation.",
+  "nta_question_id": "2165"
  },
  {
   "id": "P1-2023JUN-Q30",
@@ -1030,9 +1065,9 @@
   "question_no": 30,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Regulators, accreditation and quality assurance",
   "question_type": "mcq",
@@ -1044,7 +1079,8 @@
    "All India Council for Technical Education"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Ministry of Skill Development and Entrepreneurship.**"
+  "detailed_explanation": "**Answer: (3) Ministry of Skill Development and Entrepreneurship.**",
+  "nta_question_id": "2191"
  },
  {
   "id": "P1-2023JUN-Q31",
@@ -1055,9 +1091,9 @@
   "question_no": 31,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
   "micro_topic": "Educational thinkers and learning theories",
   "question_type": "match",
@@ -1090,7 +1126,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2157"
  },
  {
   "id": "P1-2023JUN-Q32",
@@ -1101,9 +1138,9 @@
   "question_no": 32,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
   "micro_topic": "Internet, e-mail and cyber security",
   "question_type": "mcq",
@@ -1115,7 +1152,8 @@
    "Smishing"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2) Pharming** — malicious code redirects to a fake site; phishing uses deceptive e-mails."
+  "detailed_explanation": "**Answer: (2) Pharming** — malicious code redirects to a fake site; phishing uses deceptive e-mails.",
+  "nta_question_id": "2182"
  },
  {
   "id": "P1-2023JUN-Q33",
@@ -1126,9 +1164,9 @@
   "question_no": 33,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Regulators, accreditation and quality assurance",
   "question_type": "mcq",
@@ -1140,7 +1178,8 @@
    "Understanding, Analysis and Synthesis"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Knowledge, skills and aptitude** — the NSQF organises qualifications by levels of knowledge, skills and aptitude."
+  "detailed_explanation": "**Answer: (3) Knowledge, skills and aptitude** — the NSQF organises qualifications by levels of knowledge, skills and aptitude.",
+  "nta_question_id": "2194"
  },
  {
   "id": "P1-2023JUN-Q34",
@@ -1151,9 +1190,9 @@
   "question_no": 34,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Number and letter series",
   "question_type": "mcq",
@@ -1165,7 +1204,8 @@
    "36"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) 30.** Terms are n(n + 1): 2, 6, 12, 20, 30."
+  "detailed_explanation": "**Answer: (3) 30.** Terms are n(n + 1): 2, 6, 12, 20, 30.",
+  "nta_question_id": "2171"
  },
  {
   "id": "P1-2023JUN-Q35",
@@ -1176,9 +1216,9 @@
   "question_no": 35,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 2: Research Aptitude",
   "micro_topic": "Research methods and designs",
   "question_type": "statements",
@@ -1198,7 +1238,8 @@
    "The interview has standardized questions.",
    "It is flexible in approach."
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2163"
  },
  {
   "id": "P1-2023JUN-Q36",
@@ -1209,9 +1250,9 @@
   "question_no": 36,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 1: Teaching Aptitude",
   "micro_topic": "Teaching methods and support systems",
   "question_type": "mcq",
@@ -1223,7 +1264,8 @@
    "Social groups"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) Student-centric groups.**"
+  "detailed_explanation": "**Answer: (3) Student-centric groups.**",
+  "nta_question_id": "2159"
  },
  {
   "id": "P1-2023JUN-Q37",
@@ -1234,9 +1276,9 @@
   "question_no": 37,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Directions and distances",
   "question_type": "mcq",
@@ -1248,7 +1290,8 @@
    "7 km"
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1) 5 km.** Net 3 km east and 4 km north; √(9 + 16) = 5."
+  "detailed_explanation": "**Answer: (1) 5 km.** Net 3 km east and 4 km north; √(9 + 16) = 5.",
+  "nta_question_id": "2175"
  },
  {
   "id": "P1-2023JUN-Q38",
@@ -1259,9 +1302,9 @@
   "question_no": 38,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 4: Communication",
   "micro_topic": "Nature and characteristics of communication",
   "question_type": "mcq",
@@ -1273,7 +1316,8 @@
    "Statement I is false but Statement II is true"
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2).** The circular model builds in feedback; the linear model is one-way with no immediate feedback."
+  "detailed_explanation": "**Answer: (2).** The circular model builds in feedback; the linear model is one-way with no immediate feedback.",
+  "nta_question_id": "2170"
  },
  {
   "id": "P1-2023JUN-Q39",
@@ -1284,9 +1328,9 @@
   "question_no": 39,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
   "micro_topic": "Square of opposition",
   "question_type": "mcq",
@@ -1298,7 +1342,8 @@
    "All mammals are birds."
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2).** The contradictory of the E proposition 'No birds are mammals' is the I proposition 'Some birds are mammals'."
+  "detailed_explanation": "**Answer: (2).** The contradictory of the E proposition 'No birds are mammals' is the I proposition 'Some birds are mammals'.",
+  "nta_question_id": "2178"
  },
  {
   "id": "P1-2023JUN-Q40",
@@ -1309,9 +1354,9 @@
   "question_no": 40,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 5: Mathematical Reasoning and Aptitude",
   "micro_topic": "Arithmetic: equations, ratios and averages",
   "question_type": "mcq",
@@ -1323,7 +1368,8 @@
    "16"
   ],
   "correct_answer": 3,
-  "detailed_explanation": "**Answer: (3) 18.** 120 man-days did 1/6, so the job is 720 man-days; 600 remain in 20 days → 30 men, i.e. 18 more."
+  "detailed_explanation": "**Answer: (3) 18.** 120 man-days did 1/6, so the job is 720 man-days; 600 remain in 20 days → 30 men, i.e. 18 more.",
+  "nta_question_id": "2172"
  },
  {
   "id": "P1-2023JUN-Q41",
@@ -1334,9 +1380,9 @@
   "question_no": 41,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 8: Information and Communication Technology (ICT)",
   "micro_topic": "Number systems and data representation",
   "question_type": "match",
@@ -1369,7 +1415,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2184"
  },
  {
   "id": "P1-2023JUN-Q42",
@@ -1380,9 +1427,9 @@
   "question_no": 42,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
   "micro_topic": "Square of opposition",
   "question_type": "mcq",
@@ -1394,7 +1441,8 @@
    "All mammals are whales."
   ],
   "correct_answer": 2,
-  "detailed_explanation": "**Answer: (2).** The contrapositive of 'All S are P' is 'All non-P are non-S': all non-mammals are non-whales."
+  "detailed_explanation": "**Answer: (2).** The contrapositive of 'All S are P' is 'All non-P are non-S': all non-mammals are non-whales.",
+  "nta_question_id": "2177"
  },
  {
   "id": "P1-2023JUN-Q43",
@@ -1405,9 +1453,9 @@
   "question_no": 43,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 6: Logical Reasoning",
   "micro_topic": "Square of opposition",
   "question_type": "mcq",
@@ -1419,7 +1467,8 @@
    "All animals cannot fly."
   ],
   "correct_answer": 1,
-  "detailed_explanation": "**Answer: (1).** If the I proposition is true, its contradictory E ('No animals are birds') is false."
+  "detailed_explanation": "**Answer: (1).** If the I proposition is true, its contradictory E ('No animals are birds') is false.",
+  "nta_question_id": "2179"
  },
  {
   "id": "P1-2023JUN-Q44",
@@ -1430,9 +1479,9 @@
   "question_no": 44,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 10: Higher Education System",
   "micro_topic": "Regulators, accreditation and quality assurance",
   "question_type": "match",
@@ -1465,7 +1514,8 @@
     ]
    }
   },
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2195"
  },
  {
   "id": "P1-2023JUN-Q45",
@@ -1476,9 +1526,9 @@
   "question_no": 45,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 4: Communication",
   "micro_topic": "Nature and characteristics of communication",
   "question_type": "statements",
@@ -1498,7 +1548,8 @@
    "Avoidance of rancour",
    "Separating facts from opinion"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2168"
  },
  {
   "id": "P1-2023JUN-Q46",
@@ -1509,9 +1560,9 @@
   "question_no": 46,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 3: Comprehension",
   "micro_topic": "Reading comprehension",
   "question_type": "mcq",
@@ -1524,7 +1575,8 @@
   ],
   "correct_answer": 3,
   "detailed_explanation": "**Answer: (3).** The West answers that developed countries do not have the same problems.",
-  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all."
+  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all.",
+  "nta_question_id": "2196"
  },
  {
   "id": "P1-2023JUN-Q47",
@@ -1535,9 +1587,9 @@
   "question_no": 47,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 3: Comprehension",
   "micro_topic": "Reading comprehension",
   "question_type": "statements",
@@ -1557,7 +1609,8 @@
    "Conceiving time",
    "Relations among human beings"
   ],
-  "prompt": "Choose the correct answer from the options given below:"
+  "prompt": "Choose the correct answer from the options given below:",
+  "nta_question_id": "2198"
  },
  {
   "id": "P1-2023JUN-Q48",
@@ -1568,9 +1621,9 @@
   "question_no": 48,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 3: Comprehension",
   "micro_topic": "Reading comprehension",
   "question_type": "mcq",
@@ -1583,7 +1636,8 @@
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2).** The author argues for recognising alternative thinking and solutions.",
-  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all."
+  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all.",
+  "nta_question_id": "2200"
  },
  {
   "id": "P1-2023JUN-Q49",
@@ -1594,9 +1648,9 @@
   "question_no": 49,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 3: Comprehension",
   "micro_topic": "Reading comprehension",
   "question_type": "mcq",
@@ -1609,7 +1663,8 @@
   ],
   "correct_answer": 1,
   "detailed_explanation": "**Answer: (1).** Western theories fail to identify alternatives and, when they do, do not value them, dismissing southern knowledge as no knowledge at all.",
-  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all."
+  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all.",
+  "nta_question_id": "2199"
  },
  {
   "id": "P1-2023JUN-Q50",
@@ -1620,9 +1675,9 @@
   "question_no": 50,
   "source": {
    "type": "official",
-   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. No NTA answer key was available, so answers are worked out and marked unverified; the candidate's chosen options are not used."
+   "note": "UGC NET June 2023, held 21 June 2023 (15:00–18:00 shift, the Yoga (100) session), Paper 1 (General Paper on Teaching and Research Aptitude): 50 questions transcribed from a printout of the NTA response sheet (\"VYA UGC NET QUESTION JUNE 2023.pdf\" in the notes folder), question numbers as printed (Part A, 1–50). The English version is used except where only Hindi is shown. Answers follow NTA's final answer key for this shift (exam date 21.06.2023, second shift), matched by question ID; NTA dropped Q13, so every option scores on it; the candidate's chosen options are not used."
   },
-  "answer_source": "unverified",
+  "answer_source": "official_key",
   "macro_unit": "Paper 1 Unit 3: Comprehension",
   "micro_topic": "Reading comprehension",
   "question_type": "mcq",
@@ -1635,6 +1690,7 @@
   ],
   "correct_answer": 2,
   "detailed_explanation": "**Answer: (2).** The first inference: the understanding of the world is much broader than the Western understanding.",
-  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all."
+  "passage": "Alternatives are not lacking in the world. What is indeed missing is an alternative thinking of alternatives. Whenever it is said that there are very interesting things happening in Asia, Africa and Latin America, the Western answer is that developed countries do not have same problems. As such, the West does not need their kinds of solutions. There are two inferences from this: First, the understanding of the world is much broader than the western understanding of the world. This means that the progressive transformation of the world may also occur in ways not foreseen by western thinking. It includes critical western thinking. Second, the diversity of the world is infinite. It is a diversity that encompasses very distinct modes of being, thinking and feeling: ways of conceiving of time and the relations among human beings and between humans and non-humans, ways of facing the past and the future and of collectively organizing life, the production of goods and services, as well as leisure. This immensity of alternatives of life, comforts and interaction with the world is largely wasted because the theories and concepts developed in the global North and employed in the entire academic world do not identify such alternatives. When they do, they do not valorize them as being valid contributions towards constructing a better society. The knowledge of the south is dubbed as outmoded and considered as no knowledge at all.",
+  "nta_question_id": "2197"
  }
 ]
