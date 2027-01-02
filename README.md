@@ -104,6 +104,10 @@ See [`data/questions/README.md`](data/questions/README.md) for the format.
 
 The syllabus unit titles in `pyq/syllabus.py` follow NTA's published syllabi via exam portals. Check them against the official PDFs at ugcnet.nta.ac.in.
 
+## Adding papers and checking answers
+
+`scripts/ingest_nta_paper.py` reads NTA question papers and answer keys, checks every stored answer against NTA's keys, and lists near-duplicates, doubtful syllabus tags and damaged text. Use `--dry-run` to validate a new paper without changing anything. See [`scripts/README.md`](scripts/README.md).
+
 ## Knowledge Base
 
 `data/knowledge.json` holds key facts for every micro-topic in the loaded papers (154 topics), each with the Source Library texts it comes from. After every answer, right or wrong, the question view shows a **Knowledge Base** box: the topic's key facts, how the topic has been asked (how often, in which sessions, in which formats) and the earlier questions on it with their answers. The **Knowledge Base** page lists the same by syllabus unit, with a button to practise each topic. `tests/test_knowledge.py` fails if a topic in the bank has no facts, or if a fact cites a source that isn't in `sources/catalog.json`.

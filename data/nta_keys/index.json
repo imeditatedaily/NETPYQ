@@ -1,0 +1,56 @@
+[
+ {
+  "key": "2023-june-yoga.csv",
+  "papers": [
+   "paper1-2023-june",
+   "yoga-2023-june-paper2"
+  ],
+  "source": "https://nta.ac.in/Download/Notice/Notice_20230725163955.pdf",
+  "where": "page 58"
+ },
+ {
+  "key": "2023-december-yoga.csv",
+  "papers": [
+   "paper1-2023-december",
+   "yoga-2023-december-paper2"
+  ],
+  "source": "https://ugcnet.nta.ac.in/images/final-answer-key.pdf",
+  "where": "page 41"
+ },
+ {
+  "key": "2024-september-yoga.csv",
+  "papers": [
+   "paper1-2024-september",
+   "yoga-2024-september-paper2"
+  ],
+  "source": "https://ugcnet.nta.ac.in/images/91183668c5ad0679b66b542ceacd97f0893231eac9c21287ecd5b3b10512dd70.pdf",
+  "where": "4 September 2024, shift 2"
+ },
+ {
+  "key": "2024-december-yoga.csv",
+  "papers": [
+   "paper1-2024-december",
+   "yoga-2024-december-paper2"
+  ],
+  "source": "https://ugcnet.nta.ac.in/images/KEY_PDF/100.PDF",
+  "where": "whole file"
+ },
+ {
+  "key": "2025-june-yoga.csv",
+  "papers": [
+   "paper1-2025-june",
+   "yoga-2025-june-paper2"
+  ],
+  "source": "https://ugcnet.nta.ac.in/images/UGC_JUNE_2025_FINALKEY/100.pdf",
+  "where": "whole file"
+ },
+ {
+  "key": "2025-december-yoga.csv",
+  "papers": [
+   "paper1-2025-december",
+   "yoga-2025-december-paper2"
+  ],
+  "source": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/02/20260204487420090.pdf",
+  "where": "whole file"
+ }
+]
